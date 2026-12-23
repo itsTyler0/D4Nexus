@@ -106,6 +106,8 @@ Accounts are optional and need only the database. Players pick a username and pa
 
 Progress is saved in the browser first and synced to `account_progress`. When two devices change it, `src/lib/tracker.ts` merges them against the last copy both had, so nothing is lost and removals stay removed.
 
+An account can also open the admin dashboard. Sign in to the account, open `/admin` with the admin password once, and press the button under "Accounts with admin access". Any admin can remove it there.
+
 ## Artwork
 
 `data/curated/art.json` lists every official image, the Blizzard article it came from, and which part is used for which boss, class, item or page. `npm run art:build` downloads and crops them into `public/art`. Anything without an entry shows a neutral placeholder.

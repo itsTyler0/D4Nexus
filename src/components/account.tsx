@@ -86,6 +86,7 @@ function Signed() {
         <p role="status" className="text-ash">{SYNC[sync]}</p>
         <p className="text-ash">Owned gear, favorites, wishlist, farming plans, keys and skill points follow you to any device you sign in on.</p>
         <div className="flex flex-wrap gap-2"><Link href="/favorites" className="btn btn-main">Your saved things</Link>
+          {user.admin && <Link href="/admin" prefetch={false} className="btn">Open admin</Link>}
           <button className="btn" disabled={busy} onClick={async () => { setBusy(true); setBad(await signOut()); setBusy(false); }}>Sign out</button></div>
         <p className="text-sm text-dust">Signing out clears your progress from this browser. Your account keeps it.</p>
         {bad && <p role="alert" className="text-[#f0939b]">{bad}</p>}

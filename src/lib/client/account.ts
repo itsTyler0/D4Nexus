@@ -3,7 +3,7 @@ import { useSyncExternalStore } from "react";
 import { EMPTY, isEmpty, merge, same, sanitize, type Tracker } from "@/lib/tracker";
 import { onTrackerChange, replaceTracker, trackerNow } from "./store";
 
-export interface User { username: string; email: string | null }
+export interface User { username: string; email: string | null; admin?: boolean }
 export interface AccountState {
   /** `expired`: this browser was signed in, but the session has ended. */
   status: "loading" | "out" | "in" | "expired" | "off" | "error";

@@ -1,4 +1,4 @@
-/** Account checks. They create and delete accounts, so point BASE_URL and DATABASE_URL at a test site and its database. */
+/** Account checks. Needs ADMIN_PASSWORD. They create and delete accounts, so point BASE_URL and DATABASE_URL at a test site and its database. */
 import { createHash, randomBytes } from "node:crypto";
 import { chromium } from "playwright-core";
 import postgres from "postgres";
@@ -77,6 +77,29 @@ await step("other sites, strangers and stale names are kept out", async () => {
   ok(r.h.startsWith("scrypt$"), "password not hashed");
   ok(!(await sql`select 1 from account_sessions where token_hash = ${cookie.value}`).length, "raw session token stored");
   await c.context().close();
+});
+await step("only a linked account opens admin, and removing it closes admin", async () => {
+  const denied = async (p, m) => {
+    ok(!/Recent runs|Run now/.test(await (await p.request.get("/admin")).text()), m);
+    await p.goto("/admin");
+    await p.waitForURL(/admin\/login/);
+  };
+  ok((await b.request.post("/api/account/signup", { data: { username: `${name}x`, password, admin: true } })).status() === 200, "no signup");
+  ok(!(await sql`select admin from accounts where username = ${`${name}x`}`)[0].admin, "sign-up granted admin");
+  await sql`delete from accounts where username = ${`${name}x`}`;
+  await signIn(b, name);
+  await b.getByRole("heading", { name }).waitFor();
+  await denied(a, "ordinary account got in");
+  await a.getByLabel("Password").fill(process.env.ADMIN_PASSWORD);
+  await a.getByRole("button", { name: "Sign in", exact: true }).click();
+  await a.getByRole("button", { name: `Give ${name} admin access` }).click();
+  await a.getByText(`${name} (you)`).waitFor();
+  await b.goto("/account");
+  await b.getByRole("link", { name: "Open admin" }).click();
+  await b.getByRole("heading", { name: "Recent runs" }).waitFor();
+  await a.getByRole("button", { name: "Remove access" }).click();
+  await a.getByRole("button", { name: `Give ${name} admin access` }).waitFor();
+  await denied(b, "still an admin after removal");
 });
 await step("changing the password signs out the other device", async () => {
   await a.goto("/account");

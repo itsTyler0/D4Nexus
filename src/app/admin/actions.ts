@@ -10,6 +10,7 @@ import { ingest, publish, republish, type IngestResult } from "@/lib/pipeline/pu
 import { assembleDataset } from "@/lib/pipeline/build";
 import { recordRun, type RunOutcome } from "@/lib/pipeline/runs";
 import { applyOverrides, keyOf, type Collection } from "@/lib/pipeline/validate";
+import { currentAccount } from "@/lib/server/accounts";
 import { requireAdmin, signIn, signOut, tooManyTries } from "@/lib/server/auth";
 import { bundledTrees, getDataset, invalidateDataset } from "@/lib/server/dataset";
 import { Build, NewsCategory } from "@/lib/types";
@@ -26,6 +27,25 @@ export async function login(_: Result | null, f: FormData): Promise<Result> {
   if (await tooManyTries()) return { ok: false, message: "Too many tries. Wait 15 minutes." };
   if (!(await signIn(String(f.get("password") ?? "")))) return { ok: false, message: "That password isn't right." };
   redirect("/admin");
+}
+/** Gives admin access to the player account signed in to this browser, and to no other. */
+export async function linkAccount(): Promise<Result> {
+  await requireAdmin();
+  try {
+    const a = await currentAccount();
+    if (!a) return { ok: false, message: "Sign in to your player account in this browser first." };
+    await getDb().update(s.accounts).set({ admin: true }).where(eq(s.accounts.id, a.id));
+    revalidatePath("/admin", "layout");
+    return { ok: true, message: `${a.username} can now open admin.` };
+  } catch (e) { return fail(e); }
+}
+export async function unlinkAccount(_: Result | null, f: FormData): Promise<Result> {
+  await requireAdmin();
+  try {
+    await getDb().update(s.accounts).set({ admin: false }).where(eq(s.accounts.id, z.uuid().parse(text(f, "id"))));
+    revalidatePath("/admin", "layout");
+    return { ok: true, message: "Admin access removed." };
+  } catch (e) { return fail(e); }
 }
 export async function logout() { await signOut(); redirect("/admin/login"); }
 

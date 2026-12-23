@@ -269,6 +269,8 @@ export const accounts = pgTable("accounts", {
   usernameKey: text().notNull().unique(),
   email: text().unique(),
   passwordHash: text().notNull(),
+  /** Opens the admin dashboard. Granted from the dashboard itself, never at sign-up. */
+  admin: boolean().notNull().default(false),
   createdAt: now(),
 });
 const accountId = () => uuid().notNull().references(() => accounts.id, { onDelete: "cascade" });

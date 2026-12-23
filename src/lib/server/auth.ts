@@ -2,6 +2,8 @@ import "server-only";
 import { createHmac, timingSafeEqual } from "node:crypto";
 import { cookies, headers } from "next/headers";
 import { redirect } from "next/navigation";
+import { hasDatabase } from "@/db";
+import { currentAccount } from "./accounts";
 
 const COOKIE = "admin_session";
 const HOURS = 12;
@@ -34,7 +36,7 @@ export async function signIn(password: string) {
 }
 export const signOut = async () => { (await cookies()).delete(COOKIE); };
 
-export async function isAdmin() {
+async function hasPasswordSession() {
   if (!adminReady()) return false;
   const [exp, sig] = ((await cookies()).get(COOKIE)?.value ?? "").split(".");
   if (!exp || !sig || Number(exp) < Date.now()) return false;
@@ -42,6 +44,13 @@ export async function isAdmin() {
   const b = mac(exp);
   return a.length === b.length && timingSafeEqual(a, b);
 }
+/** The signed-in player account, if it has been given admin access. */
+export async function adminAccount() {
+  if (!hasDatabase()) return null;
+  try { const a = await currentAccount(); return a?.admin ? a : null; } catch { return null; }
+}
+/** Either the admin password or a player account that was given access. */
+export const isAdmin = async () => (await hasPasswordSession()) || !!(await adminAccount());
 export async function requireAdmin() {
   if (!(await isAdmin())) redirect("/admin/login");
 }
