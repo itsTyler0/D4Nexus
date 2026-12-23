@@ -4060,6 +4060,15 @@
    "width": 77,
    "height": 155
   },
+  "item:crux-of-the-false-prophet": {
+   "name": "Crux of the False Prophet",
+   "gameId": "BossSummoning_Mephisto",
+   "source": "art-src/icons/crux-of-the-false-prophet.png",
+   "sha256": "60dadecb3bd5816e33238c1bb6c672a4b0a54ea70d7aebd45d5510c7ad00a852",
+   "file": "2ea309e5707d2f37.webp",
+   "width": 143,
+   "height": 192
+  },
   "item:dark-howl": {
    "name": "Dark Howl",
    "gameId": "Gloves_Unique_Druid_01_x2",
@@ -4636,6 +4645,15 @@
    "width": 90,
    "height": 166
   },
+  "item:greater-lair-key": {
+   "name": "Greater Lair Key",
+   "gameId": "BossSummoning_Greater_LairKey",
+   "source": "art-src/icons/greater-lair-key.png",
+   "sha256": "b3bf86e19f5c8599971626a81f287cb4e384caa77b691bd79f704920cebcdbc1",
+   "file": "caaf8143dde9f895.webp",
+   "width": 75,
+   "height": 183
+  },
   "item:greatstaff-of-the-crone": {
    "name": "Greatstaff of the Crone",
    "gameId": "2HStaff_Unique_Druid_001",
@@ -4968,6 +4986,15 @@
    "file": "539a971025d77d46.webp",
    "width": 111,
    "height": 157
+  },
+  "item:lair-key": {
+   "name": "Lair Key",
+   "gameId": "BossSummoning_Initiate_LairKey",
+   "source": "art-src/icons/lair-key.png",
+   "sha256": "59b6534ba98b8e49100d82eb4a9d89d46f65efe89f6c11ac2a5a5ac845f8cd7e",
+   "file": "3b804a4593c4ebc5.webp",
+   "width": 104,
+   "height": 175
   },
   "item:leorics-crown": {
    "name": "Leoric's Crown",
@@ -6426,6 +6453,15 @@
    "file": "f6ef93e29a00120e.webp",
    "width": 86,
    "height": 141
+  },
+  "item:superior-lair-key": {
+   "name": "Superior Lair Key",
+   "gameId": "BossSummoning_Superior_LairKey",
+   "source": "art-src/icons/superior-lair-key.png",
+   "sha256": "8cb624ff995bf81067ceacb039b90313203739ec1ce8bbaa261cee7fadf9ba73",
+   "file": "b7ee7d992a7ce4ef.webp",
+   "width": 74,
+   "height": 127
   },
   "item:supplication": {
    "name": "Supplication",
@@ -19478,11 +19514,6 @@
    "gameId": "Gem_Topaz_01",
    "reason": "Not found at any source."
   },
-  "item:crux-of-the-false-prophet": {
-   "name": "Crux of the False Prophet",
-   "gameId": "BossSummoning_Mephisto",
-   "reason": "Not found at any source."
-  },
   "item:demon-horn": {
    "name": "Demon Horn",
    "gameId": "CraftingMaterial_CursedChild_DemonPart_Rare",
@@ -19598,11 +19629,6 @@
    "gameId": "CraftingMaterial_MonsterDrop_Undead_Dust",
    "reason": "Not found at any source."
   },
-  "item:greater-lair-key": {
-   "name": "Greater Lair Key",
-   "gameId": "BossSummoning_Greater_LairKey",
-   "reason": "Not found at any source."
-  },
   "item:greenwalkers-signet": {
    "name": "Greenwalker's Signet",
    "gameId": "Ring_Unique_Druid_02_x2",
@@ -19666,11 +19692,6 @@
   "item:iron-chunk": {
    "name": "Iron Chunk",
    "gameId": "CraftingMaterial_Ore_Common",
-   "reason": "Not found at any source."
-  },
-  "item:lair-key": {
-   "name": "Lair Key",
-   "gameId": "BossSummoning_Initiate_LairKey",
    "reason": "Not found at any source."
   },
   "item:lifesbane": {
@@ -20051,11 +20072,6 @@
   "item:stygian-stone": {
    "name": "Stygian Stone",
    "gameId": "BossSummoning_Hardmode",
-   "reason": "Not found at any source."
-  },
-  "item:superior-lair-key": {
-   "name": "Superior Lair Key",
-   "gameId": "BossSummoning_Superior_LairKey",
    "reason": "Not found at any source."
   },
   "item:superior-leather": {

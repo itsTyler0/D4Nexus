@@ -57,6 +57,8 @@ function download(url: string): Promise<Buffer | null> {
   const known = fetched.get(url);
   if (known) return known;
   const p = (async () => {
+    // Icons supplied by hand are kept in the repository.
+    if (url.startsWith("art-src/icons/")) return readFileSync(path.join(root, url));
     if (!HOSTS.has(new URL(url).hostname)) throw new Error(`${url} is not on a known icon host`);
     const file = path.join(cache, createHash("sha1").update(url).digest("hex"));
     if (existsSync(file) && !flag("--fresh")) return readFileSync(file);

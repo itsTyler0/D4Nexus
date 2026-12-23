@@ -46,7 +46,7 @@ button:disabled { cursor: not-allowed; }
   .ruled > *:first-child { border-top: 1px solid var(--color-steel); }
 
   /* Game entities: official icon, or a lettered tile where none is published. */
-  .tile { --tc: var(--color-steel); position: relative; display: inline-grid; flex-shrink: 0; place-items: center; overflow: hidden; border: 1px solid color-mix(in srgb, var(--tc) 70%, #1a1518); border-radius: 2px; background: #0d0b0d; box-shadow: inset 0 0 0 1px #000a; line-height: 1; }
+  .tile { --tc: var(--color-steel); position: relative; display: inline-grid; grid-template: minmax(0, 1fr) / minmax(0, 1fr); flex-shrink: 0; place-items: center; overflow: hidden; border: 1px solid color-mix(in srgb, var(--tc) 70%, #1a1518); border-radius: 2px; background: #0d0b0d; box-shadow: inset 0 0 0 1px #000a; line-height: 1; }
   .tile[data-rarity="magic"] { --tc: var(--color-r-magic); }
   .tile[data-rarity="rare"] { --tc: var(--color-r-rare); }
   .tile[data-rarity="legendary"] { --tc: var(--color-r-legendary); }

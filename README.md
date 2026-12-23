@@ -132,7 +132,7 @@ Admins can remove, pin and lock from a post's menu. `/admin/community` holds rep
 
 The 6-hour game data workflow runs it too, so a new season's items get icons once the sources have them. The files reach the live site with the next deployment.
 
-- `data/curated/icon-rules.json` holds the exceptions: `use` picks an exact file for an entity, `skip` blocks a wrong one, and `shared` lists entities that really share a picture. Any other picture used twice is rejected.
+- `data/curated/icon-rules.json` holds the exceptions: `use` picks an exact file for an entity (a web address, or an icon you supply in `art-src/icons/`), `skip` blocks a wrong one, and `shared` lists entities that really share a picture. Any other picture used twice is rejected.
 - `data/curated/aspect-types.json` says which Codex of Power type an aspect belongs to. Aspects show the icon of their type, not one of their own.
 
 These are Blizzard's game files, collected by fan sites. Blizzard has not licensed them to this project and can ask for their removal. To take them all down, delete `public/icons`, `data/generated/icons.json` and replace `data/generated/icon-index.json` with `{}`. The site then falls back to official images and lettered tiles.

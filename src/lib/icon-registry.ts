@@ -11,7 +11,7 @@ export interface IconRegistry {
 export type IconIndex = Record<string, [file: string, width: number, height: number]>;
 
 export interface IconRules {
-  /** Exact source for an entity, used where the usual address holds another item's picture. */
+  /** Exact source for an entity: a web address, or a file in art-src/icons for an icon supplied by hand. */
   use: Record<string, string>;
   /** Never give these an icon, with the reason shown in the coverage report. */
   skip: Record<string, string>;
