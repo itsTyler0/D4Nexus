@@ -14,7 +14,7 @@ import { rarityText } from "./ui";
 
 export const NAV = [
   ["/", "Home"], ["/builds", "Meta Builds"], ["/leveling", "Leveling Builds"], ["/loot", "Boss Loot Table"], ["/items", "Item Database"],
-  ["/bosses", "Boss Database"], ["/planner", "Farming Planner"], ["/news", "News & Updates"], ["/favorites", "Favorites"],
+  ["/bosses", "Boss Database"], ["/planner", "Farming Planner"], ["/news", "News & Updates"], ["/community", "Community"], ["/favorites", "Favorites"],
 ] as const;
 
 export function Header({ seasons, current }: { seasons: Pick<Season, "id" | "name">[]; current: number }) {

@@ -142,7 +142,7 @@ await Promise.all([
     await p.waitForURL(/\/bosses/);
   }, phone),
   check("phone: no page scrolls sideways", async (p, go) => {
-    for (const x of ["/", "/builds", "/loot", "/items", "/bosses", "/bosses/duriel", "/planner?build=flurry-rogue-endgame", "/planner/torment", "/news", "/favorites", "/account", "/about", "/classes/rogue", "/builds/flurry-rogue-endgame", "/builds/flurry-rogue-endgame?tab=paragon", "/items/cowl-of-the-nameless"]) {
+    for (const x of ["/", "/builds", "/loot", "/items", "/bosses", "/bosses/duriel", "/planner?build=flurry-rogue-endgame", "/planner/torment", "/news", "/community", "/community/class-rogue", "/favorites", "/account", "/about", "/classes/rogue", "/builds/flurry-rogue-endgame", "/builds/flurry-rogue-endgame?tab=paragon", "/items/cowl-of-the-nameless"]) {
       await go(x);
       const over = await p.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
       ok(over <= 0, `${x} overflows by ${over}px`);

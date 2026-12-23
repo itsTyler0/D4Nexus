@@ -3,7 +3,7 @@ import { useSyncExternalStore } from "react";
 import { EMPTY, isEmpty, merge, same, sanitize, type Tracker } from "@/lib/tracker";
 import { onTrackerChange, replaceTracker, trackerNow } from "./store";
 
-export interface User { username: string; email: string | null; admin?: boolean }
+export interface User { username: string; email: string | null; admin?: boolean; owner?: boolean; src: string | null }
 export interface AccountState {
   /** `expired`: this browser was signed in, but the session has ended. */
   status: "loading" | "out" | "in" | "expired" | "off" | "error";
@@ -114,6 +114,19 @@ export const signIn = (login: string, password: string) => enter("signin", { log
 export const resetPassword = (token: string, password: string) => enter("reset", { token, password });
 export const forgot = (email: string) => act("forgot", { email });
 export const changeEmail = (email: string, current: string) => enter("email", { email, current });
+export const choosePortrait = (portrait: string | null) => enter("picture", { portrait });
+/** Crops to a square and shrinks it here, so a phone photo isn't sent at full size. */
+export async function uploadPicture(file: File): Promise<string | null> {
+  let image: string;
+  try {
+    const bmp = await createImageBitmap(file), side = Math.min(bmp.width, bmp.height), c = document.createElement("canvas");
+    c.width = c.height = 256;
+    c.getContext("2d")!.drawImage(bmp, (bmp.width - side) / 2, (bmp.height - side) / 2, side, side, 0, 0, 256, 256);
+    bmp.close();
+    image = c.toDataURL("image/webp", 0.9).split(",")[1];
+  } catch { return "That file isn't a picture this browser can open. Try a JPG, PNG or WebP."; }
+  return enter("picture", { image });
+}
 export const changePassword = (current: string, password: string) => act("password", { current, password });
 /** Saves first, then clears this browser, so the next person here doesn't see or inherit the progress. */
 export async function signOut() {

@@ -521,6 +521,33 @@
      840,
      700
     ]
+   },
+   {
+    "art": "class:barbarian/thumb",
+    "box": [
+     907,
+     148,
+     200,
+     200
+    ]
+   },
+   {
+    "art": "class:druid/thumb",
+    "box": [
+     450,
+     198,
+     239,
+     239
+    ]
+   },
+   {
+    "art": "class:rogue/thumb",
+    "box": [
+     1326,
+     305,
+     225,
+     225
+    ]
    }
   ]
  },
@@ -555,6 +582,15 @@
      50,
      50
     ]
+   },
+   {
+    "art": "class:necromancer/thumb",
+    "box": [
+     1110,
+     174,
+     330,
+     330
+    ]
    }
   ]
  },
@@ -579,6 +615,15 @@
      20,
      1300,
      900
+    ]
+   },
+   {
+    "art": "class:sorcerer/thumb",
+    "box": [
+     845,
+     50,
+     349,
+     349
     ]
    }
   ]
@@ -605,6 +650,15 @@
      2900,
      1900
     ]
+   },
+   {
+    "art": "class:paladin/thumb",
+    "box": [
+     1655,
+     510,
+     690,
+     690
+    ]
    }
   ]
  },
@@ -620,6 +674,15 @@
      180,
      1350,
      1800
+    ]
+   },
+   {
+    "art": "class:warlock/thumb",
+    "box": [
+     1544,
+     234,
+     621,
+     621
     ]
    }
   ]
@@ -661,6 +724,15 @@
      0,
      1140,
      540
+    ]
+   },
+   {
+    "art": "class:spiritborn/thumb",
+    "box": [
+     600,
+     0,
+     405,
+     405
     ]
    }
   ]
@@ -1651,6 +1723,23 @@
      0,
      2160,
      900
+    ],
+    "subject": 0.45
+   }
+  ]
+ },
+ {
+  "image": "https://blz-contentstack-images.akamaized.net/v3/assets/blt286175c11a6b3f4c/blt53c335656f91ebe7/69f00054cd4f19168ec439b8/Loh_Skovos_1920x1080_.png",
+  "article": "24271857",
+  "title": "Diablo IV Patch Notes (3.0)",
+  "uses": [
+   {
+    "art": "scene:community/wide",
+    "box": [
+     0,
+     0,
+     1920,
+     1080
     ],
     "subject": 0.45
    }

@@ -15,7 +15,8 @@ export const PAGE_BACKGROUND = {
   planner: { art: "scene:planner", focus: "70% 20%" },
   torment: { art: "scene:torment", focus: "50% 30%" },
   favorites: { art: "scene:favorites", focus: "70% 40%" },
-  account: { art: "scene:account", focus: "60% 30%" },
+  account: { art: "scene:account", "scene:community", focus: "60% 30%" },
+  community: { art: "scene:community", focus: "50% 30%" },
   about: { art: "scene:about", focus: "55% 30%" },
 } as const satisfies Record<string, { art: BackgroundId; focus: string }>;
 /** Pale artwork needs a stronger shade behind the text. */

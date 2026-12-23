@@ -324,6 +324,11 @@
    560,
    560
   ],
+  "thumb": [
+   "class/barbarian-thumb.e87f195c.webp",
+   192,
+   192
+  ],
   "emblem": [
    "class/barbarian-emblem.2a5a41b0.webp",
    46,
@@ -350,6 +355,11 @@
    "class/druid-hero.61725da6.webp",
    640,
    700
+  ],
+  "thumb": [
+   "class/druid-thumb.bc693f86.webp",
+   192,
+   192
   ],
   "emblem": [
    "class/druid-emblem.e2b9a76f.webp",
@@ -383,6 +393,11 @@
    50,
    50
   ],
+  "thumb": [
+   "class/necromancer-thumb.cfff7919.webp",
+   192,
+   192
+  ],
   "wide": [
    "class/necromancer-wide.651f2198.webp",
    3840,
@@ -404,6 +419,11 @@
    "class/paladin-hero.f1fe5ac4.webp",
    1200,
    786
+  ],
+  "thumb": [
+   "class/paladin-thumb.1a80e49b.webp",
+   192,
+   192
   ],
   "emblem": [
    "class/paladin-emblem.f488d256.webp",
@@ -432,6 +452,11 @@
    840,
    700
   ],
+  "thumb": [
+   "class/rogue-thumb.c853b43a.webp",
+   192,
+   192
+  ],
   "emblem": [
    "class/rogue-emblem.568e701e.webp",
    46,
@@ -458,6 +483,11 @@
    "class/sorcerer-hero.7d804619.webp",
    1200,
    831
+  ],
+  "thumb": [
+   "class/sorcerer-thumb.734fc510.webp",
+   192,
+   192
   ],
   "emblem": [
    "class/sorcerer-emblem.3b40dca5.webp",
@@ -486,6 +516,11 @@
    1140,
    540
   ],
+  "thumb": [
+   "class/spiritborn-thumb.0da70311.webp",
+   192,
+   192
+  ],
   "emblem": [
    "class/spiritborn-emblem.c693003f.webp",
    46,
@@ -507,6 +542,11 @@
    "class/warlock-card.007665fd.webp",
    720,
    960
+  ],
+  "thumb": [
+   "class/warlock-thumb.9b383eb3.webp",
+   192,
+   192
   ],
   "hero": [
    "class/warlock-hero.e119c743.webp",
@@ -841,6 +881,18 @@
    "scene/builds-wide-sm.00cc0a43.webp",
    1080,
    608
+  ]
+ },
+ "scene:community": {
+  "wide": [
+   "scene/community-wide.7afd2102.webp",
+   1920,
+   1080
+  ],
+  "wide-sm": [
+   "scene/community-wide-sm.27cdbf9c.webp",
+   972,
+   1080
   ]
  },
  "scene:favorites": {

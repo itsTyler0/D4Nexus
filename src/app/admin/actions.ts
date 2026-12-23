@@ -1,9 +1,11 @@
 "use server";
-import { eq } from "drizzle-orm";
+import { and, eq, isNull } from "drizzle-orm";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { z } from "zod";
+import { site } from "@/config/site";
 import { getDb, schema as s } from "@/db";
+import { mailBody, sendMail } from "@/lib/mail";
 import { sendDigests } from "@/lib/news/digest";
 import { syncNews } from "@/lib/news/sync";
 import { ingest, publish, republish, type IngestResult } from "@/lib/pipeline/publish";
@@ -34,7 +36,9 @@ export async function linkAccount(): Promise<Result> {
   try {
     const a = await currentAccount();
     if (!a) return { ok: false, message: "Sign in to your player account in this browser first." };
-    await getDb().update(s.accounts).set({ admin: true }).where(eq(s.accounts.id, a.id));
+    // The first account to get access is the owner's, and wears the owner symbol.
+    const owner = a.owner || !(await getDb().$count(s.accounts, eq(s.accounts.owner, true)));
+    await getDb().update(s.accounts).set({ admin: true, owner, blockedAt: null }).where(eq(s.accounts.id, a.id));
     revalidatePath("/admin", "layout");
     return { ok: true, message: `${a.username} can now open admin.` };
   } catch (e) { return fail(e); }
@@ -42,9 +46,59 @@ export async function linkAccount(): Promise<Result> {
 export async function unlinkAccount(_: Result | null, f: FormData): Promise<Result> {
   await requireAdmin();
   try {
-    await getDb().update(s.accounts).set({ admin: false }).where(eq(s.accounts.id, z.uuid().parse(text(f, "id"))));
+    await getDb().update(s.accounts).set({ admin: false, owner: false }).where(eq(s.accounts.id, z.uuid().parse(text(f, "id"))));
     revalidatePath("/admin", "layout");
     return { ok: true, message: "Admin access removed." };
+  } catch (e) { return fail(e); }
+}
+export async function testEmail(): Promise<Result> {
+  await requireAdmin();
+  const to = (await currentAccount())?.email;
+  if (!to) return { ok: false, message: "Add an email to your player account first. The test goes there." };
+  try {
+    await sendMail(to, `${site.name} test email`, mailBody("<h1 style=\"font-size:22px\">Email works</h1><p>Password reset emails can now reach your players.</p>"));
+    return { ok: true, message: `Sent to ${to}. Check the spam folder too.` };
+  } catch (e) {
+    const why = e instanceof Error ? e.message : String(e);
+    return { ok: false, message: /EAUTH|Invalid login|535/.test(`${(e as { code?: string }).code} ${why}`) ? "Gmail refused the sign-in. Check GMAIL_USER, and that GMAIL_APP_PASSWORD is an app password, not your normal one." : `Not sent. ${why.slice(0, 200)}` };
+  }
+}
+/** Stops an account from posting, and can hide everything it posted. */
+export async function blockAccount(_: Result | null, f: FormData): Promise<Result> {
+  await requireAdmin();
+  try {
+    const id = z.uuid().parse(text(f, "id")), db = getDb(), mode = z.enum(["block", "wipe", "unblock"]).parse(text(f, "mode"));
+    const [a] = await db.select().from(s.accounts).where(eq(s.accounts.id, id));
+    if (!a) return { ok: false, message: "That account no longer exists." };
+    if (a.admin) return { ok: false, message: "Remove this account's admin access first." };
+    await db.update(s.accounts).set({ blockedAt: mode === "unblock" ? null : new Date() }).where(eq(s.accounts.id, id));
+    if (mode === "wipe") for (const t of [s.threads, s.replies]) await db.update(t).set({ removedAt: new Date() }).where(and(eq(t.authorId, id), isNull(t.removedAt)));
+    revalidatePath("/admin/community"); revalidatePath("/community", "layout");
+    return { ok: true, message: mode === "unblock" ? `${a.username} can post again.` : `${a.username} is blocked from posting.` };
+  } catch (e) { return fail(e); }
+}
+export async function clearPicture(_: Result | null, f: FormData): Promise<Result> {
+  await requireAdmin();
+  try {
+    const id = z.uuid().parse(text(f, "id"));
+    await getDb().update(s.accounts).set({ avatar: null }).where(eq(s.accounts.id, id));
+    await getDb().delete(s.accountPictures).where(eq(s.accountPictures.accountId, id));
+    revalidatePath("/admin/community");
+    return { ok: true, message: "Picture removed. It can take an hour to vanish for people who saw it." };
+  } catch (e) { return fail(e); }
+}
+export async function moderate(_: Result | null, f: FormData): Promise<Result> {
+  await requireAdmin();
+  try {
+    const v = z.object({ kind: z.enum(["thread", "reply", "report"]), id: z.coerce.number().int(), to: z.enum(["remove", "restore", "dismiss"]) }).parse(Object.fromEntries(f)), db = getDb();
+    if (v.kind === "report") await db.update(s.reports).set({ resolvedAt: new Date() }).where(eq(s.reports.id, v.id));
+    else {
+      const t = v.kind === "thread" ? s.threads : s.replies;
+      await db.update(t).set({ removedAt: v.to === "remove" ? new Date() : null }).where(eq(t.id, v.id));
+      if (v.to === "remove") await db.update(s.reports).set({ resolvedAt: new Date() }).where(eq(v.kind === "thread" ? s.reports.threadId : s.reports.replyId, v.id));
+    }
+    revalidatePath("/admin/community"); revalidatePath("/community", "layout");
+    return { ok: true, message: "Done." };
   } catch (e) { return fail(e); }
 }
 export async function logout() { await signOut(); redirect("/admin/login"); }

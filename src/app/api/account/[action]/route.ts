@@ -1,7 +1,7 @@
 import { after } from "next/server";
 import { z } from "zod";
 import { hasDatabase } from "@/db";
-import { AccountError, changePassword, finishReset, removeAccount, requestReset, requireAccount, saveProgress, setEmail, signIn, signOut, signUp } from "@/lib/server/accounts";
+import { AccountError, changePassword, finishReset, removeAccount, requestReset, requireAccount, saveProgress, setEmail, setPicture, setPortrait, signIn, signOut, signUp } from "@/lib/server/accounts";
 import { sanitize } from "@/lib/tracker";
 
 const username = z.string("Enter a username.").trim().regex(/^[A-Za-z0-9_-]{3,20}$/, "Usernames are 3 to 20 letters, numbers, _ or -.");
@@ -18,6 +18,10 @@ const actions: Record<string, Step> = {
   async email(b) { const v = z.object({ email: z.union([noEmail, email]), current: password }).parse(b); await setEmail(await requireAccount(), v.email, v.current); },
   async password(b) { const v = z.object({ current: password, password }).parse(b); await changePassword(await requireAccount(), v.current, v.password); },
   async delete(b) { const v = z.object({ current: password }).parse(b); await removeAccount(await requireAccount(), v.current); },
+  async picture(b) {
+    const v = z.union([z.object({ image: z.base64().max(500_000) }), z.object({ portrait: z.string().max(80).nullable() })], "That picture couldn't be read.").parse(b), a = await requireAccount();
+    await ("image" in v ? setPicture(a, v.image) : setPortrait(a, v.portrait));
+  },
   async forgot(b) { const send = await requestReset(z.object({ email }).parse(b).email); after(() => send().catch((e) => console.error("[account] reset email", e instanceof Error ? e.message : e))); },
   async reset(b) { const v = z.object({ token: z.string().max(100), password }).parse(b); await finishReset(v.token, v.password); },
   async progress(b) {

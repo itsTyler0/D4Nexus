@@ -36,6 +36,13 @@
       "when": 1798012990604,
       "tag": "0004_majestic_jane_foster",
       "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1798015029503,
+      "tag": "0005_sudden_stepford_cuckoos",
+      "breakpoints": true
     }
   ]
 }

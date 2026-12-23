@@ -5,6 +5,7 @@ import { cookies, headers } from "next/headers";
 import { site } from "@/config/site";
 import { getDb, schema as s } from "@/db";
 import { mailBody, mailReady, sendMail } from "@/lib/mail";
+import { PORTRAITS } from "@/lib/avatar";
 import { EMPTY, sanitize, type Tracker } from "@/lib/tracker";
 import { checkPassword, hashPassword, weakPassword } from "./password";
 
@@ -17,7 +18,7 @@ export type Account = typeof s.accounts.$inferSelect;
 export class AccountError extends Error { constructor(message: string, readonly status = 400) { super(message); } }
 
 /** Counts one try and refuses once `max` is passed within the window. */
-async function limit(kind: string, who: string, max: number, minutes: number) {
+export async function limit(kind: string, who: string, max: number, minutes: number) {
   const db = getDb(), key = sha(`${kind}:${who}`), now = new Date(), reset = new Date(now.getTime() + minutes * 60_000);
   const [r] = await db.insert(s.authLimits).values({ key, count: 1, resetAt: reset }).onConflictDoUpdate({
     target: s.authLimits.key,
@@ -25,6 +26,8 @@ async function limit(kind: string, who: string, max: number, minutes: number) {
   }).returning({ count: s.authLimits.count });
   if (r.count > max) throw new AccountError("Too many tries. Wait a while and try again.", 429);
 }
+/** Names that would let a player pass for the people running the site. */
+const RESERVED = /^(admin|administrator|moderator|mod|owner|dev|developer|staff|support|system|blizzard|d4nexus)[-_\d]*$/i;
 const ip = async () => (await headers()).get("x-forwarded-for")?.split(",")[0].trim() ?? "local";
 
 async function startSession(accountId: string) {
@@ -57,6 +60,7 @@ async function taken(username: string | null, email: string | null, except?: str
 }
 export async function signUp(username: string, password: string, email: string | null) {
   await limit("signup", await ip(), 10, 60);
+  if (RESERVED.test(username)) throw new AccountError("That username is reserved.", 409);
   const weak = weakPassword(password, username);
   if (weak) throw new AccountError(weak);
   const busy = await taken(username, email);
@@ -135,6 +139,23 @@ export async function finishReset(token: string, password: string) {
   const [r] = await getDb().select({ a: s.accounts }).from(s.accountResets).innerJoin(s.accounts, eq(s.accounts.id, s.accountResets.accountId)).where(and(eq(s.accountResets.tokenHash, sha(token)), gt(s.accountResets.expiresAt, new Date())));
   if (!r) throw new AccountError("That link has expired or was already used. Ask for a new one.", 410);
   await storePassword(r.a, password);
+}
+
+/** Picks an official portrait, or none. */
+export async function setPortrait(a: Account, key: string | null) {
+  if (key && !PORTRAITS.includes(key)) throw new AccountError("That portrait isn't available.");
+  await getDb().update(s.accounts).set({ avatar: key && `art:${key}` }).where(eq(s.accounts.id, a.id));
+  await getDb().delete(s.accountPictures).where(eq(s.accountPictures.accountId, a.id));
+}
+/** Redraws the upload as a small WebP, which drops location data and anything else hidden in the file. */
+export async function setPicture(a: Account, base64: string) {
+  if (a.blockedAt) throw new AccountError("This account can't upload pictures.", 403);
+  await limit("picture", a.id, 20, 60);
+  const { default: sharp } = await import("sharp");
+  const webp = await sharp(Buffer.from(base64, "base64"), { limitInputPixels: 16_000_000 }).rotate().resize(256, 256, { fit: "cover" }).webp({ quality: 82 }).toBuffer().catch(() => { throw new AccountError("That file isn't a picture we can read. Try a JPG, PNG or WebP."); });
+  const hash = createHash("sha256").update(webp).digest("hex").slice(0, 12), row = { hash, webp: webp.toString("base64") };
+  await getDb().insert(s.accountPictures).values({ accountId: a.id, ...row }).onConflictDoUpdate({ target: s.accountPictures.accountId, set: row });
+  await getDb().update(s.accounts).set({ avatar: `up:${hash}` }).where(eq(s.accounts.id, a.id));
 }
 
 export interface Progress { data: Tracker; revision: number }

@@ -96,17 +96,35 @@ Variants can also hold `runes`, `skillAllocation`, `skillOrder`, `paragon`, `mer
 
 `src/lib/sources/index.ts` defines `BuildFeedAdapter`, the shape a licensed feed must provide. No feed is connected, so nothing calls it yet. To add one, implement the adapter, register the source there, and pass its rows through `ingest()` in `src/lib/pipeline/publish.ts`, which validates, compares and versions them.
 
+## Email
+
+Password reset emails and the news digest use the same sender. Set one of these in Vercel, then redeploy:
+
+- **Gmail, no domain needed:** turn on 2-Step Verification for the Google account, create an [app password](https://support.google.com/accounts/answer/185833), and set `GMAIL_USER` to the address and `GMAIL_APP_PASSWORD` to that password. Players see the address, so use one made for the site. Gmail limits how many messages an account can send a day.
+- **Resend:** `RESEND_API_KEY`, and `DIGEST_FROM` with an address on a domain you verified there.
+- **Any other mail server:** `SMTP_URL` such as `smtps://user:password@mail.example.com:465`, and `DIGEST_FROM`.
+
+Then press "Send me a test email" in the admin dashboard.
+
 ## Email digest
 
-Sign-up stays hidden until `RESEND_API_KEY` and `DIGEST_FROM` are set. Use a sender address on a domain you have verified with Resend. Readers must confirm by email before anything is sent.
+Sign-up stays hidden until email is set up. Readers must confirm by email before anything is sent.
 
 ## Player accounts
 
-Accounts are optional and need only the database. Players pick a username and password, and may add an email to sign in with. Password reset emails switch on with the same `RESEND_API_KEY` and `DIGEST_FROM` as the digest. Until then nobody, including you, can recover a forgotten password.
+Accounts are optional and need only the database. Players pick a username and password, and may add an email to sign in with. Password reset emails switch on once email is set up. Until then nobody, including you, can recover a forgotten password.
 
 Progress is saved in the browser first and synced to `account_progress`. When two devices change it, `src/lib/tracker.ts` merges them against the last copy both had, so nothing is lost and removals stay removed.
 
-An account can also open the admin dashboard. Sign in to the account, open `/admin` with the admin password once, and press the button under "Accounts with admin access". Any admin can remove it there.
+An account can also open the admin dashboard. Sign in to the account, open `/admin` with the admin password once, and press the button under "Accounts with admin access". Any admin can remove it there. The first account given access is marked as the owner and shows a gold crown next to its name.
+
+Profile pictures are an official portrait or an upload. Uploads are redrawn as 256 px WebP files and kept in `account_pictures`.
+
+## Community
+
+Channels are listed in `src/config/community.ts`, and every class gets a chat of its own. Only admins can start threads in a channel marked `staff`. Anyone can read. Posting needs an account and is rate limited.
+
+Admins can remove, pin and lock from a post's menu. `/admin/community` holds reports, blocked accounts and removed posts, which can be put back.
 
 ## Artwork
 

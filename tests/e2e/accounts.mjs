@@ -1,5 +1,6 @@
 /** Account checks. Needs ADMIN_PASSWORD. They create and delete accounts, so point BASE_URL and DATABASE_URL at a test site and its database. */
-import { createHash, randomBytes } from "node:crypto";
+import { randomBytes } from "node:crypto";
+import { createServer } from "node:net";
 import { chromium } from "playwright-core";
 import postgres from "postgres";
 
@@ -111,9 +112,34 @@ await step("changing the password signs out the other device", async () => {
   await b.goto("/account");
   await b.getByText("You've been signed out").waitFor();
 });
-await step("a reset link works once", async () => {
-  const token = randomBytes(32).toString("base64url");
-  await sql`insert into account_resets select ${createHash("sha256").update(token).digest("base64url")}, id, now() + interval '1 hour' from accounts where username = ${name}`;
+await step("a reset email arrives and its link works once", async () => {
+  // Needs the site running with SMTP_URL=smtp://127.0.0.1:2525 and a DIGEST_FROM.
+  const inbox = [];
+  const server = createServer((c) => {
+    let data = null, buf = "";
+    c.write("220 test\r\n");
+    c.on("error", () => {});
+    c.on("data", (d) => {
+      buf += d;
+      for (let i; (i = buf.indexOf("\r\n")) >= 0;) {
+        const line = buf.slice(0, i); buf = buf.slice(i + 2);
+        if (data !== null) { if (line === ".") { inbox.push(data); data = null; c.write("250 ok\r\n"); } else data += `${line}\n`; }
+        else if (/^DATA/i.test(line)) { data = ""; c.write("354 go\r\n"); }
+        else c.write(/^QUIT/i.test(line) ? "221 bye\r\n" : "250 ok\r\n");
+      }
+    });
+  }).listen(2525);
+  await b.goto("/account");
+  await b.getByRole("button", { name: "Forgot your password?" }).click();
+  await b.getByLabel("Email on your account").fill(email);
+  await b.getByRole("button", { name: "Send reset link" }).click();
+  await b.getByText("a reset link is on its way").waitFor();
+  for (let i = 0; i < 40 && !inbox.length; i++) await b.waitForTimeout(250);
+  server.close();
+  ok(inbox.length === 1 && inbox[0].includes(`To: ${email}`), "no email");
+  const token = inbox[0].replace(/=\n/g, "").match(/reset#([\w-]{43})/)?.[1];
+  ok(token, "no link in the email");
+  ok(!(await sql`select 1 from account_resets where token_hash = ${token}`).length, "raw reset token stored");
   await b.goto(`/account/reset#${token}`);
   await b.getByLabel("New password").fill("third long password");
   await b.getByRole("button", { name: "Save new password" }).click();

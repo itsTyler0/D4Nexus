@@ -271,6 +271,12 @@ export const accounts = pgTable("accounts", {
   passwordHash: text().notNull(),
   /** Opens the admin dashboard. Granted from the dashboard itself, never at sign-up. */
   admin: boolean().notNull().default(false),
+  /** Shows the owner symbol. Held by the first account given admin access. */
+  owner: boolean().notNull().default(false),
+  /** `art:<type>:<id>` for an official portrait, or `up:<hash>` for an uploaded picture. */
+  avatar: text(),
+  /** Set when an admin stops the account from posting. Its saved progress still works. */
+  blockedAt: timestamp({ withTimezone: true }),
   createdAt: now(),
 });
 const accountId = () => uuid().notNull().references(() => accounts.id, { onDelete: "cascade" });
@@ -280,3 +286,11 @@ export const accountResets = pgTable("account_resets", { tokenHash: text().prima
 export const accountProgress = pgTable("account_progress", { accountId: accountId().primaryKey(), data: jsonb().$type<Tracker>().notNull(), revision: integer().notNull().default(1), updatedAt: now() });
 /** Shared counters, so sign-in limits hold across server instances. Keys are hashed. */
 export const authLimits = pgTable("auth_limits", { key: text().primaryKey(), count: integer().notNull(), resetAt: timestamp({ withTimezone: true }).notNull() });
+export const accountPictures = pgTable("account_pictures", { accountId: accountId().primaryKey(), hash: text().notNull(), webp: text().notNull() });
+
+/* ---------- community ---------- */
+/** Posts outlive a deleted account, without its name. `removedAt` is set by an admin and can be undone. */
+const post = () => ({ authorId: uuid().references(() => accounts.id, { onDelete: "set null" }), body: text().notNull(), createdAt: now(), editedAt: timestamp({ withTimezone: true }), removedAt: timestamp({ withTimezone: true }) });
+export const threads = pgTable("threads", { id: serial().primaryKey(), channel: text().notNull(), title: text().notNull(), ...post(), pinned: boolean().notNull().default(false), locked: boolean().notNull().default(false), lastPostAt: now() }, (t) => [index("threads_channel_idx").on(t.channel, t.lastPostAt), index("threads_author_idx").on(t.authorId)]);
+export const replies = pgTable("replies", { id: serial().primaryKey(), threadId: integer().notNull().references(() => threads.id, { onDelete: "cascade" }), ...post() }, (t) => [index("replies_thread_idx").on(t.threadId, t.id), index("replies_author_idx").on(t.authorId)]);
+export const reports = pgTable("reports", { id: serial().primaryKey(), threadId: integer().references(() => threads.id, { onDelete: "cascade" }), replyId: integer().references(() => replies.id, { onDelete: "cascade" }), reporterId: accountId(), reason: text().notNull(), createdAt: now(), resolvedAt: timestamp({ withTimezone: true }) }, (t) => [index("reports_open_idx").on(t.resolvedAt), index("reports_reporter_idx").on(t.reporterId)]);

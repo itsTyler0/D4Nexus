@@ -2,12 +2,14 @@
 import { CircleUserRound } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useId, useState, type ReactNode } from "react";
-import { changeEmail, changePassword, deleteAccount, forgot, refresh, resetPassword, signIn, signOut, signUp, useAccount } from "@/lib/client/account";
+import { changeEmail, changePassword, choosePortrait, deleteAccount, forgot, refresh, resetPassword, signIn, signOut, signUp, uploadPicture, useAccount } from "@/lib/client/account";
+import { portrait, portraitName, PORTRAITS } from "@/lib/avatar";
+import { Avatar, Badge } from "./player";
 
 export function AccountLink() {
   const { user, status } = useAccount();
   const label = user ? `Account: ${user.username}` : "Sign in";
-  return <Link href="/account" prefetch={false} className="btn shrink-0 !px-2 sm:!px-3" aria-label={label}><CircleUserRound aria-hidden className="size-4.5" /><span className="max-w-32 truncate max-sm:hidden">{user?.username ?? (status === "expired" ? "Sign in again" : "Sign in")}</span></Link>;
+  return <Link href="/account" prefetch={false} className="btn shrink-0 !px-2 sm:!px-3" aria-label={label}>{user ? <Avatar player={user} size={24} /> : <CircleUserRound aria-hidden className="size-4.5" />}<span className="max-w-32 truncate max-sm:hidden">{user?.username ?? (status === "expired" ? "Sign in again" : "Sign in")}</span>{user && <Badge player={user} />}</Link>;
 }
 
 function Field({ label, name, hint, ...rest }: { label: string; name: string; hint?: ReactNode } & React.InputHTMLAttributes<HTMLInputElement>) {
@@ -82,7 +84,7 @@ function Signed() {
   return (
     <div className="grid items-start gap-4 lg:grid-cols-2">
       <section className="panel space-y-3 p-5">
-        <h2 className="text-3xl break-all">{user.username}</h2>
+        <div className="flex items-center gap-3"><Avatar player={user} size={64} /><div className="min-w-0"><h2 className="text-3xl break-all">{user.username}</h2><Badge player={user} label /></div></div>
         <p role="status" className="text-ash">{SYNC[sync]}</p>
         <p className="text-ash">Owned gear, favorites, wishlist, farming plans, keys and skill points follow you to any device you sign in on.</p>
         <div className="flex flex-wrap gap-2"><Link href="/favorites" className="btn btn-main">Your saved things</Link>
@@ -91,6 +93,7 @@ function Signed() {
         <p className="text-sm text-dust">Signing out clears your progress from this browser. Your account keeps it.</p>
         {bad && <p role="alert" className="text-[#f0939b]">{bad}</p>}
       </section>
+      <Picture />
       <section className="panel p-5">
         <h2 className="mb-3 text-2xl">Email</h2>
         <Form key={user.email ?? ""} button="Save email" done="Email saved." go={(v) => changeEmail(v("email"), v("current"))}>
@@ -107,11 +110,32 @@ function Signed() {
       </section>
       <section className="panel p-5">
         <details><summary className="cursor-pointer font-display text-2xl">Delete account</summary>
-          <p className="my-3 text-ash">This removes your username, email and saved progress from the site for good. This browser keeps its copy of your progress.</p>
+          <p className="my-3 text-ash">This removes your username, email and saved progress from the site for good. This browser keeps its copy of your progress. Anything you posted in the community stays, without your name.</p>
           <Form danger button="Delete my account" go={(v) => deleteAccount(v("current"))}><Field label="Current password" name="current" {...nowPassword} /></Form>
         </details>
       </section>
     </div>
+  );
+}
+
+function Picture() {
+  const { user } = useAccount();
+  const [busy, setBusy] = useState(false);
+  const [note, setNote] = useState<{ bad: boolean; text: string } | null>(null);
+  const run = async (job: Promise<string | null>) => { setBusy(true); setNote(null); const bad = await job; setBusy(false); setNote(bad ? { bad: true, text: bad } : { bad: false, text: "Picture saved." }); };
+  return (
+    <section className="panel space-y-3 p-5" aria-busy={busy}>
+      <h2 className="text-2xl">Profile picture</h2>
+      <p className="text-ash">Shown next to your name in the community. Pick a portrait or upload your own.</p>
+      <div className="flex max-h-56 flex-wrap gap-2 overflow-y-auto p-1">
+        {PORTRAITS.map((k) => { const src = portrait(k)!.src; return <button key={k} type="button" disabled={busy} title={portraitName(k)} aria-label={portraitName(k)} aria-pressed={user?.src === src} className="rounded-full outline-offset-2 aria-pressed:outline-2 aria-pressed:outline-r-unique" onClick={() => void run(choosePortrait(k))}><Avatar player={{ username: portraitName(k), src }} size={52} /></button>; })}
+      </div>
+      <div className="flex flex-wrap gap-2">
+        <label className={`btn cursor-pointer focus-within:outline-2 ${busy ? "opacity-50" : ""}`}>{busy ? "One moment" : "Upload a picture"}<input type="file" accept="image/*" disabled={busy} className="sr-only" onChange={(e) => { const f = e.target.files?.[0]; e.target.value = ""; if (f) void run(uploadPicture(f)); }} /></label>
+        {user?.src && <button className="btn" disabled={busy} onClick={() => void run(choosePortrait(null))}>Remove picture</button>}
+      </div>
+      <p role={note?.bad ? "alert" : "status"} className={note ? (note.bad ? "text-[#f0939b]" : "text-bone") : "sr-only"}>{note?.text}</p>
+    </section>
   );
 }
 
