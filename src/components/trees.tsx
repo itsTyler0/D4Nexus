@@ -1,9 +1,13 @@
 "use client";
 import { RotateCw } from "lucide-react";
 import { useEffect, useMemo, useState, type ReactNode } from "react";
+import upgradeIcons from "@data/generated/icon-upgrades.json";
+import { iconOf, toIcon } from "@/lib/art";
+import type { IconIndex } from "@/lib/icon-registry";
 import { setPoints, useTracker } from "@/lib/client/store";
 import type { ClassTrees, ParagonNode, Tree, TreeNode, Variant, WarPlan } from "@/lib/types";
 import { Graph, type GNode } from "./graph";
+import { ArtImage } from "./icons";
 import { GameText } from "./text";
 import { Notice } from "./ui";
 
@@ -26,13 +30,15 @@ function Loading({ error, retry }: { error: boolean; retry: () => void }) {
 const KIND: Record<TreeNode["kind"], string> = { active: "Skill", upgrade: "Skill upgrade", modifier: "Skill modifier", passive: "Passive", hub: "Path node" };
 const COLOR: Record<TreeNode["kind"], string> = { active: "#c9414c", upgrade: "#dcb25c", modifier: "#7fa0ef", passive: "#84b07a", hub: "#6b5f66" };
 const EMPTY: number[] = [];
+const nodeIcon = (n: TreeNode, classId?: string) => (!classId ? null : n.kind === "active" && n.skillId ? iconOf("skill", n.skillId) : n.kind === "upgrade" ? toIcon((upgradeIcons as unknown as IconIndex)[`upgrade:${classId}-${n.id}`]) : null);
 
-function NodeCard({ n, rank, order, children }: { n: TreeNode; rank?: number; order?: number; children?: ReactNode }) {
-  return <div className="text-sm leading-snug"><p className="font-display text-xl leading-tight">{n.name || KIND[n.kind]}</p><p className="text-ash">{KIND[n.kind]}{n.kind !== "hub" && `, ${rank ?? 0} of ${n.maxRanks} rank${n.maxRanks > 1 ? "s" : ""}`}{order ? `, point ${order}` : ""}</p>{n.description && <p className="mt-2 text-ash"><GameText text={n.description} /></p>}{children}</div>;
+function NodeCard({ n, classId, rank, order, children }: { n: TreeNode; classId?: string; rank?: number; order?: number; children?: ReactNode }) {
+  const icon = nodeIcon(n, classId);
+  return <div className="text-sm leading-snug"><div className="flex gap-3">{icon && <span className="tile tile-icon size-13"><ArtImage art={icon} /></span>}<div className="min-w-0"><p className="font-display text-xl leading-tight">{n.name || KIND[n.kind]}</p><p className="text-ash">{KIND[n.kind]}{n.kind !== "hub" && `, ${rank ?? 0} of ${n.maxRanks} rank${n.maxRanks > 1 ? "s" : ""}`}{order ? `, point ${order}` : ""}</p></div></div>{n.description && <p className="mt-2 text-ash"><GameText text={n.description} /></p>}{children}</div>;
 }
 
 /** Shared by the skill tree and War Plans: same node model, same personal planning. */
-function TreeViewer({ tree, storeKey, imported, order, highlight, label, unit, note }: { tree: Tree; storeKey: string; imported?: Record<string, number>; order?: number[]; highlight?: Set<string>; label: string; unit: number; note: ReactNode }) {
+function TreeViewer({ tree, classId, storeKey, imported, order, highlight, label, unit, note }: { tree: Tree; /** Set for skill trees, whose nodes have game icons. */ classId?: string; storeKey: string; imported?: Record<string, number>; order?: number[]; highlight?: Set<string>; label: string; unit: number; note: ReactNode }) {
   const t = useTracker();
   const [sel, setSel] = useState<number | null>(null);
   const [q, setQ] = useState("");
@@ -43,8 +49,9 @@ function TreeViewer({ tree, storeKey, imported, order, highlight, label, unit, n
   const s = q.trim().toLowerCase();
   const nodes = useMemo<GNode[]>(() => tree.nodes.map((n) => {
     const hit = s.length > 1 && n.name.toLowerCase().includes(s);
-    return { id: String(n.id), x: n.x, y: n.y, r: unit * ({ active: 0.95, upgrade: 0.6, modifier: 0.5, passive: 0.7, hub: 0.25 }[n.kind]), shape: n.kind === "active" ? "square" : n.kind === "upgrade" ? "diamond" : "circle", color: COLOR[n.kind], label: n.name, on: (ranks.get(n.id) ?? 0) > 0, lit: n.kind === "active" && !!n.skillId && highlight?.has(n.skillId), ring: hit, dim: s.length > 1 && !hit, text: n.kind === "active" || (n.kind === "passive" && !highlight) ? n.name : undefined };
-  }), [tree, ranks, highlight, s, unit]);
+    const img = nodeIcon(n, classId)?.src;
+    return { img, id: String(n.id), x: n.x, y: n.y, r: unit * ({ active: 0.95, upgrade: 0.6, modifier: 0.5, passive: 0.7, hub: 0.25 }[n.kind]), shape: n.kind === "active" || img ? "square" : n.kind === "upgrade" ? "diamond" : "circle", color: COLOR[n.kind], label: n.name, on: (ranks.get(n.id) ?? 0) > 0, lit: n.kind === "active" && !!n.skillId && highlight?.has(n.skillId), ring: hit, dim: s.length > 1 && !hit, text: n.kind === "active" || (n.kind === "passive" && !highlight) ? n.name : undefined };
+  }), [tree, classId, ranks, highlight, s, unit]);
   const edges = useMemo(() => tree.edges.map(([a, b]) => [String(a), String(b)] as [string, string]), [tree]);
   const hits = s.length > 1 ? tree.nodes.filter((n) => n.name.toLowerCase().includes(s)) : [];
   const focusNode = hits.length === 1 ? hits[0] : null;
@@ -60,9 +67,9 @@ function TreeViewer({ tree, storeKey, imported, order, highlight, label, unit, n
       {!imported && <Notice>{note}</Notice>}
       <div className="flex flex-wrap items-center gap-3"><input className="field !w-64 max-sm:!w-full" type="search" placeholder="Find a node" aria-label={`Search ${label}`} value={q} onChange={(e) => setQ(e.target.value)} />{s.length > 1 && <span className="num text-ash">{hits.length} found</span>}<span className="num text-ash">{spent} point{spent === 1 ? "" : "s"} {imported ? "in this build" : "in your plan"}</span>{!imported && spent > 0 && <button className="btn" onClick={() => setPoints(storeKey, [])}>Clear my plan</button>}</div>
       <div className="grid gap-3 lg:grid-cols-[minmax(0,1fr)_19rem]">
-        <Graph tall label={label} unit={unit} nodes={nodes} edges={edges} selected={sel === null ? null : String(sel)} onSelect={(id) => setSel(Number(id))} focus={focusNode && { x: focusNode.x - unit * 9, y: focusNode.y - unit * 9, w: unit * 18, h: unit * 18 }} tip={(id) => { const n = byId.get(Number(id)); return n && (n.kind !== "hub" || n.name) ? <NodeCard n={n} rank={ranks.get(n.id)} order={order ? order.indexOf(n.id) + 1 || undefined : undefined} /> : null; }} />
+        <Graph tall label={label} unit={unit} nodes={nodes} edges={edges} selected={sel === null ? null : String(sel)} onSelect={(id) => setSel(Number(id))} focus={focusNode && { x: focusNode.x - unit * 9, y: focusNode.y - unit * 9, w: unit * 18, h: unit * 18 }} tip={(id) => { const n = byId.get(Number(id)); return n && (n.kind !== "hub" || n.name) ? <NodeCard classId={classId} n={n} rank={ranks.get(n.id)} order={order ? order.indexOf(n.id) + 1 || undefined : undefined} /> : null; }} />
         <div className="space-y-3">
-          <div className="panel p-3.5">{node ? <NodeCard n={node} rank={rank}>{reqs.length > 0 && <p className="mt-2 text-dust">Connects to {[...new Set(reqs.map((r) => r.name))].join(", ")}.</p>}{node.exclusive !== undefined && <p className="mt-2 text-dust">Choose one from this group.</p>}{!imported && node.kind !== "hub" && <div className="mt-3 flex items-center gap-2"><button className="btn" disabled={!rank} onClick={sub}>Remove</button><button className="btn btn-main" disabled={rank >= node.maxRanks || !linked} onClick={add}>Add point</button></div>}{!linked && !imported && node.kind !== "hub" && <p className="mt-2 text-[#e5cfa3]">Add a point to a connected node first.</p>}</NodeCard> : <p className="text-ash">Select a node to read it{imported ? "" : " and plan your own points"}. Drag to pan, scroll or pinch to zoom.</p>}</div>
+          <div className="panel p-3.5">{node ? <NodeCard classId={classId} n={node} rank={rank}>{reqs.length > 0 && <p className="mt-2 text-dust">Connects to {[...new Set(reqs.map((r) => r.name))].join(", ")}.</p>}{node.exclusive !== undefined && <p className="mt-2 text-dust">Choose one from this group.</p>}{!imported && node.kind !== "hub" && <div className="mt-3 flex items-center gap-2"><button className="btn" disabled={!rank} onClick={sub}>Remove</button><button className="btn btn-main" disabled={rank >= node.maxRanks || !linked} onClick={add}>Add point</button></div>}{!linked && !imported && node.kind !== "hub" && <p className="mt-2 text-[#e5cfa3]">Add a point to a connected node first.</p>}</NodeCard> : <p className="text-ash">Select a node to read it{imported ? "" : " and plan your own points"}. Drag to pan, scroll or pinch to zoom.</p>}</div>
           <ul className="panel grid grid-cols-2 gap-x-3 gap-y-1 p-3.5 text-sm text-ash">{(Object.keys(KIND) as TreeNode["kind"][]).filter((k) => tree.nodes.some((n) => n.kind === k)).map((k) => <li key={k} className="flex items-center gap-2"><span className="size-3 border-2" style={{ borderColor: COLOR[k], borderRadius: k === "active" || k === "upgrade" ? 0 : 9, transform: k === "upgrade" ? "rotate(45deg) scale(.8)" : undefined }} />{KIND[k]}</li>)}<li className="col-span-2">Filled nodes have points{highlight ? ". White outlines are this build's skills." : "."}</li></ul>
           {order && <div className="panel p-3.5"><p className="font-medium">Point order</p><ol className="mt-1 max-h-60 list-decimal overflow-y-auto pl-6 text-sm text-ash">{order.map((id, i) => <li key={i}>{byId.get(id)?.name}</li>)}</ol></div>}
         </div>
@@ -75,7 +82,7 @@ export function SkillTree({ classId, variant, sourceName }: { classId: string; v
   const { trees, error, retry } = useTrees(classId);
   const hl = useMemo(() => new Set(variant.skills), [variant]);
   if (!trees) return <Loading error={error} retry={retry} />;
-  return <TreeViewer key={classId} tree={trees.skillTree} storeKey={`${classId}:skills`} imported={variant.skillAllocation} order={variant.skillOrder} highlight={hl} label="Skill tree" unit={260} note={<>This is the class&apos;s real current tree with the build&apos;s skills outlined. {sourceName} doesn&apos;t let us import point allocations, so none are shown. You can plan your own here.</>} />;
+  return <TreeViewer key={classId} classId={classId} tree={trees.skillTree} storeKey={`${classId}:skills`} imported={variant.skillAllocation} order={variant.skillOrder} highlight={hl} label="Skill tree" unit={260} note={<>This is the class&apos;s real current tree with the build&apos;s skills outlined. {sourceName} doesn&apos;t let us import point allocations, so none are shown. You can plan your own here.</>} />;
 }
 export function WarPlans({ plans, variant, sourceName }: { plans: WarPlan[]; variant: Variant; sourceName: string }) {
   const [id, setId] = useState(plans[0].id);

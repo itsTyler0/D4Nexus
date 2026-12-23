@@ -18,12 +18,16 @@ jobs:
       - run: bash scripts/sync-game-data.sh
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
+      # Finds icons for anything new. An icon host being down must not hold back the data.
+      - name: Look for new game icons
+        continue-on-error: true
+        run: npm run icons:sync
       # Keeps the bundled fallback, and the "already have this version" check, up to date.
       - name: Save the new data files
         run: |
-          git diff --quiet -- data/generated && exit 0
+          git add data/generated public/icons
+          git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/generated
           git commit -m "Update game data to $(node -p "require('./data/generated/meta.json').gameBuild")"
           git push

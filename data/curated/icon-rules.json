@@ -1,0 +1,56 @@
+{
+ "use": {
+  "item:assassins-stride": "https://raw.githubusercontent.com/Howard-Starfield/diablo4icons/main/Rogue/Assassin's%20Stride.webp",
+  "item:bands-of-ichorous-rose": "https://raw.githubusercontent.com/Howard-Starfield/diablo4icons/main/Rogue/Bands%20of%20Ichorous%20Rose.webp",
+  "item:bane-of-ahjad-den": "https://raw.githubusercontent.com/Howard-Starfield/diablo4icons/main/Barb/3576379010.webp",
+  "item:black-river": "https://raw.githubusercontent.com/Howard-Starfield/diablo4icons/main/Necro/Black%20River.webp",
+  "item:blue-rose": "https://raw.githubusercontent.com/Howard-Starfield/diablo4icons/main/Sorcerer/Blue%20Rose.webp",
+  "item:deathless-visage": "https://raw.githubusercontent.com/Howard-Starfield/diablo4icons/main/Necro/Deathless%20Visage.webp",
+  "item:deathspeakers-pendant": "https://raw.githubusercontent.com/Howard-Starfield/diablo4icons/main/Necro/Deathspeaker's%20Pendant.webp",
+  "item:flickerstep": "https://raw.githubusercontent.com/Howard-Starfield/diablo4icons/main/General/Flickerstep.webp",
+  "item:gathlens-birthright": "https://raw.githubusercontent.com/Howard-Starfield/diablo4icons/main/druid/Gathlen's%20Birthright.webp",
+  "item:gloves-of-the-illuminator": "https://raw.githubusercontent.com/Howard-Starfield/diablo4icons/main/Sorcerer/Gloves%20of%20the%20Illuminator.webp",
+  "item:greaves-of-the-empty-tomb": "https://raw.githubusercontent.com/Howard-Starfield/diablo4icons/main/Necro/Greaves%20of%20the%20Empty%20Tomb.webp",
+  "item:indiras-memory": "https://raw.githubusercontent.com/Howard-Starfield/diablo4icons/main/Necro/Indira's%20Memory.webp",
+  "item:mad-wolfs-glee": "https://raw.githubusercontent.com/Howard-Starfield/diablo4icons/main/druid/Mad%20Wolf's%20Glee.webp",
+  "item:mantle-of-mountains-fury": "https://raw.githubusercontent.com/Howard-Starfield/diablo4icons/main/Barb/700667026.webp",
+  "item:mutilator-plate": "https://raw.githubusercontent.com/Howard-Starfield/diablo4icons/main/Necro/Mutilator%20Plate.webp",
+  "item:okuns-catalyst": "https://raw.githubusercontent.com/Howard-Starfield/diablo4icons/main/Sorcerer/Okun's%20Catalyst.webp",
+  "item:ring-of-mendeln": "https://raw.githubusercontent.com/Howard-Starfield/diablo4icons/main/Necro/Ring%20of%20Mendeln.webp",
+  "item:rotting-lightbringer": "https://raw.githubusercontent.com/Howard-Starfield/diablo4icons/main/druid/Rotting%20Lightbringer.webp",
+  "item:soulbrand": "https://raw.githubusercontent.com/Howard-Starfield/diablo4icons/main/General/Soulbrand.webp",
+  "item:tempest-roar": "https://raw.githubusercontent.com/Howard-Starfield/diablo4icons/main/druid/Tempest%20Roar.webp",
+  "item:vasilys-prayer": "https://raw.githubusercontent.com/Howard-Starfield/diablo4icons/main/druid/Vasily's%20Prayer.webp",
+  "skill:warlock-command-valloch": "https://sunderarmor.com/DIABLO4/Skills/VoH2/summon_vollach.png"
+ },
+ "skip": {
+  "item:eye-of-baal": "The source shows nearly the same picture as Strike of Stormhorn, but the game data gives the two different icons.",
+  "item:greenwalkers-signet": "The source shows nearly the same picture as Earthbreaker, but the game data gives the two different icons.",
+  "skill:warlock-rampage": "The source's Rampage icon belongs to the mercenary Varyana.",
+  "mercskill:raheir-shield-charge": "The source's Shield Charge icon belongs to the Paladin.",
+  "mercskill:varyana-whirlwind": "The source's Whirlwind icon belongs to the Barbarian.",
+  "item:base-helm": "The source's file shows a sword hilt, not a helm."
+ },
+ "shared": [
+  [
+   "item:onyx-soul",
+   "item:shanars-resonance"
+  ],
+  [
+   "item:the-mortacrux",
+   "item:the-umbracrux"
+  ],
+  [
+   "item:the-third-blade",
+   "item:shard-of-verathiel"
+  ],
+  [
+   "item:the-basilisk",
+   "item:vox-omnium"
+  ],
+  [
+   "item:tibaults-will",
+   "item:tassets-of-the-dawning-sky"
+  ]
+ ]
+}

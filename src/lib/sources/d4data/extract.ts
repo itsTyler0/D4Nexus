@@ -378,7 +378,7 @@ export class D4DataReader {
       if (r.eType === 1) {
         const mod = (this.power(p)?.arMods ?? []).find((m: any) => m.szName === r.szPowerMod);
         const k = `Mod${mod?.dwModId ?? 0}`;
-        return { ...base, kind: /_Side\d/.test(n.gbidReward.name) ? "modifier" : "upgrade", name: this.clean(t[`${k}_Name`]) || skillName, description: renderGameText(t[`${k}_Description`] ?? "", res), skillId, maxRanks: r.dwMaxTalentRanks ?? 1 };
+        return { ...base, kind: /_Side\d/.test(n.gbidReward.name) ? "modifier" : "upgrade", name: this.clean(t[`${k}_Name`]) || skillName, description: renderGameText(t[`${k}_Description`] ?? "", res), skillId, maxRanks: r.dwMaxTalentRanks ?? 1, ...(mod?.hIconNormalOverride ? { icon: mod.hIconNormalOverride } : {}) };
       }
       const passive = !!this.power(p)?.bIsPassive || r.eType === 2;
       return { ...base, kind: passive ? "passive" : "active", name: skillName, description: renderGameText(t.desc ?? "", res), skillId, maxRanks: r.dwMaxTalentRanks ?? 1 };

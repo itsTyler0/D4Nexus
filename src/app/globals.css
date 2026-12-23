@@ -54,6 +54,8 @@ button:disabled { cursor: not-allowed; }
   .tile[data-rarity="mythic"] { --tc: var(--color-r-mythic); }
   .tile[data-rarity="set"] { --tc: var(--color-r-set); }
   .tile img { width: 100%; height: 100%; object-fit: cover; }
+  .tile-icon img { object-fit: contain; padding: 4%; filter: drop-shadow(0 1px 1px #000b); }
+  .tile-icon[data-rarity] { background: radial-gradient(circle at 50% 42%, color-mix(in srgb, var(--tc) 26%, #0f0c0f), #0d0b0d 78%); }
   .tile-round { border-radius: 50%; border-color: #57504f; }
   .tile-blank { font-family: var(--font-display); font-weight: 600; color: color-mix(in srgb, var(--tc) 55%, #b9aea6); background: color-mix(in srgb, var(--tc) 11%, #0f0c0f); }
 

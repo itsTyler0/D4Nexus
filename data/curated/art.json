@@ -1429,7 +1429,7 @@
   "title": "Diablo IV campfire artwork, supplied by the site owner",
   "uses": [
    {
-    "art": "scene:builds/wide",
+    "art": "scene:campfire/wide",
     "box": [
      0,
      0,
@@ -1742,6 +1742,121 @@
      1080
     ],
     "subject": 0.45
+   }
+  ]
+ },
+ {
+  "file": "art-src/meta-builds.webp",
+  "title": "Diablo IV battle artwork, supplied by the site owner",
+  "uses": [
+   {
+    "art": "scene:builds/wide",
+    "box": [
+     0,
+     0,
+     3173,
+     1954
+    ],
+    "subject": 0.5
+   }
+  ]
+ },
+ {
+  "file": "art-src/urivar.webp",
+  "title": "Urivar artwork, supplied by the site owner",
+  "uses": [
+   {
+    "art": "boss:urivar/thumb",
+    "box": [
+     690,
+     0,
+     320,
+     320
+    ]
+   },
+   {
+    "art": "boss:urivar/card",
+    "box": [
+     150,
+     10,
+     1040,
+     520
+    ]
+   },
+   {
+    "art": "boss:urivar/hero",
+    "box": [
+     5,
+     10,
+     1195,
+     701
+    ]
+   }
+  ]
+ },
+ {
+  "file": "art-src/lord-zir.webp",
+  "title": "Lord Zir artwork, supplied by the site owner",
+  "uses": [
+   {
+    "art": "boss:lord-zir/thumb",
+    "box": [
+     630,
+     145,
+     250,
+     250
+    ]
+   },
+   {
+    "art": "boss:lord-zir/card",
+    "box": [
+     180,
+     20,
+     1000,
+     500
+    ]
+   },
+   {
+    "art": "boss:lord-zir/hero",
+    "box": [
+     0,
+     0,
+     1200,
+     675
+    ]
+   }
+  ]
+ },
+ {
+  "file": "art-src/harbinger-of-hatred.webp",
+  "title": "Harbinger of Hatred artwork, supplied by the site owner",
+  "uses": [
+   {
+    "art": "boss:harbinger/thumb",
+    "box": [
+     1210,
+     250,
+     350,
+     350
+    ]
+   },
+   {
+    "art": "boss:harbinger/card",
+    "box": [
+     400,
+     20,
+     1260,
+     630
+    ]
+   },
+   {
+    "art": "boss:harbinger/hero",
+    "box": [
+     330,
+     0,
+     1589,
+     880
+    ]
    }
   ]
  }

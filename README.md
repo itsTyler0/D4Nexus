@@ -2,7 +2,7 @@
 
 A Diablo IV companion site: pick a build, mark what you own, and get the bosses to farm, in order, with the keys to bring. It also has a boss loot table, item and boss databases, a Torment optimizer, build and class pages, official news and an admin dashboard.
 
-Next.js, TypeScript, Tailwind CSS, Postgres and Drizzle. It is an unofficial fan project and uses no Blizzard artwork.
+Next.js, TypeScript, Tailwind CSS, Postgres and Drizzle. It is an unofficial, noncommercial fan project. Diablo IV artwork and icons in it belong to Blizzard Entertainment and are not covered by any license for this code.
 
 ## Run it on your computer
 
@@ -125,6 +125,17 @@ Profile pictures are an official portrait or an upload. Uploads are redrawn as 2
 Channels are listed in `src/config/community.ts`, and every class gets a chat of its own. Only admins can start threads in a channel marked `staff`. Anyone can read. Posting needs an account and is rate limited.
 
 Admins can remove, pin and lock from a post's menu. `/admin/community` holds reports, blocked accounts and removed posts, which can be put back.
+
+## Game icons
+
+`npm run icons:sync` gives every class, skill, skill upgrade, item, key and mercenary skill its game icon. It saves local copies in `public/icons`, writes the registry `data/generated/icons.json` (entity, game ID, source address, checksum), and lists everything still missing with the reason. Admins can read the same list at `/admin/icons`. Downloads are cached in `.cache/icons`, and an icon that already works is never dropped because a source is down.
+
+The 6-hour game data workflow runs it too, so a new season's items get icons once the sources have them. The files reach the live site with the next deployment.
+
+- `data/curated/icon-rules.json` holds the exceptions: `use` picks an exact file for an entity, `skip` blocks a wrong one, and `shared` lists entities that really share a picture. Any other picture used twice is rejected.
+- `data/curated/aspect-types.json` says which Codex of Power type an aspect belongs to. Aspects show the icon of their type, not one of their own.
+
+These are Blizzard's game files, collected by fan sites. Blizzard has not licensed them to this project and can ask for their removal. To take them all down, delete `public/icons`, `data/generated/icons.json` and replace `data/generated/icon-index.json` with `{}`. The site then falls back to official images and lettered tiles.
 
 ## Artwork
 

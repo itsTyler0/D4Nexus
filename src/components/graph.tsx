@@ -3,7 +3,7 @@ import { Maximize, Minus, Plus, RotateCcw } from "lucide-react";
 import { memo, useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { useTipActions } from "./tooltip";
 
-export interface GNode { id: string; x: number; y: number; r: number; shape: "circle" | "square" | "diamond"; color: string; label: string; on?: boolean; lit?: boolean; dim?: boolean; ring?: boolean; text?: string }
+export interface GNode { id: string; x: number; y: number; r: number; shape: "circle" | "square" | "diamond"; color: string; label: string; on?: boolean; lit?: boolean; dim?: boolean; ring?: boolean; text?: string; /** Address of the game icon drawn inside the shape. */ img?: string }
 interface View { k: number; x: number; y: number }
 
 const Layer = memo(function Layer({ nodes, edges, captions, selected, unit }: { nodes: GNode[]; edges: { a: GNode; b: GNode }[]; captions: { x: number; y: number; text: string }[]; selected: string | null; unit: number }) {
@@ -17,6 +17,7 @@ const Layer = memo(function Layer({ nodes, edges, captions, selected, unit }: { 
             {n.ring && <circle cx={n.x} cy={n.y} r={n.r * 1.45} fill="none" stroke="#e0555c" strokeWidth={unit * 0.16} />}
             {selected === n.id && <circle cx={n.x} cy={n.y} r={n.r * 1.6} fill="none" stroke="#fff" strokeDasharray={`${unit * 0.5} ${unit * 0.3}`} strokeWidth={unit * 0.14} />}
             {n.shape === "circle" ? <circle cx={n.x} cy={n.y} r={n.r} {...p} /> : n.shape === "square" ? <rect x={n.x - n.r} y={n.y - n.r} width={n.r * 2} height={n.r * 2} {...p} /> : <path d={`M${n.x} ${n.y - n.r * 1.2}L${n.x + n.r * 1.2} ${n.y}L${n.x} ${n.y + n.r * 1.2}L${n.x - n.r * 1.2} ${n.y}Z`} {...p} />}
+            {n.img && <image href={n.img} x={n.x - n.r} y={n.y - n.r} width={n.r * 2} height={n.r * 2} opacity={n.on || n.lit || selected === n.id ? 1 : 0.72} />}
           </g>
         );
       })}

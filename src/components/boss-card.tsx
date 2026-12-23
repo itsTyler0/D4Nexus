@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { artOf } from "@/lib/art";
+import { artOf, iconOf } from "@/lib/art";
 import { placeOf, type FarmIndex } from "@/lib/farming";
 import type { Boss, Torment } from "@/lib/types";
 import { FavoriteButton } from "./actions";
@@ -8,7 +8,7 @@ import { Entity } from "./tooltip";
 
 export function BossCard({ b, ix, torments }: { b: Boss; ix: FarmIndex; torments: Torment[] }) {
   const pool = (ix.byBoss.get(b.id) ?? []).filter((d) => d.confidence === "confirmed").map((d) => ix.item.get(d.itemId)!);
-  const shown = [...pool].sort((x, y) => Number(!!artOf("item", y.id, "icon")) - Number(!!artOf("item", x.id, "icon"))).slice(0, 6);
+  const shown = [...pool].sort((x, y) => Number(!!iconOf("item", y.id)) - Number(!!iconOf("item", x.id))).slice(0, 6);
   const from = torments.find((t) => t.id >= b.minTorment);
   return (
     <article className="panel flex h-full flex-col overflow-hidden transition-colors hover:border-steel">

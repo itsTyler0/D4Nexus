@@ -11,7 +11,7 @@ import { ACTIVITY } from "./build-card";
 import { CodexGate } from "./codex";
 import { FarmRoute, NeedList, Progress } from "./farm-route";
 import { ClassArt } from "./background";
-import { Backdrop, ClassEmblem, ItemIcon, MercenaryIcon } from "./icons";
+import { Backdrop, ClassEmblem, ItemIcon, MercenaryIcon, MercenarySkillIcon } from "./icons";
 import { GameText } from "./text";
 import { Entity, useTip } from "./tooltip";
 import { Paragon, SkillTree, WarPlans } from "./trees";
@@ -156,11 +156,11 @@ function Mercs({ mercs, variant, sourceName }: BuildViewProps & { variant: Varia
 }
 function MercCard({ m, role, picks, note }: { m: Mercenary; role?: string; picks: string[]; note?: string }) {
   const has = (s: Mercenary["skills"][number]) => picks.includes(s.id);
-  return <article className="panel p-4"><div className="flex items-center gap-3"><MercenaryIcon id={m.id} name={m.name} size={96} /><div>{role && <p className="text-sm text-r-unique">{role}</p>}<h3 className="text-2xl">{m.name}</h3><p className="text-ash">{m.title}</p></div></div>{note && <p className="mt-2 text-ash">{note}</p>}<ul className="mt-3 flex flex-wrap gap-1.5">{m.skills.map((s) => <MercSkill key={s.id} s={s} on={has(s)} />)}</ul></article>;
+  return <article className="panel p-4"><div className="flex items-center gap-3"><MercenaryIcon id={m.id} name={m.name} size={96} /><div>{role && <p className="text-sm text-r-unique">{role}</p>}<h3 className="text-2xl">{m.name}</h3><p className="text-ash">{m.title}</p></div></div>{note && <p className="mt-2 text-ash">{note}</p>}<ul className="mt-3 flex flex-wrap gap-1.5">{m.skills.map((s) => <MercSkill key={s.id} mercId={m.id} s={s} on={has(s)} />)}</ul></article>;
 }
-function MercSkill({ s, on }: { s: Mercenary["skills"][number]; on: boolean }) {
-  const tip = useTip(() => <div className="text-sm leading-snug"><p className="font-display text-xl">{s.name}</p><p className="text-dust">{s.passive ? "Passive" : "Active"}{on ? ", picked by this build" : ""}</p><p className="mt-2 text-ash"><GameText text={s.description} /></p></div>);
-  return <li><button type="button" {...tip} className={`chip ${on ? "!border-[#a87332] !bg-[#35230f] !text-[#f3cd95]" : ""}`}>{s.name}{on && <span className="sr-only"> (selected)</span>}</button></li>;
+function MercSkill({ mercId, s, on }: { mercId: string; s: Mercenary["skills"][number]; on: boolean }) {
+  const tip = useTip(() => <div className="text-sm leading-snug"><div className="flex items-center gap-3"><MercenarySkillIcon id={`${mercId}-${s.id}`} name={s.name} size={52} /><div><p className="font-display text-xl">{s.name}</p><p className="text-dust">{s.passive ? "Passive" : "Active"}{on ? ", picked by this build" : ""}</p></div></div><p className="mt-2 text-ash"><GameText text={s.description} /></p></div>);
+  return <li><button type="button" {...tip} className={`chip !gap-2 !pl-1 ${on ? "!border-[#a87332] !bg-[#35230f] !text-[#f3cd95]" : ""}`}><MercenarySkillIcon id={`${mercId}-${s.id}`} name={s.name} />{s.name}{on && <span className="sr-only"> (selected)</span>}</button></li>;
 }
 
 /** `[[skill:id|Name]]` and `[[item:id|Name]]` become the same linked tooltips used everywhere. */

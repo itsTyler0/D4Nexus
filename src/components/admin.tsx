@@ -18,7 +18,7 @@ export function ActionButton({ action, fields, children, main }: { action: Act; 
 }
 export function AdminNav({ open, reports }: { open: number; reports: number }) {
   const p = usePathname();
-  return <nav aria-label="Admin" className="flex flex-wrap gap-1.5">{[["/admin", "Sync"], ["/admin/versions", "Versions"], ["/admin/data", "Data"], ["/admin/review", `Review (${open})`], ["/admin/community", `Community (${reports})`], ["/admin/news", "News"], ["/admin/sources", "Sources"]].map(([h, n]) => <Link key={h} href={h} className="chip" aria-current={(h === "/admin" ? p === h : p.startsWith(h)) ? "page" : undefined}>{n}</Link>)}</nav>;
+  return <nav aria-label="Admin" className="flex flex-wrap gap-1.5">{[["/admin", "Sync"], ["/admin/versions", "Versions"], ["/admin/data", "Data"], ["/admin/review", `Review (${open})`], ["/admin/community", `Community (${reports})`], ["/admin/icons", "Icons"], ["/admin/news", "News"], ["/admin/sources", "Sources"]].map(([h, n]) => <Link key={h} href={h} className="chip" aria-current={(h === "/admin" ? p === h : p.startsWith(h)) ? "page" : undefined}>{n}</Link>)}</nav>;
 }
 export function LoginForm() {
   return <ActionForm action={login} className="mt-4 space-y-3"><label className="block text-ash">Password<input className="field mt-1" type="password" name="password" autoComplete="current-password" required autoFocus /></label><button className="btn btn-main w-full">Sign in</button></ActionForm>;

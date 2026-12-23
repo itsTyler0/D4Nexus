@@ -71,6 +71,8 @@ export const TreeNode = z.object({
   maxRanks: z.number(),
   level: z.number(),
   exclusive: z.number().optional(),
+  /** The game's handle for an upgrade's own icon. Left out when it shows its skill's icon. */
+  icon: z.number().optional(),
 });
 export type TreeNode = z.infer<typeof TreeNode>;
 export const Tree = z.object({ nodes: z.array(TreeNode), edges: z.array(z.tuple([z.number(), z.number()])) });

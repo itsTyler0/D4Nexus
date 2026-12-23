@@ -232,6 +232,40 @@
    600
   ]
  },
+ "boss:harbinger": {
+  "thumb": [
+   "boss/harbinger-thumb.3b60fe8f.webp",
+   192,
+   192
+  ],
+  "card": [
+   "boss/harbinger-card.fd3c7abc.webp",
+   720,
+   360
+  ],
+  "hero": [
+   "boss/harbinger-hero.e86a3a58.webp",
+   1200,
+   665
+  ]
+ },
+ "boss:lord-zir": {
+  "thumb": [
+   "boss/lord-zir-thumb.e6cbecf0.webp",
+   192,
+   192
+  ],
+  "card": [
+   "boss/lord-zir-card.b711ba93.webp",
+   720,
+   360
+  ],
+  "hero": [
+   "boss/lord-zir-hero.59117a1e.webp",
+   1200,
+   675
+  ]
+ },
  "boss:prime-evils": {
   "thumb": [
    "boss/prime-evils-thumb.b981638f.webp",
@@ -284,6 +318,23 @@
    "boss/reaper-council-wide-sm.8d69eeea.webp",
    1080,
    608
+  ]
+ },
+ "boss:urivar": {
+  "thumb": [
+   "boss/urivar-thumb.8a60a34f.webp",
+   192,
+   192
+  ],
+  "card": [
+   "boss/urivar-card.02d5d813.webp",
+   720,
+   360
+  ],
+  "hero": [
+   "boss/urivar-hero.1ca01090.webp",
+   1195,
+   701
   ]
  },
  "boss:varshan": {
@@ -873,12 +924,24 @@
  },
  "scene:builds": {
   "wide": [
-   "scene/builds-wide.73b1299a.webp",
+   "scene/builds-wide.3a41cd43.webp",
+   2560,
+   1577
+  ],
+  "wide-sm": [
+   "scene/builds-wide-sm.7f3fa268.webp",
+   1080,
+   1200
+  ]
+ },
+ "scene:campfire": {
+  "wide": [
+   "scene/campfire-wide.73b1299a.webp",
    1280,
    720
   ],
   "wide-sm": [
-   "scene/builds-wide-sm.00cc0a43.webp",
+   "scene/campfire-wide-sm.00cc0a43.webp",
    1080,
    608
   ]

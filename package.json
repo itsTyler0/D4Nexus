@@ -19,7 +19,8 @@
     "test:e2e:accounts": "node tests/e2e/accounts.mjs",
     "test:e2e:community": "node tests/e2e/community.mjs",
     "test:e2e:admin": "node --env-file-if-exists=.env.local tests/e2e/admin.mjs",
-    "art:build": "tsx scripts/build-art.ts"
+    "art:build": "tsx scripts/build-art.ts",
+    "icons:sync": "tsx scripts/sync-icons.ts"
   },
   "dependencies": {
     "drizzle-orm": "^0.45.4",
