@@ -63,9 +63,9 @@ await step("the owner symbol shows, and guests read but can't post", async () =>
   await o.goto(url);
   await o.getByLabel("Your reply").fill("Welcome in.");
   await o.getByRole("button", { name: "Post reply" }).click();
-  await post(o, "Welcome in.").getByText("Owner / Dev").waitFor();
+  await post(o, "Welcome in.").getByText("Owner / Dev").first().waitFor();
   await guest.goto(url);
-  await post(guest, "Welcome in.").getByText("Owner / Dev").waitFor();
+  await post(guest, "Welcome in.").getByText("Owner / Dev").first().waitFor();
   ok(!(await guest.getByRole("button", { name: "Post options" }).count()) && !(await guest.getByLabel("Your reply").count()), "guest controls");
   ok(!(await post(guest, "onerror").getByText("Owner / Dev").count()), "badge on the wrong player");
 });

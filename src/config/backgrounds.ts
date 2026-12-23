@@ -15,12 +15,12 @@ export const PAGE_BACKGROUND = {
   planner: { art: "scene:planner", focus: "70% 20%" },
   torment: { art: "scene:torment", focus: "50% 30%" },
   favorites: { art: "scene:favorites", focus: "70% 40%" },
-  account: { art: "scene:account", "scene:community", focus: "60% 30%" },
+  account: { art: "scene:account", focus: "60% 30%" },
   community: { art: "scene:community", focus: "50% 30%" },
   about: { art: "scene:about", focus: "55% 30%" },
 } as const satisfies Record<string, { art: BackgroundId; focus: string }>;
 /** Pale artwork needs a stronger shade behind the text. */
-export const PALE: ReadonlySet<string> = new Set(["scene:leveling", "scene:items", "scene:account", "season:16", "class:paladin"]);
+export const PALE: ReadonlySet<string> = new Set(["scene:leveling", "scene:items", "scene:account", "scene:community", "season:16", "class:paladin"]);
 export type PageName = keyof typeof PAGE_BACKGROUND;
 
 export const CLASS_FOCUS: Record<string, string> = { barbarian: "42% 0%", druid: "42% 0%", necromancer: "38% 0%", rogue: "42% 0%", sorcerer: "42% 0%", spiritborn: "50% 5%", paladin: "45% 60%", warlock: "50% 25%" };
