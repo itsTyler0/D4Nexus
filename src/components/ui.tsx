@@ -4,12 +4,16 @@ import type { ReactNode } from "react";
 export const RARITY_LABEL: Record<string, string> = { normal: "Normal", magic: "Magic", rare: "Rare", legendary: "Legendary", unique: "Unique", mythic: "Mythic Unique", set: "Set" };
 export const rarityText = (r: string) => ({ normal: "text-r-normal", magic: "text-r-magic", rare: "text-r-rare", legendary: "text-r-legendary", unique: "text-r-unique", mythic: "text-r-mythic", set: "text-r-set" })[r] ?? "text-bone";
 
-export function PageHead({ title, children, aside }: { title: string; children?: ReactNode; aside?: ReactNode }) {
+/** `art` is the page's background; the heading then sits low enough to leave the picture in view. */
+export function PageHead({ title, children, aside, art, tall }: { title: string; children?: ReactNode; aside?: ReactNode; art?: ReactNode; tall?: boolean }) {
   return (
-    <header className="mb-5 flex flex-wrap items-end justify-between gap-x-6 gap-y-3">
-      <div className="min-w-0"><h1 className="text-4xl">{title}</h1>{children && <p className="mt-1.5 max-w-2xl text-ash">{children}</p>}</div>
-      {aside}
-    </header>
+    <>
+      {art}
+      <header className={`mb-5 flex flex-wrap items-end justify-between gap-x-6 gap-y-3 ${art ? `on-art ${tall ? "pt-52 sm:pt-72" : "pt-24 sm:pt-36"}` : ""}`}>
+        <div className="min-w-0"><h1 className="text-4xl sm:text-5xl">{title}</h1>{children && <p className="mt-1.5 max-w-2xl text-ash">{children}</p>}</div>
+        {aside}
+      </header>
+    </>
   );
 }
 export function Section({ title, aside, children, className = "" }: { title: string; aside?: ReactNode; children: ReactNode; className?: string }) {

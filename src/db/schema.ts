@@ -1,5 +1,6 @@
-import { boolean, index, integer, jsonb, pgTable, primaryKey, real, serial, text, timestamp, uniqueIndex } from "drizzle-orm/pg-core";
+import { boolean, index, integer, jsonb, pgTable, primaryKey, real, serial, text, timestamp, uniqueIndex, uuid } from "drizzle-orm/pg-core";
 import type { BalanceChange, Boss, Build, ClassTrees, Dataset, Item, Mercenary, Variant, WarPlan } from "@/lib/types";
+import type { Tracker } from "@/lib/tracker";
 
 const now = () => timestamp({ withTimezone: true }).notNull().defaultNow();
 const when = () => timestamp({ withTimezone: true });
@@ -259,3 +260,21 @@ export const subscribers = pgTable("subscribers", {
   lastSentAt: when(),
   createdAt: now(),
 });
+
+/* ---------- optional player accounts ---------- */
+export const accounts = pgTable("accounts", {
+  id: uuid().primaryKey().defaultRandom(),
+  username: text().notNull(),
+  /** Lower-case username, so names differing only in case cannot coexist. */
+  usernameKey: text().notNull().unique(),
+  email: text().unique(),
+  passwordHash: text().notNull(),
+  createdAt: now(),
+});
+const accountId = () => uuid().notNull().references(() => accounts.id, { onDelete: "cascade" });
+/** Only hashes of session and reset tokens are stored. */
+export const accountSessions = pgTable("account_sessions", { tokenHash: text().primaryKey(), accountId: accountId(), expiresAt: timestamp({ withTimezone: true }).notNull() }, (t) => [index("account_sessions_account_idx").on(t.accountId)]);
+export const accountResets = pgTable("account_resets", { tokenHash: text().primaryKey(), accountId: accountId(), expiresAt: timestamp({ withTimezone: true }).notNull() }, (t) => [index("account_resets_account_idx").on(t.accountId)]);
+export const accountProgress = pgTable("account_progress", { accountId: accountId().primaryKey(), data: jsonb().$type<Tracker>().notNull(), revision: integer().notNull().default(1), updatedAt: now() });
+/** Shared counters, so sign-in limits hold across server instances. Keys are hashed. */
+export const authLimits = pgTable("auth_limits", { key: text().primaryKey(), count: integer().notNull(), resetAt: timestamp({ withTimezone: true }).notNull() });

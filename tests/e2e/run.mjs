@@ -16,7 +16,9 @@ async function check(name, fn, opts = {}) {
   p.setDefaultTimeout(8000);
   p.setDefaultNavigationTimeout(25000);
   p.on("pageerror", (e) => problems.push(`${name}: ${e.message}`));
-  p.on("console", (m) => m.type() === "error" && !/status of (401|404|503)/.test(m.text()) && problems.push(`${name}: ${m.text()}`));
+  p.on("response", (r) => r.status() === 500 && !r.url().includes("/_next/image") && problems.push(`${name}: 500 ${r.url()}`));
+  // News pictures come from Blizzard. A machine that cannot reach them is not a site fault.
+  p.on("console", (m) => m.type() === "error" && !(m.location().url ?? "").includes("/_next/image") && !/status of (401|404|503)/.test(m.text()) && problems.push(`${name}: ${m.text()}`));
   try { await fn(p, (path, until = "networkidle") => p.goto(base + path, { waitUntil: until })); results.push([true, name]); } catch (e) { results.push([false, `${name}: ${e.message.split("\n")[0]}`]); }
   await ctx.close();
   active--;
@@ -140,7 +142,7 @@ await Promise.all([
     await p.waitForURL(/\/bosses/);
   }, phone),
   check("phone: no page scrolls sideways", async (p, go) => {
-    for (const x of ["/", "/builds", "/loot", "/items", "/bosses", "/bosses/duriel", "/planner?build=flurry-rogue-endgame", "/planner/torment", "/news", "/favorites", "/about", "/classes/rogue", "/builds/flurry-rogue-endgame", "/builds/flurry-rogue-endgame?tab=paragon", "/items/cowl-of-the-nameless"]) {
+    for (const x of ["/", "/builds", "/loot", "/items", "/bosses", "/bosses/duriel", "/planner?build=flurry-rogue-endgame", "/planner/torment", "/news", "/favorites", "/account", "/about", "/classes/rogue", "/builds/flurry-rogue-endgame", "/builds/flurry-rogue-endgame?tab=paragon", "/items/cowl-of-the-nameless"]) {
       await go(x);
       const over = await p.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
       ok(over <= 0, `${x} overflows by ${over}px`);

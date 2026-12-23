@@ -6,7 +6,7 @@ import { X } from "lucide-react";
 import { bestBoss, placeOf, recommend, tormentAdvice } from "@/lib/farming";
 import type { Item } from "@/lib/types";
 import { useCodex, type CodexIndex } from "./codex";
-import { elementColor, ItemGlyph, Sigil } from "./icons";
+import { BossIcon, ItemIcon, SkillIcon } from "./icons";
 import { GameText } from "./text";
 import { ChangeBadge, RARITY_LABEL, rarityText } from "./ui";
 
@@ -101,7 +101,7 @@ export function ItemTip({ item, c }: { item: Item; c: CodexIndex }) {
   const ch = c.raw.changes[`item:${item.id}`];
   return (
     <div className="text-sm leading-snug">
-      <div className="flex gap-3"><ItemGlyph item={item} size={46} /><div className="min-w-0"><p className={`font-display text-xl leading-tight ${rarityText(item.rarity)}`}>{item.name}</p><p className="text-ash">{RARITY_LABEL[item.rarity]} {item.type}</p><p className="text-dust">{item.classes.length ? item.classes.map((x) => c.cls.get(x)?.name).join(", ") : "All classes"}</p></div></div>
+      <div className="flex gap-3"><ItemIcon item={item} size={56} /><div className="min-w-0"><p className={`font-display text-xl leading-tight ${rarityText(item.rarity)}`}>{item.name}</p><p className="text-ash">{RARITY_LABEL[item.rarity]} {item.type}</p><p className="text-dust">{item.classes.length ? item.classes.map((x) => c.cls.get(x)?.name).join(", ") : "All classes"}</p></div></div>
       {ch && <p className="mt-2"><ChangeBadge {...ch} /></p>}
       {item.affixes.length > 0 && <ul className="mt-2.5 space-y-0.5 border-t border-line pt-2.5">{item.affixes.slice(0, 7).map((a, i) => <li key={i} className={a.implicit ? "text-dust" : "text-ash"}><GameText text={a.text} /></li>)}</ul>}
       {item.power && <p className={`mt-2.5 border-t border-line pt-2.5 ${item.rarity === "mythic" ? "text-[#d9bcf7]" : item.kind === "aspect" || farm ? "text-[#e7c892]" : "text-ash"}`}><GameText text={item.power} /></p>}
@@ -121,7 +121,7 @@ function SkillTip({ id, c }: { id: string; c: CodexIndex }) {
   const ch = c.raw.changes[`skill:${id}`];
   return (
     <div className="text-sm leading-snug">
-      <div className="flex gap-3"><Sigil seed={s.name} color={elementColor(s.tags)} size={46} /><div><p className="font-display text-xl leading-tight">{s.name}</p><p className="text-ash">{c.cls.get(s.classId)?.name} {s.category} skill</p></div></div>
+      <div className="flex gap-3"><SkillIcon id={s.id} name={s.name} size={52} /><div><p className="font-display text-xl leading-tight">{s.name}</p><p className="text-ash">{c.cls.get(s.classId)?.name} {s.category} skill</p></div></div>
       {ch && <p className="mt-2"><ChangeBadge {...ch} /></p>}
       <p className="mt-2.5 border-t border-line pt-2.5 text-ash"><GameText text={s.description} /></p>
       <p className="mt-2 text-xs text-dust">Values at rank 1 with no gear.</p>
@@ -133,7 +133,7 @@ function BossTip({ id, c }: { id: string; c: CodexIndex }) {
   if (!b) return null;
   return (
     <div className="text-sm leading-snug">
-      <div className="flex gap-3"><Sigil seed={b.name} color="#d0484f" size={46} round /><div><p className="font-display text-xl leading-tight">{b.name}</p><p className="text-ash">{placeOf(b)}</p></div></div>
+      <div className="flex gap-3"><BossIcon id={b.id} name={b.name} size={64} /><div><p className="font-display text-xl leading-tight">{b.name}</p><p className="text-ash">{placeOf(b)}</p></div></div>
       <dl className="mt-2.5 space-y-0.5 border-t border-line pt-2.5 text-ash"><Row k="Opens with">{b.materials.map((m) => `${m.qty} ${c.ix.material.get(m.materialId)?.name}`).join(" + ")}</Row><Row k="Unique pool">{(c.ix.byBoss.get(id) ?? []).filter((d) => d.confidence === "confirmed").length || "No published list"}</Row><Row k="Mythics">{b.mythicNote}</Row></dl>
     </div>
   );
@@ -142,7 +142,7 @@ function BossTip({ id, c }: { id: string; c: CodexIndex }) {
 export const hrefOf = (type: EntityType, id: string, classId?: string) => (type === "item" ? `/items/${id}` : type === "boss" ? `/bosses/${id}` : `/classes/${classId ?? ""}#${id}`);
 
 /** Name and/or icon of a game entity, linked to its page, with the shared tooltip. */
-export function Entity({ type, id, name, rarity, slot, icon, iconOnly, size = 28, className = "" }: { slot?: string; type: EntityType; id: string; name?: string; rarity?: string; icon?: boolean; iconOnly?: boolean; size?: number; className?: string }) {
+export function Entity({ type, id, name, rarity, icon, iconOnly, size = 28, className = "" }: { type: EntityType; id: string; name?: string; rarity?: string; icon?: boolean; iconOnly?: boolean; size?: number; className?: string }) {
   const { codex: c } = useCodex();
   const item = type === "item" ? c?.ix.item.get(id) : undefined;
   const skill = type === "skill" ? c?.skill.get(id) : undefined;
@@ -152,7 +152,7 @@ export function Entity({ type, id, name, rarity, slot, icon, iconOnly, size = 28
   const color = type === "item" ? rarityText(item?.rarity ?? rarity ?? "normal") : "text-bone";
   return (
     <Link href={href} prefetch={false} {...tip} aria-label={iconOnly ? label : undefined} className={`inline-flex max-w-full items-center gap-2 ${iconOnly ? "" : "underline-offset-3 hover:underline"} ${color} ${className}`}>
-      {(icon || iconOnly) && (type === "item" ? <ItemGlyph item={item} slot={slot} rarity={rarity} size={size} /> : <Sigil seed={label} color={type === "boss" ? "#d0484f" : elementColor(skill?.tags ?? [])} size={size} round={type === "boss"} />)}
+      {(icon || iconOnly) && (type === "item" ? <ItemIcon item={item} id={id} name={label} rarity={rarity} size={size} /> : type === "boss" ? <BossIcon id={id} name={label} size={size} /> : <SkillIcon id={id} name={label} size={size} />)}
       {!iconOnly && <span className="min-w-0">{label}</span>}
     </Link>
   );

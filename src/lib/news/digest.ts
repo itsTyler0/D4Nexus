@@ -2,26 +2,17 @@ import { randomBytes } from "node:crypto";
 import { and, eq, gt, isNotNull, isNull } from "drizzle-orm";
 import { getDb, schema as s } from "@/db";
 import { site } from "@/config/site";
+import { esc, mailBody, mailReady, sendMail } from "@/lib/mail";
 
 export type Frequency = "instant" | "daily" | "weekly";
 export const TOPICS = ["announcements", "patch", "season", "builds"] as const;
 const WINDOW_H: Record<Frequency, number> = { instant: 0, daily: 23, weekly: 24 * 7 - 1 };
 
-export const mailReady = () => !!(process.env.RESEND_API_KEY && process.env.DIGEST_FROM);
-const esc = (v: string) => v.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
-
-async function send(to: string, subject: string, html: string, unsubscribe: string) {
-  const r = await fetch("https://api.resend.com/emails", {
-    method: "POST",
-    headers: { authorization: `Bearer ${process.env.RESEND_API_KEY}`, "content-type": "application/json" },
-    body: JSON.stringify({ from: process.env.DIGEST_FROM, to, subject, html, headers: { "List-Unsubscribe": `<${unsubscribe}>`, "List-Unsubscribe-Post": "List-Unsubscribe=One-Click" } }),
-    signal: AbortSignal.timeout(15_000),
-  });
-  if (!r.ok) throw new Error(`Mail provider answered ${r.status}`);
-}
+export { mailReady };
+const send = (to: string, subject: string, html: string, unsubscribe: string) =>
+  sendMail(to, subject, html, { "List-Unsubscribe": `<${unsubscribe}>`, "List-Unsubscribe-Post": "List-Unsubscribe=One-Click" });
 const unsubUrl = (t: string) => `${site.url}/api/newsletter/unsubscribe?token=${t}`;
-const wrap = (body: string, token: string) =>
-  `<div style="font-family:Georgia,serif;max-width:560px;margin:auto;padding:24px;background:#121013;color:#e6ded3">${body}<p style="font-size:12px;color:#978d84;margin-top:32px"><a style="color:#978d84" href="${unsubUrl(token)}">Unsubscribe</a><br>${esc(site.disclaimer)}</p></div>`;
+const wrap = (body: string, token: string) => mailBody(body, `<a style="color:#978d84" href="${unsubUrl(token)}">Unsubscribe</a><br>`);
 
 /** Double opt-in: nothing is sent to an address until its owner confirms. */
 export async function subscribe(email: string, frequency: Frequency, topics: string[]) {

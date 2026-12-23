@@ -100,6 +100,24 @@ Variants can also hold `runes`, `skillAllocation`, `skillOrder`, `paragon`, `mer
 
 Sign-up stays hidden until `RESEND_API_KEY` and `DIGEST_FROM` are set. Use a sender address on a domain you have verified with Resend. Readers must confirm by email before anything is sent.
 
+## Player accounts
+
+Accounts are optional and need only the database. Players pick a username and password, and may add an email to sign in with. Password reset emails switch on with the same `RESEND_API_KEY` and `DIGEST_FROM` as the digest. Until then nobody, including you, can recover a forgotten password.
+
+Progress is saved in the browser first and synced to `account_progress`. When two devices change it, `src/lib/tracker.ts` merges them against the last copy both had, so nothing is lost and removals stay removed.
+
+## Artwork
+
+`data/curated/art.json` lists every official image, the Blizzard article it came from, and which part is used for which boss, class, item or page. `npm run art:build` downloads and crops them into `public/art`. Anything without an entry shows a neutral placeholder.
+
+To swap a background, put the original in `art-src/` and point its entry at the file, for example:
+
+```json
+{ "file": "art-src/rogue.jpg", "title": "Rogue, Blizzard Press Center", "uses": [{ "art": "class:rogue/wide", "box": [0, 0, 3840, 2160] }] }
+```
+
+Remove the old `class:rogue/wide` use, run the build, and adjust the focus point in `src/config/backgrounds.ts` if the subject is cut off. Blizzard's fansite terms cover noncommercial use only, so don't run ads on the site.
+
 ## Rename the site
 
 Change the name, tagline and logo in `src/config/site.ts`, and the icon in `src/app/icon.svg`. Colors are at the top of `src/app/globals.css`.
@@ -110,6 +128,7 @@ Change the name, tagline and logo in `src/config/site.ts`, and the icon in `src/
 npm run typecheck && npm run lint && npm test
 npm run build && npm start      # then, in another terminal:
 npm run test:e2e                # needs Chrome
+npm run test:e2e:accounts       # same, and creates and deletes accounts
 npm run test:e2e:admin          # writes to the database, so use a test one
 ```
 

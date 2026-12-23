@@ -17,10 +17,10 @@ describe("feed parsing", () => {
   });
   it("keeps links on Blizzard's own domain", () => expect(parseFeed(RSS).every((x) => new URL(x.url).hostname.endsWith("blizzard.com"))).toBe(true));
   it("reads the cards embedded in the official page", () => {
-    const card = { contentItems: [{ properties: { title: 'Brave the "Blight" {now}', summary: "It returns.", lastUpdated: "2026-12-17T18:00:00Z", cxpProduct: { title: "Diablo IV" }, newsUrl: "https://news.blizzard.com/en-us/article/24322563/brave" } }] };
+    const card = { contentItems: [{ properties: { title: 'Brave the "Blight" {now}', summary: "It returns.", lastUpdated: "2026-12-17T18:00:00Z", cxpProduct: { title: "Diablo IV" }, staticTextlessAsset: { imageUrl: "https://bnetcmsus-a.akamaihd.net/cms/a.png" }, newsUrl: "https://news.blizzard.com/en-us/article/24322563/brave" } }] };
     const chunk = JSON.stringify(`5:${JSON.stringify(card)}`);
     const html = `<script>self.__next_f.push([1,${chunk}])</script>`;
-    expect(parseFeed(html)).toEqual([{ id: "24322563", title: 'Brave the "Blight" {now}', url: "https://news.blizzard.com/en-us/article/24322563/brave", publishedAt: "2026-12-17T18:00:00.000Z", description: "It returns." }]);
+    expect(parseFeed(html)).toEqual([{ id: "24322563", title: 'Brave the "Blight" {now}', url: "https://news.blizzard.com/en-us/article/24322563/brave", publishedAt: "2026-12-17T18:00:00.000Z", description: "It returns.", imageUrl: "https://bnetcmsus-a.akamaihd.net/cms/a.png" }]);
   });
   it("reads the article body as text and ignores the rest of the page", () => {
     const page = `<nav>Shop</nav><article class="Content"><section class="blog"><p>Loyalty&#39;s Mantle</p><ul><li>Damage up<script>x()</script></li></ul></section></article><footer>Hydra</footer>`;

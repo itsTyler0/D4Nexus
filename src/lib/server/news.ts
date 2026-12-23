@@ -21,7 +21,7 @@ export const getNews = cache(async (): Promise<NewsState> => {
       const by = new Map<string, News["links"]>();
       for (const { newsId, ...x } of links) by.set(newsId, [...(by.get(newsId) ?? []), x]);
       if (rows.length) return {
-        articles: rows.map((r) => ({ id: r.id, title: r.title, url: r.url, category: r.category as NewsArticle["category"], publishedAt: r.publishedAt?.toISOString() ?? null, summary: r.summary, keyPoints: r.keyPoints, major: r.major, imageUrl: null, links: by.get(r.id) ?? [] })).sort(newest),
+        articles: rows.map((r) => ({ id: r.id, title: r.title, url: r.url, category: r.category as NewsArticle["category"], publishedAt: r.publishedAt?.toISOString() ?? null, summary: r.summary, keyPoints: r.keyPoints, major: r.major, imageUrl: r.imageUrl, links: by.get(r.id) ?? [] })).sort(newest),
         checkedAt: src?.lastSuccessAt?.toISOString() ?? null, synced: !!src?.lastSuccessAt,
       };
     } catch (e) { console.error("[news] database unavailable:", e instanceof Error ? e.message : e); }

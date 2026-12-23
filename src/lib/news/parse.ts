@@ -1,6 +1,6 @@
 import type { NewsCategory } from "@/lib/types";
 
-export interface FeedItem { id: string; title: string; url: string; publishedAt: string | null; description: string }
+export interface FeedItem { id: string; title: string; url: string; publishedAt: string | null; description: string; imageUrl?: string | null }
 
 const ENT: Record<string, string> = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ", rsquo: "’", lsquo: "‘", ldquo: "“", rdquo: "”", mdash: "—", ndash: "–", hellip: "…" };
 export const decode = (s: string) =>
@@ -12,8 +12,14 @@ const iso = (s: string | undefined) => {
 };
 const articleId = (url: string) => /\/article\/(\d+)/.exec(url)?.[1] ?? null;
 const HOST = "https://news.blizzard.com";
+/** Hosts Blizzard serves its news images from. next.config.ts allows the same ones. */
+export const IMAGE_HOSTS = ["bnetcmsus-a.akamaihd.net", "blz-contentstack-images.akamaized.net"];
+const image = (...urls: (string | undefined)[]) => {
+  for (const u of urls) try { const x = new URL(u ?? "", HOST); if (IMAGE_HOSTS.includes(x.hostname)) { x.protocol = "https:"; return x.href; } } catch { /* try the next one */ }
+  return null;
+};
 
-interface Card { title: string; newsUrl: string; lastUpdated?: string; summary?: string }
+interface Card { title: string; newsUrl: string; lastUpdated?: string; summary?: string; staticAsset?: { imageUrl?: string }; staticTextlessAsset?: { imageUrl?: string } }
 /** The official page ships its cards as JSON inside script tags, which has exact titles, dates and summaries. */
 function embeddedCards(body: string): Card[] {
   let data = "";
@@ -40,14 +46,14 @@ function embeddedCards(body: string): Card[] {
 /** Accepts RSS, Atom, or the feed's HTML card list. Only keeps links to official articles. */
 export function parseFeed(body: string): FeedItem[] {
   const out = new Map<string, FeedItem>();
-  const add = (title: string, href: string, date: string | undefined, description: string) => {
+  const add = (title: string, href: string, date: string | undefined, description: string, imageUrl: string | null = null) => {
     let url: URL;
     try { url = new URL(decode(href), HOST); } catch { return; }
     const id = articleId(url.pathname);
     const t = text(title);
     if (!id || url.origin !== HOST || !t) return;
     const prev = out.get(id);
-    out.set(id, { id, title: prev?.title ?? t, url: url.origin + url.pathname, publishedAt: prev?.publishedAt ?? iso(date), description: prev?.description || text(description) });
+    out.set(id, { id, title: prev?.title ?? t, url: url.origin + url.pathname, publishedAt: prev?.publishedAt ?? iso(date), description: prev?.description || text(description), imageUrl: prev?.imageUrl ?? imageUrl });
   };
   const tag = (block: string, name: string) => new RegExp(`<${name}[^>]*>([\\s\\S]*?)</${name}>`, "i").exec(block)?.[1];
 
@@ -55,7 +61,7 @@ export function parseFeed(body: string): FeedItem[] {
     const link = tag(block, "link")?.trim() || /<link[^>]*href="([^"]+)"/i.exec(block)?.[1] || "";
     add(tag(block, "title") ?? "", decode(link), tag(block, "pubDate") ?? tag(block, "published") ?? tag(block, "updated"), tag(block, "description") ?? tag(block, "summary") ?? "");
   }
-  if (!out.size) for (const c of embeddedCards(body)) add(c.title, c.newsUrl, c.lastUpdated, c.summary ?? "");
+  if (!out.size) for (const c of embeddedCards(body)) add(c.title, c.newsUrl, c.lastUpdated, c.summary ?? "", image(c.staticTextlessAsset?.imageUrl, c.staticAsset?.imageUrl));
   if (!out.size) {
     const anchors = [...body.matchAll(/<a\b[^>]*href="([^"]*\/article\/\d+[^"]*)"[^>]*>([\s\S]*?)<\/a>/gi)];
     anchors.forEach((m, i) => {

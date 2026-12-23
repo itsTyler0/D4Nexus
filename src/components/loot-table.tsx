@@ -59,10 +59,10 @@ export function LootTable({ rows, classes, bosses }: { rows: LootRow[]; classes:
               ))}</tr></thead>
               <tbody>{shown.slice(0, limit).map((r) => (
                 <tr key={r.id} className="border-b border-line/60 align-middle last:border-0 hover:bg-[#1d181c]">
-                  <td className="px-3 py-1.5 font-medium"><Entity type="item" id={r.id} name={r.name} rarity={r.rarity} icon size={30} /></td>
+                  <td className="px-3 py-1.5 font-medium"><Entity type="item" id={r.id} name={r.name} rarity={r.rarity} icon size={36} /></td>
                   <td className="px-3 py-1.5 text-ash">{r.type}</td><td className="px-3 py-1.5 text-ash">{RARITY_LABEL[r.rarity]}</td><td className="px-3 py-1.5 text-ash">{clsText(r)}</td>
                   <td className="max-w-[20rem] px-3 py-1.5">{sources(r)}</td>
-                  <td className="px-3 py-1.5">{r.boss ? <Entity type="boss" id={r.boss.id} name={r.boss.name} /> : <span className="text-dust">None</span>}</td>
+                  <td className="px-3 py-1.5">{r.boss ? <Entity type="boss" id={r.boss.id} name={r.boss.name} icon size={28} /> : <span className="text-dust">None</span>}</td>
                   <td className="px-3 py-1.5 text-ash">{r.key || <span className="text-dust">None</span>}</td><td className="px-3 py-1.5 whitespace-nowrap text-ash">{r.torment || <span className="text-dust">None</span>}</td>
                 </tr>
               ))}</tbody>

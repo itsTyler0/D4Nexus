@@ -3,7 +3,7 @@ import { useMemo } from "react";
 import { useQuery } from "@/lib/client/query";
 import type { BuildCard } from "@/lib/codex";
 import { ACTIVITY, BuildRow } from "./build-card";
-import { ClassCrest } from "./icons";
+import { ClassEmblem } from "./icons";
 import { Pick } from "./loot-table";
 import { Empty } from "./ui";
 
@@ -21,7 +21,7 @@ export function BuildsBrowser({ builds, classes, phase }: { builds: BuildCard[];
   const any = ["class", "tier", "for", "gear", "beginner", "hc", "full", "q", "phase"].some(g);
   return (
     <div>
-      <div className="mb-3 grid grid-cols-4 gap-1.5 sm:grid-cols-8" role="group" aria-label="Class">{classes.map((c) => <button key={c.id} aria-pressed={g("class") === c.id} className="chip !h-auto flex-col !gap-1 !px-1 py-2 text-sm" onClick={() => set({ class: g("class") === c.id ? "" : c.id })}><ClassCrest id={c.id} color={c.color} size={30} /><span className="max-w-full truncate">{c.name}</span></button>)}</div>
+      <div className="mb-3 grid grid-cols-4 gap-1.5 sm:grid-cols-8" role="group" aria-label="Class">{classes.map((c) => <button key={c.id} aria-pressed={g("class") === c.id} className="chip !h-auto flex-col !gap-1 !px-1 py-2 text-sm" onClick={() => set({ class: g("class") === c.id ? "" : c.id })}><ClassEmblem id={c.id} name={c.name} size={30} /><span className="max-w-full truncate">{c.name}</span></button>)}</div>
       <div role="search" className="mb-3 grid grid-cols-2 gap-2 md:grid-cols-4 xl:grid-cols-7">
         <input className="field max-md:col-span-2" type="search" placeholder="Build or creator" aria-label="Build or creator" value={g("q")} onChange={(e) => set({ q: e.target.value })} />
         <Pick label="Phase" v={g("phase") === phase ? "" : g("phase")} on={(v) => set({ phase: v })} all={phase === "endgame" ? "Endgame" : "Leveling"} opts={[phase === "endgame" ? ["leveling", "Leveling"] : ["endgame", "Endgame"], ["all", "Both"]]} />

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SeasonArt } from "@/components/background";
 import { NewsList } from "@/components/news-list";
 import { Newsletter } from "@/components/newsletter";
 import { Out, PageHead } from "@/components/ui";
@@ -16,7 +17,7 @@ export default async function Page() {
   const checked = n.checkedAt && new Intl.DateTimeFormat("en-US", { dateStyle: "medium", timeStyle: "short", timeZone: "UTC" }).format(new Date(n.checkedAt));
   return (
     <>
-      <PageHead title="News and updates">Announcements by Blizzard Entertainment, each with a short summary. <Out href="https://news.blizzard.com/en-us/diablo4">Official news site</Out></PageHead>
+      <PageHead art={<SeasonArt current={data.meta.season} />} title="News and updates">Announcements by Blizzard Entertainment, each with a short summary. <Out href="https://news.blizzard.com/en-us/diablo4">Official news site</Out></PageHead>
       <p className="mb-4 text-sm text-dust">{checked ? `Last checked for new articles ${checked} UTC.` : "Automatic checks haven't run yet, so these articles were entered by hand."}</p>
       <div className={mail ? "grid gap-x-8 gap-y-8 lg:grid-cols-[minmax(0,1fr)_20rem]" : ""}><NewsList articles={n.articles} names={names} />{mail && <aside><Newsletter /></aside>}</div>
     </>

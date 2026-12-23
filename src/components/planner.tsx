@@ -7,7 +7,7 @@ import { addRun, savePlan, toggleWish, useTracker } from "@/lib/client/store";
 import type { Need } from "@/lib/codex";
 import { CodexGate, type CodexIndex } from "./codex";
 import { FarmRoute, NeedList, Progress } from "./farm-route";
-import { ClassCrest } from "./icons";
+import { ClassEmblem } from "./icons";
 import { Entity } from "./tooltip";
 import { Empty, Notice, Out } from "./ui";
 import { SOURCE } from "./build-card";
@@ -37,7 +37,7 @@ function Inner({ c }: { c: CodexIndex }) {
   return (
     <div className="space-y-6">
       <section className="panel p-4" aria-label="Choose a build">
-        <div className="grid grid-cols-4 gap-1.5 sm:grid-cols-8" role="group" aria-label="Class">{c.raw.classes.map((x) => <button key={x.id} aria-pressed={cls === x.id} className="chip flex-col !gap-1 !px-1 py-2 text-sm" onClick={() => set({ class: x.id, build: null, variant: null })}><ClassCrest id={x.id} color={x.color} size={30} /><span className="max-w-full truncate">{x.name}</span></button>)}</div>
+        <div className="grid grid-cols-4 gap-1.5 sm:grid-cols-8" role="group" aria-label="Class">{c.raw.classes.map((x) => <button key={x.id} aria-pressed={cls === x.id} className="chip flex-col !gap-1 !px-1 py-2 text-sm" onClick={() => set({ class: x.id, build: null, variant: null })}><ClassEmblem id={x.id} name={x.name} size={30} /><span className="max-w-full truncate">{x.name}</span></button>)}</div>
         <div className="mt-3 grid gap-3 md:grid-cols-2">
           <label><span className="text-sm text-ash">Build</span><select className="field mt-1" disabled={!cls} value={build?.id ?? ""} onChange={(e) => set({ build: e.target.value, variant: null, class: cls })}><option value="">{cls ? "Choose a build" : "Pick a class first"}</option>
             {ready.length > 0 && <optgroup label="Gear imported">{ready.map((b) => <option key={b.id} value={b.id}>{b.name}{b.tier ? ` (${b.tier} tier)` : ""}</option>)}</optgroup>}

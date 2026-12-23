@@ -30,7 +30,7 @@
 @layer base {
 :root { color-scheme: dark; }
 html { scrollbar-color: var(--color-steel) var(--color-ink); scroll-padding-top: 5rem; }
-body { background: var(--color-ink); color: var(--color-bone); font-family: var(--font-sans); font-size: 0.9375rem; line-height: 1.5; }
+body { position: relative; isolation: isolate; overflow-x: clip; background: var(--color-ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7 .9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .48 0 0 0 0 .5 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E"); color: var(--color-bone); font-family: var(--font-sans); font-size: 0.9375rem; line-height: 1.5; }
 h1, h2, h3 { font-family: var(--font-display); font-weight: 600; line-height: 1.1; text-wrap: balance; }
 ::selection { background: var(--color-blood); color: #fff; }
 :focus-visible { outline: 2px solid var(--color-r-unique); outline-offset: 2px; }
@@ -40,16 +40,55 @@ button:disabled { cursor: not-allowed; }
 
 @layer components {
   /* Forged edge: a lit top line and a dark lower one, like worn metal. */
-  .panel { background: linear-gradient(#171317, var(--color-panel) 7rem); border: 1px solid var(--color-line); border-top-color: var(--color-steel); border-radius: 3px; }
-  .field { background: #0f0c0f; border: 1px solid var(--color-line); border-radius: 3px; padding: 0.4rem 0.65rem; color: var(--color-bone); min-height: 2.25rem; width: 100%; }
+  .panel { background: rgb(19 16 19 / 0.86); border: 1px solid var(--color-line); border-top-color: var(--color-steel); border-radius: 2px; }
+  /* A list set straight on the page, ruled like a ledger. For rows that need no box of their own. */
+  .ruled > * { border-bottom: 1px solid var(--color-line); }
+  .ruled > *:first-child { border-top: 1px solid var(--color-steel); }
+
+  /* Game entities: official icon, or a lettered tile where none is published. */
+  .tile { --tc: var(--color-steel); position: relative; display: inline-grid; flex-shrink: 0; place-items: center; overflow: hidden; border: 1px solid color-mix(in srgb, var(--tc) 70%, #1a1518); border-radius: 2px; background: #0d0b0d; box-shadow: inset 0 0 0 1px #000a; line-height: 1; }
+  .tile[data-rarity="magic"] { --tc: var(--color-r-magic); }
+  .tile[data-rarity="rare"] { --tc: var(--color-r-rare); }
+  .tile[data-rarity="legendary"] { --tc: var(--color-r-legendary); }
+  .tile[data-rarity="unique"] { --tc: var(--color-r-unique); }
+  .tile[data-rarity="mythic"] { --tc: var(--color-r-mythic); }
+  .tile[data-rarity="set"] { --tc: var(--color-r-set); }
+  .tile img { width: 100%; height: 100%; object-fit: cover; }
+  .tile-round { border-radius: 50%; border-color: #57504f; }
+  .tile-blank { font-family: var(--font-display); font-weight: 600; color: color-mix(in srgb, var(--tc) 55%, #b9aea6); background: color-mix(in srgb, var(--tc) 11%, #0f0c0f); }
+
+  /* Large artwork behind content. The parent sets position and clips. */
+  .backdrop { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+  .backdrop img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 25%; }
+  .backdrop-side { left: auto; width: min(100%, 46rem); mask-image: linear-gradient(90deg, #0000 0, #000 55%); }
+  .class-card { position: relative; display: flex; flex-direction: column; aspect-ratio: 3 / 4; overflow: hidden; border: 1px solid var(--color-line); border-bottom: 2px solid var(--cc); border-radius: 2px; background: #0f0c0f; transition: border-color 140ms; }
+  .class-card::before { content: ""; position: absolute; inset: 0; z-index: 0; }
+  .class-card .backdrop::after { content: ""; position: absolute; inset: 0; background: linear-gradient(#0000 35%, #0b090bd9 72%, #0b090b); }
+  .class-card .backdrop img { transition: transform 300ms ease-out; }
+  .class-card:hover { border-color: var(--cc); }
+  .class-card:hover .backdrop img { transform: scale(1.04); }
+  /* Page artwork: full width at the top, clear at the edges, melting into the charcoal page lower down. */
+  .page-art { position: absolute; inset: 3.4rem 0 auto; z-index: -1; height: clamp(38rem, 56.25vw, 70rem); overflow: hidden; pointer-events: none; mask-image: linear-gradient(#000 42%, #0008 66%, #0000); animation: art-in 450ms ease-out; }
+  @media (min-width: 80rem) { .page-art { top: 5.8rem; } }
+  .page-art img { width: 100%; height: 100%; object-fit: cover; }
+  .page-art::after { content: ""; position: absolute; inset: 0; background: linear-gradient(#0c0a0c66, #0c0a0c00 24%, #0c0a0c59 60%, #0c0a0ccc), radial-gradient(90% 95% at 50% 35%, #0000 60%, #0c0a0c8c); }
+  /* Text set straight on the artwork. */
+  main { text-shadow: 0 1px 2px #000b; }
+  .on-art { position: relative; isolation: isolate; text-shadow: 0 1px 2px #000, 0 0 14px #000b; }
+  .on-art .text-ash { color: #ddd3ca; }
+  .on-art::before { content: ""; position: absolute; z-index: -1; inset: auto auto -2rem -6rem; width: min(50rem, calc(100% + 6rem)); height: 15rem; background: radial-gradient(closest-side, #0a080acc, #0a080a00); pointer-events: none; }
+  .on-art .panel, .on-art .btn { text-shadow: none; }
+  .on-art .panel .text-ash { color: var(--color-ash); }
+  .shade { position: absolute; inset: 0; pointer-events: none; }
+  .field { background: rgb(13 10 13 / 0.88); border: 1px solid var(--color-line); border-radius: 3px; padding: 0.4rem 0.65rem; color: var(--color-bone); min-height: 2.25rem; width: 100%; }
   .field::placeholder { color: var(--color-dust); }
   .field:hover { border-color: var(--color-steel); }
-  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.45rem; min-height: 2.25rem; padding: 0.35rem 0.85rem; border-radius: 3px; border: 1px solid var(--color-steel); background: var(--color-raised); font-weight: 500; white-space: nowrap; transition: background 120ms, border-color 120ms; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.45rem; min-height: 2.25rem; padding: 0.35rem 0.85rem; border-radius: 3px; border: 1px solid var(--color-steel); background: rgb(28 24 27 / 0.9); font-weight: 500; white-space: nowrap; transition: background 120ms, border-color 120ms; }
   .btn:hover:not(:disabled) { background: #29232a; border-color: #6d6168; }
   .btn:disabled { opacity: 0.5; }
   .btn-main { background: linear-gradient(#a32934, #7c1a23); border-color: #c04852; color: #fff; }
   .btn-main:hover:not(:disabled) { background: linear-gradient(#b5303c, #8b1e28); border-color: #dc6a73; }
-  .chip { display: inline-flex; align-items: center; gap: 0.35rem; min-height: 2rem; padding: 0.15rem 0.7rem; border: 1px solid var(--color-line); border-radius: 2px; color: var(--color-ash); background: transparent; white-space: nowrap; transition: border-color 120ms, color 120ms, background 120ms; }
+  .chip { display: inline-flex; align-items: center; gap: 0.35rem; min-height: 2rem; padding: 0.15rem 0.7rem; border: 1px solid var(--color-line); border-radius: 2px; color: var(--color-ash); background: rgb(19 16 19 / 0.86); white-space: nowrap; transition: border-color 120ms, color 120ms, background 120ms; }
   .chip:hover { border-color: var(--color-steel); color: var(--color-bone); }
   .chip[aria-pressed="true"], .chip[aria-current="page"], .chip[aria-selected="true"] { background: #371217; border-color: #9a323b; color: #fff; }
   .link { color: var(--color-r-unique); text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 40%, transparent); text-underline-offset: 3px; }
@@ -59,5 +98,6 @@ button:disabled { cursor: not-allowed; }
 .num { font-variant-numeric: tabular-nums; }
 .skeleton { background: linear-gradient(90deg, #171317 25%, #221c21 50%, #171317 75%); background-size: 200% 100%; animation: sheen 1.4s linear infinite; border-radius: 3px; }
 @keyframes sheen { to { background-position: -200% 0; } }
+@keyframes art-in { from { opacity: 0; } }
 @keyframes tip-in { from { opacity: 0; transform: translateY(3px); } }
 @media (prefers-reduced-motion: reduce) { *, ::before, ::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }

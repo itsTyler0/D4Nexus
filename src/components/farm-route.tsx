@@ -6,6 +6,7 @@ import type { Need } from "@/lib/codex";
 import { buildPlan, placeOf, tormentAdvice } from "@/lib/farming";
 import { OwnedCheck } from "./actions";
 import type { CodexIndex } from "./codex";
+import { Backdrop } from "./icons";
 import { Entity } from "./tooltip";
 import { joinList } from "./ui";
 
@@ -22,10 +23,10 @@ export function FarmRoute({ c, needs, classId, runs, onRun }: { c: CodexIndex; n
         const afford = Math.min(...s.materials.map((m) => Math.floor((t.keys[m.materialId] ?? 0) / m.qty)));
         const mythic = s.itemIds.some((id) => c.ix.item.get(id)?.rarity === "mythic");
         return (
-          <li key={s.bossId} className={`panel p-4 ${i === 0 ? "!border-[#8b343d]" : ""}`}>
+          <li key={s.bossId} className={`panel relative overflow-hidden p-4 ${i === 0 ? "!border-[#8b343d]" : ""}`}><Backdrop type="boss" id={s.bossId} variant="card" side className={i === 0 ? "bottom-auto h-44 opacity-55" : "bottom-auto h-28 opacity-30"} /><div className="relative">
             <div className="flex flex-wrap items-start gap-x-4 gap-y-2">
               <span className="num font-display text-3xl leading-none text-ember" aria-label={`Stop ${i + 1}`}>{i + 1}</span>
-              <div className="min-w-0 flex-1 basis-56"><Entity type="boss" id={s.bossId} name={b.name} className="font-display text-2xl leading-none" /><p className="mt-1 text-ash">{placeOf(b)}. {s.reason}</p></div>
+              <div className="min-w-0 flex-1 basis-56"><Entity type="boss" id={s.bossId} name={b.name} icon size={56} className="font-display text-2xl leading-none" /><p className="mt-1.5 text-ash">{placeOf(b)}. {s.reason}</p></div>
               {onRun && <div className="flex items-center gap-1" role="group" aria-label={`Runs of ${b.name}`}><button className="btn !px-2" aria-label="One run fewer" disabled={!runs?.[s.bossId]} onClick={() => onRun(s.bossId, -1)}><Minus className="size-4" /></button><span className="num min-w-16 text-center">{runs?.[s.bossId] ?? 0} runs</span><button className="btn !px-2" aria-label="One run more" onClick={() => onRun(s.bossId, 1)}><Plus className="size-4" /></button></div>}
             </div>
             <ul className="mt-3 grid gap-x-4 sm:grid-cols-2">{s.itemIds.map((id) => <li key={id} className="flex min-w-0 items-center gap-1"><OwnedCheck id={id} name={c.ix.item.get(id)!.name} /><Entity type="item" id={id} icon size={32} className="font-medium" />{req.get(id) === "required" && <span className="tag ml-1">Required</span>}</li>)}</ul>
@@ -35,7 +36,7 @@ export function FarmRoute({ c, needs, classId, runs, onRun }: { c: CodexIndex; n
               <span className="num">{afford ? `Enough for ${afford} run${afford > 1 ? "s" : ""}.` : ""}</span>
               <span>Torment {mythic ? "VI or higher" : "I or higher, whichever you clear fastest"}</span>
             </div>
-          </li>
+          </div></li>
         );
       })}</ol>
       {plan.anyLair.length > 0 && <div className="panel p-4"><h3 className="font-display text-xl">Any lair boss</h3><p className="text-ash">No boss targets these, so they can turn up along the route above.</p><NeedRows ids={plan.anyLair} c={c} /></div>}

@@ -4,7 +4,8 @@ import { notFound } from "next/navigation";
 import { FavoriteButton, OwnedButton, WishButton } from "@/components/actions";
 import { BuildRow } from "@/components/build-card";
 import { FarmPanel } from "@/components/farm-panel";
-import { ItemGlyph } from "@/components/icons";
+import { PageArt } from "@/components/background";
+import { ItemIcon } from "@/components/icons";
 import { GameText, plain } from "@/components/text";
 import { Entity } from "@/components/tooltip";
 import { ChangeBadge, fmtDate, Out, RARITY_LABEL, rarityText, Section } from "@/components/ui";
@@ -40,9 +41,9 @@ export default async function Page({ params }: P) {
   const usedBy = data.bosses.filter((b) => b.materials.some((m) => ix.material.get(m.materialId)?.itemId === item.id));
   const material = data.materials.find((m) => m.itemId === item.id);
   return (
-    <div className="grid gap-x-8 gap-y-7 lg:grid-cols-[22rem_minmax(0,1fr)]">
+    <><PageArt page="items" /><div className="grid gap-x-8 gap-y-7 pt-16 sm:pt-24 lg:grid-cols-[22rem_minmax(0,1fr)]">
       <article className="panel self-start p-4 lg:sticky lg:top-32">
-        <div className="flex gap-3"><ItemGlyph item={item} size={64} /><div className="min-w-0"><h1 className={`text-3xl ${rarityText(item.rarity)}`}>{item.name}</h1><p className="text-ash">{RARITY_LABEL[item.rarity]} {item.type}</p><p className="text-dust">{item.classes.length ? item.classes.map((c) => cls.get(c)?.name).join(", ") : "All classes"}</p></div></div>
+        <div className="flex gap-3"><ItemIcon item={item} size={88} /><div className="min-w-0"><h1 className={`text-3xl ${rarityText(item.rarity)}`}>{item.name}</h1><p className="text-ash">{RARITY_LABEL[item.rarity]} {item.type}</p><p className="text-dust">{item.classes.length ? item.classes.map((c) => cls.get(c)?.name).join(", ") : "All classes"}</p></div></div>
         {item.affixes.length > 0 && <ul className="mt-4 space-y-1 border-t border-line pt-3 text-ash">{item.affixes.map((a, i) => <li key={i} className={a.implicit ? "text-dust" : ""}><GameText text={a.text} /></li>)}</ul>}
         {item.power && <p className={`mt-3 border-t border-line pt-3 ${gear || item.kind === "aspect" ? "text-[#e7c892]" : "text-ash"}`}><GameText text={item.power} /></p>}
         {item.tiers?.map((t) => <div key={t.need} className="mt-3 border-t border-line pt-3"><p className="text-r-set">{t.need} pieces</p><p className="text-ash"><GameText text={t.text} /></p></div>)}
@@ -58,6 +59,6 @@ export default async function Page({ params }: P) {
         {(changes.length > 0 || news.length > 0) && <Section title="Patch history"><ul className="panel divide-y divide-line">{changes.map((c, i) => <li key={i} className="flex flex-wrap items-center gap-3 px-4 py-2.5"><ChangeBadge {...c} /><span className="text-ash">{c.detail}</span></li>)}{news.map((n) => <li key={n.id} className="px-4 py-2.5"><Link className="link" href={`/news#${n.id}`}>{n.title}</Link> <span className="text-dust">{fmtDate(n.publishedAt)}</span></li>)}</ul></Section>}
         <Section title="Builds that use it">{builds.length ? <ul className="space-y-2">{builds.map((b) => <BuildRow key={b.id} b={toCard(l, b)} cls={cls.get(b.classId)} />)}</ul> : <p className="panel p-4 text-ash">No imported build lists this item yet.</p>}</Section>
       </div>
-    </div>
+    </div></>
   );
 }

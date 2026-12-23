@@ -84,16 +84,17 @@ export async function storeArticles(items: FeedItem[]) {
   const fresh: string[] = [];
   let changed = 0;
   for (const i of items) {
-    const contentHash = createHash("sha1").update(`${i.title}|${i.publishedAt}|${i.description}`).digest("hex");
+    const contentHash = createHash("sha1").update(`${i.title}|${i.publishedAt}|${i.description}|${i.imageUrl ?? ""}`).digest("hex");
     const prev = known.get(i.id);
     if (prev?.contentHash === contentHash) continue;
     if (prev?.reviewed) {
-      // An editor wrote this one. Only fill in a missing date.
-      if (!prev.publishedAt && i.publishedAt) { await db.update(s.newsArticles).set({ publishedAt: new Date(i.publishedAt), contentHash }).where(eq(s.newsArticles.id, i.id)); changed++; }
+      // An editor wrote this one. Only fill in a missing date or picture.
+      const fill = { ...(!prev.publishedAt && i.publishedAt ? { publishedAt: new Date(i.publishedAt) } : {}), ...(!prev.imageUrl && i.imageUrl ? { imageUrl: i.imageUrl } : {}) };
+      if (Object.keys(fill).length) { await db.update(s.newsArticles).set({ ...fill, contentHash }).where(eq(s.newsArticles.id, i.id)); changed++; }
       continue;
     }
     const category = categorize(i.title, i.description);
-    const row = { title: i.title, url: i.url, category, publishedAt: i.publishedAt ? new Date(i.publishedAt) : null, summary: shortSummary(i.description, i.title), major: isMajor(i.title, category), contentHash, updatedAt: new Date() };
+    const row = { title: i.title, url: i.url, category, publishedAt: i.publishedAt ? new Date(i.publishedAt) : null, summary: shortSummary(i.description, i.title), major: isMajor(i.title, category), imageUrl: i.imageUrl ?? prev?.imageUrl ?? null, contentHash, updatedAt: new Date() };
     await db.insert(s.newsArticles).values({ id: i.id, ...row }).onConflictDoUpdate({ target: s.newsArticles.id, set: row });
     await link(db, i.id, findMentions(`${i.title}. ${i.description}`, names));
     if (prev) changed++;

@@ -16,7 +16,9 @@
     "data:publish": "tsx --env-file-if-exists=.env.local scripts/publish.ts",
     "data:sync": "bash scripts/sync-game-data.sh",
     "test:e2e": "node tests/e2e/run.mjs",
-    "test:e2e:admin": "node --env-file-if-exists=.env.local tests/e2e/admin.mjs"
+    "test:e2e:accounts": "node tests/e2e/accounts.mjs",
+    "test:e2e:admin": "node --env-file-if-exists=.env.local tests/e2e/admin.mjs",
+    "art:build": "tsx scripts/build-art.ts"
   },
   "dependencies": {
     "drizzle-orm": "^0.45.4",
@@ -36,6 +38,7 @@
     "eslint": "^10",
     "eslint-config-next": "16.5.3",
     "playwright-core": "^1.66.1",
+    "sharp": "^0.35.6",
     "tailwindcss": "4.3.3",
     "tsx": "^4.23.16",
     "typescript": "^5",

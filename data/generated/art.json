@@ -1,0 +1,954 @@
+{
+ "boss:andariel": {
+  "thumb": [
+   "boss/andariel-thumb.b3a4fcee.webp",
+   192,
+   192
+  ],
+  "card": [
+   "boss/andariel-card.05339467.webp",
+   720,
+   405
+  ],
+  "hero": [
+   "boss/andariel-hero.2809caf2.webp",
+   1200,
+   800
+  ],
+  "wide": [
+   "boss/andariel-wide.2eed42ea.webp",
+   1920,
+   1080
+  ],
+  "wide-sm": [
+   "boss/andariel-wide-sm.fde14dad.webp",
+   1080,
+   608
+  ]
+ },
+ "boss:astaroth": {
+  "thumb": [
+   "boss/astaroth-thumb.df9d0ae2.webp",
+   192,
+   192
+  ],
+  "card": [
+   "boss/astaroth-card.ffea2047.webp",
+   720,
+   405
+  ],
+  "hero": [
+   "boss/astaroth-hero.c3450f65.webp",
+   1200,
+   800
+  ],
+  "wide": [
+   "boss/astaroth-wide.36aa4ab6.webp",
+   1920,
+   1080
+  ],
+  "wide-sm": [
+   "boss/astaroth-wide-sm.8e396965.webp",
+   1080,
+   608
+  ]
+ },
+ "boss:bartuc": {
+  "thumb": [
+   "boss/bartuc-thumb.31125124.webp",
+   192,
+   192
+  ],
+  "card": [
+   "boss/bartuc-card.ce663715.webp",
+   720,
+   405
+  ],
+  "hero": [
+   "boss/bartuc-hero.56431103.webp",
+   1200,
+   760
+  ],
+  "wide": [
+   "boss/bartuc-wide.4bdb81b4.webp",
+   2560,
+   1440
+  ],
+  "wide-sm": [
+   "boss/bartuc-wide-sm.c5d71c15.webp",
+   1080,
+   608
+  ]
+ },
+ "boss:beast-in-the-ice": {
+  "thumb": [
+   "boss/beast-in-the-ice-thumb.c27d7a0f.webp",
+   192,
+   192
+  ],
+  "card": [
+   "boss/beast-in-the-ice-card.debbfabd.webp",
+   500,
+   336
+  ],
+  "hero": [
+   "boss/beast-in-the-ice-hero.f6369a22.webp",
+   500,
+   700
+  ],
+  "wide": [
+   "boss/beast-in-the-ice-wide.4081d08c.webp",
+   1920,
+   1080
+  ],
+  "wide-sm": [
+   "boss/beast-in-the-ice-wide-sm.2e572eb2.webp",
+   1080,
+   608
+  ]
+ },
+ "boss:belial": {
+  "thumb": [
+   "boss/belial-thumb.f06cd8ad.webp",
+   192,
+   192
+  ],
+  "card": [
+   "boss/belial-card.c5c1f751.webp",
+   720,
+   405
+  ],
+  "hero": [
+   "boss/belial-hero.2c71cf30.webp",
+   1140,
+   540
+  ],
+  "wide": [
+   "boss/belial-wide.30894b28.webp",
+   1920,
+   1080
+  ],
+  "wide-sm": [
+   "boss/belial-wide-sm.75e5aab0.webp",
+   1080,
+   608
+  ]
+ },
+ "boss:butcher": {
+  "thumb": [
+   "boss/butcher-thumb.b3881adc.webp",
+   192,
+   192
+  ],
+  "card": [
+   "boss/butcher-card.0163ae88.webp",
+   720,
+   405
+  ],
+  "hero": [
+   "boss/butcher-hero.b0ec1488.webp",
+   1100,
+   540
+  ],
+  "wide": [
+   "boss/butcher-wide.713a450a.webp",
+   1520,
+   540
+  ],
+  "wide-sm": [
+   "boss/butcher-wide-sm.a086f4df.webp",
+   1080,
+   384
+  ]
+ },
+ "boss:duriel": {
+  "thumb": [
+   "boss/duriel-thumb.e195ea25.webp",
+   192,
+   192
+  ],
+  "card": [
+   "boss/duriel-card.ef4d4077.webp",
+   720,
+   405
+  ],
+  "hero": [
+   "boss/duriel-hero.7a8d0827.webp",
+   1200,
+   800
+  ],
+  "wide": [
+   "boss/duriel-wide.5ef757f5.webp",
+   1920,
+   1080
+  ],
+  "wide-sm": [
+   "boss/duriel-wide-sm.423ab614.webp",
+   1080,
+   608
+  ]
+ },
+ "boss:echo-of-mephisto": {
+  "thumb": [
+   "boss/echo-of-mephisto-thumb.0f25a7ea.webp",
+   192,
+   192
+  ],
+  "card": [
+   "boss/echo-of-mephisto-card.86c0f4ff.webp",
+   720,
+   405
+  ],
+  "hero": [
+   "boss/echo-of-mephisto-hero.413187bf.webp",
+   1140,
+   540
+  ],
+  "wide": [
+   "boss/echo-of-mephisto-wide.f9130cc0.webp",
+   1520,
+   540
+  ],
+  "wide-sm": [
+   "boss/echo-of-mephisto-wide-sm.acd3abdb.webp",
+   1080,
+   384
+  ]
+ },
+ "boss:grigoire": {
+  "thumb": [
+   "boss/grigoire-thumb.84e0594a.webp",
+   192,
+   192
+  ],
+  "card": [
+   "boss/grigoire-card.4f5fb28b.webp",
+   490,
+   330
+  ],
+  "hero": [
+   "boss/grigoire-hero.c38adff5.webp",
+   490,
+   600
+  ]
+ },
+ "boss:prime-evils": {
+  "thumb": [
+   "boss/prime-evils-thumb.b981638f.webp",
+   192,
+   192
+  ],
+  "card": [
+   "boss/prime-evils-card.a20ee929.webp",
+   720,
+   405
+  ],
+  "hero": [
+   "boss/prime-evils-hero.00ddc8a0.webp",
+   1200,
+   540
+  ],
+  "wide": [
+   "boss/prime-evils-wide.65d90f55.webp",
+   1920,
+   1080
+  ],
+  "wide-sm": [
+   "boss/prime-evils-wide-sm.4462dbd5.webp",
+   1080,
+   608
+  ]
+ },
+ "boss:reaper-council": {
+  "thumb": [
+   "boss/reaper-council-thumb.46b05f26.webp",
+   192,
+   192
+  ],
+  "card": [
+   "boss/reaper-council-card.b039d03a.webp",
+   720,
+   405
+  ],
+  "hero": [
+   "boss/reaper-council-hero.758a3df7.webp",
+   1100,
+   540
+  ],
+  "wide": [
+   "boss/reaper-council-wide.0c299458.webp",
+   1920,
+   1080
+  ],
+  "wide-sm": [
+   "boss/reaper-council-wide-sm.8d69eeea.webp",
+   1080,
+   608
+  ]
+ },
+ "boss:varshan": {
+  "thumb": [
+   "boss/varshan-thumb.275533f0.webp",
+   192,
+   192
+  ],
+  "card": [
+   "boss/varshan-card.1c084112.webp",
+   720,
+   405
+  ],
+  "hero": [
+   "boss/varshan-hero.03ae9b7d.webp",
+   1200,
+   771
+  ],
+  "wide": [
+   "boss/varshan-wide.62ce71f3.webp",
+   1920,
+   1080
+  ],
+  "wide-sm": [
+   "boss/varshan-wide-sm.5b2cd714.webp",
+   1080,
+   608
+  ]
+ },
+ "class:barbarian": {
+  "card": [
+   "class/barbarian-card.65127093.webp",
+   435,
+   580
+  ],
+  "hero": [
+   "class/barbarian-hero.e7f96bc1.webp",
+   560,
+   560
+  ],
+  "emblem": [
+   "class/barbarian-emblem.2a5a41b0.webp",
+   46,
+   46
+  ],
+  "wide": [
+   "class/barbarian-wide.d9a6e4a3.webp",
+   1520,
+   540
+  ],
+  "wide-sm": [
+   "class/barbarian-wide-sm.3be639fd.webp",
+   1080,
+   384
+  ]
+ },
+ "class:druid": {
+  "card": [
+   "class/druid-card.537ada24.webp",
+   520,
+   693
+  ],
+  "hero": [
+   "class/druid-hero.61725da6.webp",
+   640,
+   700
+  ],
+  "wide": [
+   "class/druid-wide.2c301099.webp",
+   1920,
+   1080
+  ],
+  "wide-sm": [
+   "class/druid-wide-sm.bb142019.webp",
+   1080,
+   608
+  ],
+  "emblem": [
+   "class/druid-emblem.e2b9a76f.webp",
+   46,
+   46
+  ]
+ },
+ "class:necromancer": {
+  "card": [
+   "class/necromancer-card.3795dba6.webp",
+   551,
+   735
+  ],
+  "hero": [
+   "class/necromancer-hero.3a883d70.webp",
+   900,
+   768
+  ],
+  "emblem": [
+   "class/necromancer-emblem.01008d2b.webp",
+   50,
+   50
+  ],
+  "wide": [
+   "class/necromancer-wide.08fd7f6b.webp",
+   1920,
+   1080
+  ],
+  "wide-sm": [
+   "class/necromancer-wide-sm.562fa78e.webp",
+   1080,
+   608
+  ]
+ },
+ "class:paladin": {
+  "card": [
+   "class/paladin-card.f95f38a4.webp",
+   720,
+   960
+  ],
+  "hero": [
+   "class/paladin-hero.f1fe5ac4.webp",
+   1200,
+   786
+  ],
+  "wide": [
+   "class/paladin-wide.5d641e12.webp",
+   2560,
+   1732
+  ],
+  "wide-sm": [
+   "class/paladin-wide-sm.6f433912.webp",
+   1080,
+   731
+  ],
+  "emblem": [
+   "class/paladin-emblem.f488d256.webp",
+   30,
+   30
+  ]
+ },
+ "class:rogue": {
+  "card": [
+   "class/rogue-card.a2fba9f0.webp",
+   490,
+   653
+  ],
+  "hero": [
+   "class/rogue-hero.0b9c0c65.webp",
+   840,
+   700
+  ],
+  "emblem": [
+   "class/rogue-emblem.568e701e.webp",
+   46,
+   46
+  ],
+  "wide": [
+   "class/rogue-wide.badc1a0b.webp",
+   2476,
+   1221
+  ],
+  "wide-sm": [
+   "class/rogue-wide-sm.a2d8ba2d.webp",
+   1080,
+   533
+  ]
+ },
+ "class:sorcerer": {
+  "card": [
+   "class/sorcerer-card.2ade309b.webp",
+   720,
+   960
+  ],
+  "hero": [
+   "class/sorcerer-hero.7d804619.webp",
+   1200,
+   831
+  ],
+  "wide": [
+   "class/sorcerer-wide.7d7e66cd.webp",
+   1920,
+   1080
+  ],
+  "wide-sm": [
+   "class/sorcerer-wide-sm.8b490088.webp",
+   1080,
+   608
+  ],
+  "emblem": [
+   "class/sorcerer-emblem.3b40dca5.webp",
+   46,
+   46
+  ]
+ },
+ "class:spiritborn": {
+  "card": [
+   "class/spiritborn-card.e17a6d85.webp",
+   405,
+   540
+  ],
+  "hero": [
+   "class/spiritborn-hero.d53c1d09.webp",
+   1140,
+   540
+  ],
+  "wide": [
+   "class/spiritborn-wide.76c925c6.webp",
+   1520,
+   540
+  ],
+  "wide-sm": [
+   "class/spiritborn-wide-sm.1662861a.webp",
+   1080,
+   384
+  ],
+  "emblem": [
+   "class/spiritborn-emblem.c693003f.webp",
+   46,
+   46
+  ]
+ },
+ "class:warlock": {
+  "card": [
+   "class/warlock-card.007665fd.webp",
+   720,
+   960
+  ],
+  "wide": [
+   "class/warlock-wide.e0629861.webp",
+   2560,
+   1440
+  ],
+  "wide-sm": [
+   "class/warlock-wide-sm.e0c0209f.webp",
+   1080,
+   608
+  ],
+  "hero": [
+   "class/warlock-hero.e119c743.webp",
+   1140,
+   540
+  ],
+  "emblem": [
+   "class/warlock-emblem.f87e6044.webp",
+   52,
+   52
+  ]
+ },
+ "item:azurewrath": {
+  "icon": [
+   "item/azurewrath-icon.3ab2c47c.webp",
+   128,
+   128
+  ]
+ },
+ "item:bastion-of-sir-matthias": {
+  "icon": [
+   "item/bastion-of-sir-matthias-icon.96dbfa91.webp",
+   102,
+   102
+  ]
+ },
+ "item:blood-mad-idol": {
+  "icon": [
+   "item/blood-mad-idol-icon.8af076b9.webp",
+   128,
+   128
+  ]
+ },
+ "item:chainscourged-mail": {
+  "icon": [
+   "item/chainscourged-mail-icon.b3618002.webp",
+   102,
+   102
+  ]
+ },
+ "item:dawnfire": {
+  "icon": [
+   "item/dawnfire-icon.a1ac0939.webp",
+   102,
+   102
+  ]
+ },
+ "item:endurant-faith": {
+  "icon": [
+   "item/endurant-faith-icon.8274db0e.webp",
+   102,
+   102
+  ]
+ },
+ "item:fists-of-fate": {
+  "icon": [
+   "item/fists-of-fate-icon.71428b12.webp",
+   102,
+   102
+  ]
+ },
+ "item:harlequin-crest": {
+  "icon": [
+   "item/harlequin-crest-icon.5fb41e56.webp",
+   102,
+   102
+  ]
+ },
+ "item:henris-perquisition": {
+  "icon": [
+   "item/henris-perquisition-icon.aef26cd2.webp",
+   102,
+   102
+  ]
+ },
+ "item:leorics-crown": {
+  "icon": [
+   "item/leorics-crown-icon.d5fdfb34.webp",
+   128,
+   128
+  ]
+ },
+ "item:march-of-the-stalwart-soul": {
+  "icon": [
+   "item/march-of-the-stalwart-soul-icon.425b24bf.webp",
+   102,
+   102
+  ]
+ },
+ "item:nemesis-bracers": {
+  "icon": [
+   "item/nemesis-bracers-icon.d584d1c6.webp",
+   128,
+   128
+  ]
+ },
+ "item:path-of-the-emissary": {
+  "icon": [
+   "item/path-of-the-emissary-icon.4b5891a8.webp",
+   102,
+   102
+  ]
+ },
+ "item:rakanoths-wake": {
+  "icon": [
+   "item/rakanoths-wake-icon.febe24ef.webp",
+   102,
+   102
+  ]
+ },
+ "item:ring-of-starless-skies": {
+  "icon": [
+   "item/ring-of-starless-skies-icon.b1e8a541.webp",
+   102,
+   102
+  ]
+ },
+ "item:ring-of-the-sacrilegious-soul": {
+  "icon": [
+   "item/ring-of-the-sacrilegious-soul-icon.3ecb7595.webp",
+   102,
+   102
+  ]
+ },
+ "item:rune-chac": {
+  "icon": [
+   "item/rune-chac-icon.0efb4550.webp",
+   102,
+   102
+  ]
+ },
+ "item:rune-igni": {
+  "icon": [
+   "item/rune-igni-icon.67ef67be.webp",
+   102,
+   102
+  ]
+ },
+ "item:rune-nagu": {
+  "icon": [
+   "item/rune-nagu-icon.5611fdce.webp",
+   102,
+   102
+  ]
+ },
+ "item:rustbitten-dirk": {
+  "icon": [
+   "item/rustbitten-dirk-icon.e9d51f40.webp",
+   102,
+   102
+  ]
+ },
+ "item:scorn-of-the-earth": {
+  "icon": [
+   "item/scorn-of-the-earth-icon.00847c44.webp",
+   102,
+   102
+  ]
+ },
+ "item:seal-of-the-second-trumpet": {
+  "icon": [
+   "item/seal-of-the-second-trumpet-icon.e3c02ed8.webp",
+   102,
+   102
+  ]
+ },
+ "item:sepazontec": {
+  "icon": [
+   "item/sepazontec-icon.ada53707.webp",
+   102,
+   102
+  ]
+ },
+ "item:spine-of-tathamet": {
+  "icon": [
+   "item/spine-of-tathamet-icon.b0230964.webp",
+   128,
+   128
+  ]
+ },
+ "item:stone-of-jordan": {
+  "icon": [
+   "item/stone-of-jordan-icon.f91eeeda.webp",
+   102,
+   102
+  ]
+ },
+ "item:sunbrand": {
+  "icon": [
+   "item/sunbrand-icon.7a8f6386.webp",
+   102,
+   102
+  ]
+ },
+ "item:supplication": {
+  "icon": [
+   "item/supplication-icon.36908038.webp",
+   102,
+   102
+  ]
+ },
+ "item:the-fecund-seal": {
+  "icon": [
+   "item/the-fecund-seal-icon.f6b5b2aa.webp",
+   128,
+   128
+  ]
+ },
+ "item:the-furnace": {
+  "icon": [
+   "item/the-furnace-icon.e4ea9da8.webp",
+   102,
+   102
+  ]
+ },
+ "item:thousand-eye-reaver": {
+  "icon": [
+   "item/thousand-eye-reaver-icon.e6a736f8.webp",
+   102,
+   102
+  ]
+ },
+ "item:vox-omnium": {
+  "icon": [
+   "item/vox-omnium-icon.37856561.webp",
+   102,
+   102
+  ]
+ },
+ "item:wendigo-brand": {
+  "icon": [
+   "item/wendigo-brand-icon.cee1db1a.webp",
+   128,
+   128
+  ]
+ },
+ "material:escalation-sigil": {
+  "icon": [
+   "material/escalation-sigil-icon.e4db0abf.webp",
+   102,
+   102
+  ]
+ },
+ "material:infernal-compass": {
+  "icon": [
+   "material/infernal-compass-icon.12d01f45.webp",
+   102,
+   102
+  ]
+ },
+ "mercenary:aldkin": {
+  "thumb": [
+   "mercenary/aldkin-thumb.c3d14147.webp",
+   190,
+   190
+  ]
+ },
+ "mercenary:raheir": {
+  "thumb": [
+   "mercenary/raheir-thumb.733fcf8b.webp",
+   192,
+   192
+  ]
+ },
+ "mercenary:subo": {
+  "thumb": [
+   "mercenary/subo-thumb.46b00ca5.webp",
+   192,
+   192
+  ]
+ },
+ "mercenary:varyana": {
+  "thumb": [
+   "mercenary/varyana-thumb.ec7078e3.webp",
+   192,
+   192
+  ]
+ },
+ "scene:about": {
+  "wide": [
+   "scene/about-wide.445868e5.webp",
+   1920,
+   1080
+  ],
+  "wide-sm": [
+   "scene/about-wide-sm.760af688.webp",
+   1080,
+   608
+  ]
+ },
+ "scene:bosses": {
+  "wide": [
+   "scene/bosses-wide.65d90f55.webp",
+   1920,
+   1080
+  ],
+  "wide-sm": [
+   "scene/bosses-wide-sm.4462dbd5.webp",
+   1080,
+   608
+  ]
+ },
+ "scene:builds": {
+  "wide": [
+   "scene/builds-wide.73b1299a.webp",
+   1280,
+   720
+  ],
+  "wide-sm": [
+   "scene/builds-wide-sm.00cc0a43.webp",
+   1080,
+   608
+  ]
+ },
+ "scene:favorites": {
+  "wide": [
+   "scene/favorites-wide.1e51e56f.webp",
+   1920,
+   1080
+  ],
+  "wide-sm": [
+   "scene/favorites-wide-sm.d5f890cc.webp",
+   1080,
+   608
+  ]
+ },
+ "scene:home": {
+  "wide": [
+   "scene/home-wide.7afd2102.webp",
+   1920,
+   1080
+  ],
+  "wide-sm": [
+   "scene/home-wide-sm.14507010.webp",
+   1080,
+   608
+  ]
+ },
+ "scene:items": {
+  "wide": [
+   "scene/items-wide.41bae75b.webp",
+   1920,
+   1080
+  ],
+  "wide-sm": [
+   "scene/items-wide-sm.4aac755a.webp",
+   1080,
+   608
+  ]
+ },
+ "scene:lair": {
+  "wide": [
+   "scene/lair-wide.f894905e.webp",
+   1920,
+   1080
+  ],
+  "wide-sm": [
+   "scene/lair-wide-sm.1ede0ac7.webp",
+   1080,
+   608
+  ]
+ },
+ "scene:leveling": {
+  "wide": [
+   "scene/leveling-wide.21cbe841.webp",
+   1920,
+   1080
+  ],
+  "wide-sm": [
+   "scene/leveling-wide-sm.faacc19a.webp",
+   1080,
+   608
+  ]
+ },
+ "scene:loot": {
+  "wide": [
+   "scene/loot-wide.a5d13c95.webp",
+   1920,
+   1080
+  ],
+  "wide-sm": [
+   "scene/loot-wide-sm.243a0800.webp",
+   1080,
+   608
+  ]
+ },
+ "scene:planner": {
+  "wide": [
+   "scene/planner-wide.b5fcb78b.webp",
+   1920,
+   1080
+  ],
+  "wide-sm": [
+   "scene/planner-wide-sm.5eaf629a.webp",
+   1080,
+   608
+  ]
+ },
+ "scene:torment": {
+  "wide": [
+   "scene/torment-wide.3268f266.webp",
+   1920,
+   1080
+  ],
+  "wide-sm": [
+   "scene/torment-wide-sm.0822675c.webp",
+   1080,
+   608
+  ]
+ },
+ "season:15": {
+  "wide": [
+   "season/15-wide.65d90f55.webp",
+   1920,
+   1080
+  ],
+  "wide-sm": [
+   "season/15-wide-sm.4462dbd5.webp",
+   1080,
+   608
+  ]
+ },
+ "season:16": {
+  "wide": [
+   "season/16-wide.49377e08.webp",
+   1920,
+   1080
+  ],
+  "wide-sm": [
+   "season/16-wide-sm.ead1542d.webp",
+   1080,
+   608
+  ]
+ }
+}

@@ -6,6 +6,7 @@ import { useEffect, useId, useMemo, useRef, useState } from "react";
 import { site } from "@/config/site";
 import { setSeason, useTracker } from "@/lib/client/store";
 import type { Season } from "@/lib/types";
+import { AccountLink } from "./account";
 import { Logo } from "./brand";
 import { useCodex } from "./codex";
 import { hrefOf } from "./tooltip";
@@ -24,7 +25,7 @@ export function Header({ seasons, current }: { seasons: Pick<Season, "id" | "nam
   const { season } = useTracker();
   const active = (href: string) => (href === "/" ? path === "/" : path.startsWith(href));
   return (
-    <header className="sticky top-0 z-50 border-b border-line bg-[#0e0b0e]">
+    <header className="sticky top-0 z-50 border-b border-line bg-[#0e0b0ee6] backdrop-blur-sm">
       <div className="mx-auto flex max-w-[92rem] items-center gap-3 px-3 py-2 sm:px-5">
         <Link href="/" className="flex shrink-0 items-center gap-2"><Logo /><span className="font-display text-2xl leading-none font-semibold max-sm:sr-only">{site.name}</span></Link>
         <GlobalSearch />
@@ -33,6 +34,7 @@ export function Header({ seasons, current }: { seasons: Pick<Season, "id" | "nam
             {seasons.map((s) => <option key={s.id} value={s.id}>S{s.id}: {s.name}</option>)}
           </select>
         </label>
+        <AccountLink />
         <button className="btn !px-2 xl:hidden" aria-expanded={menu} aria-controls="site-nav" aria-label={menu ? "Close menu" : "Open menu"} onClick={() => setMenu(!menu)}>{menu ? <X className="size-5" /> : <Menu className="size-5" />}</button>
       </div>
       <nav id="site-nav" aria-label="Main" className={`${menu ? "block" : "hidden"} max-h-[calc(100dvh-3.5rem)] overflow-y-auto border-t border-line xl:block`}>
