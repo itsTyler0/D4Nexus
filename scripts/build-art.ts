@@ -1,6 +1,6 @@
 /**
  * Builds the site's local artwork from data/curated/art.json.
- * Every source is an image Blizzard published on its own news site; each use is a plain crop of it.
+ * Every source is an image Blizzard published on its news site or in its Press Center; each use is a plain crop of it.
  * Run `npm run art:build` after editing the manifest, then commit public/art and data/generated/art.json.
  */
 import { createHash } from "node:crypto";
@@ -12,6 +12,8 @@ import { artManifestSchema, VARIANT_WIDTH, type ArtIndex } from "../src/lib/art-
 const root = path.resolve(import.meta.dirname, "..");
 const cache = path.join(root, ".cache/art");
 const out = path.join(root, "public/art");
+/** Shape of the phone copy, a little wider than the area it fills. */
+const PHONE_RATIO = 0.9;
 const HOSTS = new Set(["bnetcmsus-a.akamaihd.net", "blz-contentstack-images.akamaized.net"]);
 
 async function source(url: string): Promise<Buffer> {
@@ -39,8 +41,15 @@ async function main() {
       const [left, top, width, height] = u.box;
       // Page backgrounds also get a smaller copy for phones.
       for (const v of variant === "wide" ? ["wide", "wide-sm"] : [variant]) {
-        const w = Math.min(VARIANT_WIDTH[v], width);
-        const data = await sharp(img).extract({ left, top, width, height }).resize({ width: w }).webp({ quality: variant === "emblem" || variant === "icon" ? 88 : 78 }).toBuffer({ resolveWithObject: true });
+        const box = { left, top, width, height };
+        if (v === "wide-sm" && u.subject !== undefined) {
+          box.width = Math.min(width, Math.round(height * PHONE_RATIO));
+          box.left = left + Math.round(Math.max(0, Math.min(width - box.width, width * u.subject - box.width / 2)));
+        }
+        // Wide enough that a panorama still fills the tallest background without being enlarged.
+        const most = v === "wide" ? Math.min(3840, Math.max(VARIANT_WIDTH.wide, Math.round((1120 * width) / height))) : VARIANT_WIDTH[v];
+        const w = Math.min(most, box.width);
+        const data = await sharp(img).extract(box).resize({ width: w }).webp({ quality: variant === "emblem" || variant === "icon" ? 88 : 78 }).toBuffer({ resolveWithObject: true });
         const file = `${type}/${id}-${v}.${createHash("sha1").update(data.data).digest("hex").slice(0, 8)}.webp`;
         mkdirSync(path.join(out, type), { recursive: true });
         writeFileSync(path.join(out, file), data.data);

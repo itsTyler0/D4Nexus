@@ -70,13 +70,16 @@ button:disabled { cursor: not-allowed; }
   /* Page artwork: full width at the top, clear at the edges, melting into the charcoal page lower down. */
   .page-art { position: absolute; inset: 3.4rem 0 auto; z-index: -1; height: clamp(38rem, 56.25vw, 70rem); overflow: hidden; pointer-events: none; mask-image: linear-gradient(#000 42%, #0008 66%, #0000); animation: art-in 450ms ease-out; }
   @media (min-width: 80rem) { .page-art { top: 5.8rem; } }
-  .page-art img { width: 100%; height: 100%; object-fit: cover; }
-  .page-art::after { content: ""; position: absolute; inset: 0; background: linear-gradient(#0c0a0c66, #0c0a0c00 24%, #0c0a0c59 60%, #0c0a0ccc), radial-gradient(90% 95% at 50% 35%, #0000 60%, #0c0a0c8c); }
+  .page-art img { width: 100%; height: 100%; object-fit: cover; object-position: var(--focus); }
+  @media (max-width: 40rem) { .page-art img { object-position: var(--focus-sm); } }
+  /* Edges and lower half ease into the page. The side shade sits behind the text, stronger on pale artwork. */
+  .page-art::after { content: ""; position: absolute; inset: 0; --at: max(0px, 50% - 44rem); --ink: rgb(12 10 12 / var(--shade, 0.42)); background: linear-gradient(#0c0a0c33, #0c0a0c00 16%, #0c0a0c52 46%, #0c0a0c99 64%, #0c0a0cd9), linear-gradient(90deg, #0c0a0c33, var(--ink) var(--at), var(--ink) calc(var(--at) + 16rem), #0c0a0c00 calc(var(--at) + 50rem)), radial-gradient(90% 95% at 50% 35%, #0000 60%, #0c0a0c73); }
+  .page-art-pale { --shade: 0.76; }
+  @media (max-width: 40rem) { .page-art::after { --ink: transparent; background-color: rgb(12 10 12 / calc(var(--shade, 0.42) - 0.3)); } }
   /* Text set straight on the artwork. */
-  main { text-shadow: 0 1px 2px #000b; }
+  main { text-shadow: 0 1px 2px #000, 0 0 6px #000a; }
   .on-art { position: relative; isolation: isolate; text-shadow: 0 1px 2px #000, 0 0 14px #000b; }
-  .on-art .text-ash { color: #ddd3ca; }
-  .on-art::before { content: ""; position: absolute; z-index: -1; inset: auto auto -2rem -6rem; width: min(50rem, calc(100% + 6rem)); height: 15rem; background: radial-gradient(closest-side, #0a080acc, #0a080a00); pointer-events: none; }
+  .on-art .text-ash, .on-art + * > .text-dust { color: #ddd3ca; }
   .on-art .panel, .on-art .btn { text-shadow: none; }
   .on-art .panel .text-ash { color: var(--color-ash); }
   .shade { position: absolute; inset: 0; pointer-events: none; }

@@ -330,14 +330,14 @@
    46
   ],
   "wide": [
-   "class/barbarian-wide.d9a6e4a3.webp",
-   1520,
-   540
+   "class/barbarian-wide.4cc2b70b.webp",
+   3840,
+   1080
   ],
   "wide-sm": [
-   "class/barbarian-wide-sm.3be639fd.webp",
-   1080,
-   384
+   "class/barbarian-wide-sm.740c78db.webp",
+   1037,
+   1152
   ]
  },
  "class:druid": {
@@ -351,20 +351,20 @@
    640,
    700
   ],
-  "wide": [
-   "class/druid-wide.2c301099.webp",
-   1920,
-   1080
-  ],
-  "wide-sm": [
-   "class/druid-wide-sm.bb142019.webp",
-   1080,
-   608
-  ],
   "emblem": [
    "class/druid-emblem.e2b9a76f.webp",
    46,
    46
+  ],
+  "wide": [
+   "class/druid-wide.60a212ba.webp",
+   3840,
+   1080
+  ],
+  "wide-sm": [
+   "class/druid-wide-sm.2d04fe0a.webp",
+   1037,
+   1152
   ]
  },
  "class:necromancer": {
@@ -384,14 +384,14 @@
    50
   ],
   "wide": [
-   "class/necromancer-wide.08fd7f6b.webp",
-   1920,
+   "class/necromancer-wide.651f2198.webp",
+   3840,
    1080
   ],
   "wide-sm": [
-   "class/necromancer-wide-sm.562fa78e.webp",
-   1080,
-   608
+   "class/necromancer-wide-sm.ccf866d3.webp",
+   1037,
+   1152
   ]
  },
  "class:paladin": {
@@ -405,20 +405,20 @@
    1200,
    786
   ],
-  "wide": [
-   "class/paladin-wide.5d641e12.webp",
-   2560,
-   1732
-  ],
-  "wide-sm": [
-   "class/paladin-wide-sm.6f433912.webp",
-   1080,
-   731
-  ],
   "emblem": [
    "class/paladin-emblem.f488d256.webp",
    30,
    30
+  ],
+  "wide": [
+   "class/paladin-wide.9a837931.webp",
+   2688,
+   1120
+  ],
+  "wide-sm": [
+   "class/paladin-wide-sm.784ca6a3.webp",
+   1080,
+   1200
   ]
  },
  "class:rogue": {
@@ -438,14 +438,14 @@
    46
   ],
   "wide": [
-   "class/rogue-wide.badc1a0b.webp",
-   2476,
-   1221
+   "class/rogue-wide.21f5bb3f.webp",
+   3840,
+   1080
   ],
   "wide-sm": [
-   "class/rogue-wide-sm.a2d8ba2d.webp",
-   1080,
-   533
+   "class/rogue-wide-sm.92f5180d.webp",
+   1037,
+   1152
   ]
  },
  "class:sorcerer": {
@@ -459,20 +459,20 @@
    1200,
    831
   ],
-  "wide": [
-   "class/sorcerer-wide.7d7e66cd.webp",
-   1920,
-   1080
-  ],
-  "wide-sm": [
-   "class/sorcerer-wide-sm.8b490088.webp",
-   1080,
-   608
-  ],
   "emblem": [
    "class/sorcerer-emblem.3b40dca5.webp",
    46,
    46
+  ],
+  "wide": [
+   "class/sorcerer-wide.b26c1aec.webp",
+   3840,
+   1080
+  ],
+  "wide-sm": [
+   "class/sorcerer-wide-sm.4a663acb.webp",
+   1037,
+   1152
   ]
  },
  "class:spiritborn": {
@@ -486,20 +486,20 @@
    1140,
    540
   ],
-  "wide": [
-   "class/spiritborn-wide.76c925c6.webp",
-   1520,
-   540
-  ],
-  "wide-sm": [
-   "class/spiritborn-wide-sm.1662861a.webp",
-   1080,
-   384
-  ],
   "emblem": [
    "class/spiritborn-emblem.c693003f.webp",
    46,
    46
+  ],
+  "wide": [
+   "class/spiritborn-wide.a01a8990.webp",
+   2560,
+   1440
+  ],
+  "wide-sm": [
+   "class/spiritborn-wide-sm.7fd97584.webp",
+   1080,
+   1200
   ]
  },
  "class:warlock": {
@@ -507,16 +507,6 @@
    "class/warlock-card.007665fd.webp",
    720,
    960
-  ],
-  "wide": [
-   "class/warlock-wide.e0629861.webp",
-   2560,
-   1440
-  ],
-  "wide-sm": [
-   "class/warlock-wide-sm.e0c0209f.webp",
-   1080,
-   608
   ],
   "hero": [
    "class/warlock-hero.e119c743.webp",
@@ -527,6 +517,16 @@
    "class/warlock-emblem.f87e6044.webp",
    52,
    52
+  ],
+  "wide": [
+   "class/warlock-wide.9363afdc.webp",
+   2160,
+   900
+  ],
+  "wide-sm": [
+   "class/warlock-wide-sm.778bd38a.webp",
+   810,
+   900
   ]
  },
  "item:azurewrath": {
@@ -807,16 +807,28 @@
    608
   ]
  },
- "scene:bosses": {
+ "scene:account": {
   "wide": [
-   "scene/bosses-wide.65d90f55.webp",
-   1920,
-   1080
+   "scene/account-wide.a92d4259.webp",
+   2560,
+   1126
   ],
   "wide-sm": [
-   "scene/bosses-wide-sm.4462dbd5.webp",
+   "scene/account-wide-sm.af6ac37f.webp",
    1080,
-   608
+   1200
+  ]
+ },
+ "scene:bosses": {
+  "wide": [
+   "scene/bosses-wide.26b96392.webp",
+   2560,
+   1495
+  ],
+  "wide-sm": [
+   "scene/bosses-wide-sm.e241cdff.webp",
+   1080,
+   1200
   ]
  },
  "scene:builds": {
@@ -833,38 +845,38 @@
  },
  "scene:favorites": {
   "wide": [
-   "scene/favorites-wide.1e51e56f.webp",
-   1920,
-   1080
+   "scene/favorites-wide.ffcb4fba.webp",
+   2612,
+   1120
   ],
   "wide-sm": [
-   "scene/favorites-wide-sm.d5f890cc.webp",
+   "scene/favorites-wide-sm.eff3eaea.webp",
    1080,
-   608
+   1200
   ]
  },
  "scene:home": {
   "wide": [
-   "scene/home-wide.7afd2102.webp",
-   1920,
-   1080
+   "scene/home-wide.60a0c4dc.webp",
+   2614,
+   1120
   ],
   "wide-sm": [
-   "scene/home-wide-sm.14507010.webp",
+   "scene/home-wide-sm.7f77fb2a.webp",
    1080,
-   608
+   1200
   ]
  },
  "scene:items": {
   "wide": [
-   "scene/items-wide.41bae75b.webp",
-   1920,
-   1080
+   "scene/items-wide.c0caff40.webp",
+   1800,
+   980
   ],
   "wide-sm": [
-   "scene/items-wide-sm.4aac755a.webp",
-   1080,
-   608
+   "scene/items-wide-sm.e8550a7a.webp",
+   882,
+   980
   ]
  },
  "scene:lair": {
@@ -881,38 +893,38 @@
  },
  "scene:leveling": {
   "wide": [
-   "scene/leveling-wide.21cbe841.webp",
-   1920,
-   1080
+   "scene/leveling-wide.27e55357.webp",
+   2687,
+   1120
   ],
   "wide-sm": [
-   "scene/leveling-wide-sm.faacc19a.webp",
+   "scene/leveling-wide-sm.c8e523da.webp",
    1080,
-   608
+   1200
   ]
  },
  "scene:loot": {
   "wide": [
-   "scene/loot-wide.a5d13c95.webp",
-   1920,
-   1080
+   "scene/loot-wide.75be2fc4.webp",
+   2614,
+   1120
   ],
   "wide-sm": [
-   "scene/loot-wide-sm.243a0800.webp",
+   "scene/loot-wide-sm.4a0c26bf.webp",
    1080,
-   608
+   1200
   ]
  },
  "scene:planner": {
   "wide": [
-   "scene/planner-wide.b5fcb78b.webp",
-   1920,
-   1080
+   "scene/planner-wide.6a9d3e48.webp",
+   2560,
+   1137
   ],
   "wide-sm": [
-   "scene/planner-wide-sm.5eaf629a.webp",
+   "scene/planner-wide-sm.1809c631.webp",
    1080,
-   608
+   1200
   ]
  },
  "scene:torment": {
@@ -941,14 +953,14 @@
  },
  "season:16": {
   "wide": [
-   "season/16-wide.49377e08.webp",
-   1920,
-   1080
+   "season/16-wide.feeb6742.webp",
+   2560,
+   1439
   ],
   "wide-sm": [
-   "season/16-wide-sm.ead1542d.webp",
+   "season/16-wide-sm.3ae57303.webp",
    1080,
-   608
+   1200
   ]
  }
 }

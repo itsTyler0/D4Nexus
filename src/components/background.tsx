@@ -1,5 +1,6 @@
 "use client";
-import { BOSS_FALLBACK, CLASS_FOCUS, PAGE_BACKGROUND, type BackgroundId, type PageName } from "@/config/backgrounds";
+import type { CSSProperties } from "react";
+import { BOSS_FALLBACK, CLASS_FOCUS, PAGE_BACKGROUND, PALE, type BackgroundId, type PageName } from "@/config/backgrounds";
 import { artOf, type ArtType } from "@/lib/art";
 import { useQuery } from "@/lib/client/query";
 import { useTracker } from "@/lib/client/store";
@@ -9,11 +10,15 @@ export function Background({ art: id, focus = "50% 20%" }: { art: BackgroundId; 
   const [type, name] = id.split(":") as [ArtType, string];
   const large = artOf(type, name, "wide"), small = artOf(type, name, "wide-sm");
   if (!large) return null;
+  // Phone copies are already centered on the subject.
+  const cropped = small && small.width / small.height < 1;
   return (
-    <div aria-hidden className="page-art" key={id}>
-      {/* Pre-sized files with their own srcset, so the image optimizer has nothing to add. */}
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={large.src} srcSet={small ? `${small.src} ${small.width}w, ${large.src} ${large.width}w` : undefined} sizes="(max-width: 40rem) 150vw, 100vw" width={large.width} height={large.height} alt="" fetchPriority="high" decoding="async" style={{ objectPosition: focus }} />
+    <div aria-hidden className={`page-art ${PALE.has(id) ? "page-art-pale" : ""}`} key={id}>
+      <picture>
+        {small && <source media="(max-width: 40rem)" srcSet={small.src} width={small.width} height={small.height} />}
+        {/* Already sized and compressed, so the image optimizer has nothing to add. */}
+        <img src={large.src} width={large.width} height={large.height} alt="" fetchPriority="high" decoding="async" style={{ "--focus": focus, "--focus-sm": cropped ? `50% ${focus.split(" ")[1]}` : focus } as CSSProperties} />
+      </picture>
     </div>
   );
 }

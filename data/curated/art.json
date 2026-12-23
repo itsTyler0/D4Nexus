@@ -521,15 +521,6 @@
      840,
      700
     ]
-   },
-   {
-    "art": "class:druid/wide",
-    "box": [
-     0,
-     0,
-     1920,
-     1080
-    ]
    }
   ]
  },
@@ -589,15 +580,6 @@
      1300,
      900
     ]
-   },
-   {
-    "art": "class:sorcerer/wide",
-    "box": [
-     0,
-     0,
-     1920,
-     1080
-    ]
    }
   ]
  },
@@ -623,15 +605,6 @@
      2900,
      1900
     ]
-   },
-   {
-    "art": "class:paladin/wide",
-    "box": [
-     0,
-     0,
-     3840,
-     2598
-    ]
    }
   ]
  },
@@ -647,15 +620,6 @@
      180,
      1350,
      1800
-    ]
-   },
-   {
-    "art": "class:warlock/wide",
-    "box": [
-     0,
-     0,
-     3840,
-     2160
     ]
    }
   ]
@@ -696,15 +660,6 @@
      380,
      0,
      1140,
-     540
-    ]
-   },
-   {
-    "art": "class:spiritborn/wide",
-    "box": [
-     0,
-     0,
-     1520,
      540
     ]
    }
@@ -883,83 +838,10 @@
   ]
  },
  {
-  "image": "https://blz-contentstack-images.akamaized.net/v3/assets/blt286175c11a6b3f4c/blt53c335656f91ebe7/69f00054cd4f19168ec439b8/Loh_Skovos_1920x1080_.png",
-  "article": "24271857",
-  "title": "Diablo IV Patch Notes (3.0)",
-  "uses": [
-   {
-    "art": "scene:home/wide",
-    "box": [
-     0,
-     0,
-     1920,
-     1080
-    ]
-   }
-  ]
- },
- {
-  "image": "https://blz-contentstack-images.akamaized.net/v3/assets/blt286175c11a6b3f4c/blt0be8fa39adcc0f51/6a3da77b781caba236be674e/Loh_Atanos_1920x1080_.png",
-  "article": "24287406",
-  "title": "Diablo IV Patch Notes (3.1)",
-  "uses": [
-   {
-    "art": "scene:leveling/wide",
-    "box": [
-     0,
-     0,
-     1920,
-     1080
-    ]
-   }
-  ]
- },
- {
-  "image": "https://blz-contentstack-images.akamaized.net/v3/assets/blt286175c11a6b3f4c/blt50243ead1f083022/6aa052472c05804916273d4f/DIA_DIV_Franchise_Sale_Blizzard_Launcher_Franchise_Card_1920x1080_LL01_(1).png",
-  "article": "24293056",
-  "title": "Your Preview Guide to Diablo at BlizzCon 2026",
-  "uses": [
-   {
-    "art": "scene:loot/wide",
-    "box": [
-     0,
-     0,
-     1920,
-     1080
-    ]
-   }
-  ]
- },
- {
-  "image": "https://blz-contentstack-images.akamaized.net/v3/assets/blt286175c11a6b3f4c/blt3fc7c545769df622/6a6b84a5a571b075cad18bb1/DIA_DIV_S4_PTR_KeyAsset_1920x1080_Textless_FP04_(1).png",
-  "article": "24292852",
-  "title": "The 3.2.0 PTR: What You Need to Know",
-  "uses": [
-   {
-    "art": "scene:items/wide",
-    "box": [
-     0,
-     0,
-     1920,
-     1080
-    ]
-   }
-  ]
- },
- {
   "image": "https://blz-contentstack-images.akamaized.net/v3/assets/blt286175c11a6b3f4c/blt9dec5aee0b916614/6aa59da1f8f1246e59bcbba8/DIA_D4_S15_Blizzard_Launcher_Phx_Franchise_Card_1920x1080_GG01.jpg",
   "article": "24295394",
   "title": "Celebrate 30 Years of Diablo in Season of Hell's Legacy",
   "uses": [
-   {
-    "art": "scene:bosses/wide",
-    "box": [
-     0,
-     0,
-     1920,
-     1080
-    ]
-   },
    {
     "art": "season:15/wide",
     "box": [
@@ -981,44 +863,12 @@
   ]
  },
  {
-  "image": "https://bnetcmsus-a.akamaihd.net/cms/page_media/KKJT3PTTVJ7F1723739094136.png",
-  "article": "24128995",
-  "title": "Delve deeper into Nahantu with Mercenaries, Dark Citadel, and More",
-  "uses": [
-   {
-    "art": "scene:planner/wide",
-    "box": [
-     0,
-     0,
-     1920,
-     1080
-    ]
-   }
-  ]
- },
- {
   "image": "https://bnetcmsus-a.akamaihd.net/cms/page_media/25OJ4EIG2K3Z1723739092384.png",
   "article": "24128995",
   "title": "Delve deeper into Nahantu with Mercenaries, Dark Citadel, and More",
   "uses": [
    {
     "art": "scene:torment/wide",
-    "box": [
-     0,
-     0,
-     1920,
-     1080
-    ]
-   }
-  ]
- },
- {
-  "image": "https://bnetcmsus-a.akamaihd.net/cms/page_media/ZQHVLP1QDG1O1721933137262.png",
-  "article": "24119591",
-  "title": "Slay Endless Demons in Season of The Infernal Hordes",
-  "uses": [
-   {
-    "art": "scene:favorites/wide",
     "box": [
      0,
      0,
@@ -1056,70 +906,6 @@
      0,
      1920,
      1080
-    ]
-   }
-  ]
- },
- {
-  "image": "https://blz-contentstack-images.akamaized.net/v3/assets/blt286175c11a6b3f4c/blt27afb6c3ccc3b5ab/6b04d85f0e2335a753e638e5/DIA_DIV_S16_Blizzard_Launcher_Phx_Franchise_Card_1920x1080_GG01_(1).jpg",
-  "article": "24316979",
-  "title": "Advance the War Against Death in Season of Tyrael’s Gambit",
-  "uses": [
-   {
-    "art": "season:16/wide",
-    "box": [
-     0,
-     0,
-     1920,
-     1080
-    ]
-   }
-  ]
- },
- {
-  "image": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/b5/B52LYCRCJMOY1715104988701.png",
-  "article": "24077223",
-  "title": "Galvanize your Legend in Season 4: Loot Reborn",
-  "uses": [
-   {
-    "art": "class:barbarian/wide",
-    "box": [
-     0,
-     0,
-     1520,
-     540
-    ]
-   }
-  ]
- },
- {
-  "image": "https://bnetcmsus-a.akamaihd.net/cms/page_media/Q7C2DYI822U91736804391898.png",
-  "article": "24167111",
-  "title": "Master the Occult in Season of Witchcraft",
-  "uses": [
-   {
-    "art": "class:necromancer/wide",
-    "box": [
-     0,
-     0,
-     1920,
-     1080
-    ]
-   }
-  ]
- },
- {
-  "image": "https://bnetcmsus-a.akamaihd.net/cms/page_media/99/993P6TQGQXAS1624992943351.png",
-  "article": "23665024",
-  "title": "Diablo IV Quarterly Update—June 2021",
-  "uses": [
-   {
-    "art": "class:rogue/wide",
-    "box": [
-     0,
-     0,
-     2476,
-     1221
     ]
    }
   ]
@@ -1578,6 +1364,295 @@
      1280,
      720
     ]
+   }
+  ]
+ },
+ {
+  "file": "art-src/press/home.webp",
+  "source": "https://blizzard.gamespress.com/en-GB/Diablo-IV---BlizzCon-2019-Press-Kit",
+  "title": "Inarius_and_Lilith.jpg",
+  "uses": [
+   {
+    "art": "scene:home/wide",
+    "box": [
+     0,
+     0,
+     4096,
+     1755
+    ],
+    "subject": 0.56
+   }
+  ]
+ },
+ {
+  "file": "art-src/press/leveling-builds.webp",
+  "source": "https://blizzard.gamespress.com/en-GB/Diablo-IV---BlizzCon-2019-Press-Kit",
+  "title": "Fractured_Peaks.jpg",
+  "uses": [
+   {
+    "art": "scene:leveling/wide",
+    "box": [
+     0,
+     0,
+     4096,
+     1707
+    ],
+    "subject": 0.6
+   }
+  ]
+ },
+ {
+  "file": "art-src/press/boss-loot-table.webp",
+  "source": "https://blizzard.gamespress.com/en-GB/Diablo-IV---BlizzCon-2019-Press-Kit",
+  "title": "Hell_Gate_Opened.jpg",
+  "uses": [
+   {
+    "art": "scene:loot/wide",
+    "box": [
+     0,
+     0,
+     4096,
+     1755
+    ],
+    "subject": 0.47
+   }
+  ]
+ },
+ {
+  "file": "art-src/press/item-database.webp",
+  "source": "https://blizzard.gamespress.com/Diablo-IV",
+  "title": "Barbarian_Legendaries.png",
+  "uses": [
+   {
+    "art": "scene:items/wide",
+    "box": [
+     60,
+     50,
+     1800,
+     980
+    ],
+    "subject": 0.5
+   }
+  ]
+ },
+ {
+  "file": "art-src/press/boss-database.webp",
+  "source": "https://blizzard.gamespress.com/Diablo-IV",
+  "title": "Duriel-2.jpg",
+  "uses": [
+   {
+    "art": "scene:bosses/wide",
+    "box": [
+     0,
+     0,
+     3424,
+     2000
+    ],
+    "subject": 0.42
+   }
+  ]
+ },
+ {
+  "file": "art-src/press/farming-planner.webp",
+  "source": "https://blizzard.gamespress.com/Diablo-IV",
+  "title": "Hawezar-2.jpg",
+  "uses": [
+   {
+    "art": "scene:planner/wide",
+    "box": [
+     0,
+     0,
+     3000,
+     1333
+    ],
+    "subject": 0.62
+   }
+  ]
+ },
+ {
+  "file": "art-src/press/news.webp",
+  "source": "https://blizzard.gamespress.com/en/Kit/Details/Diablo-IV-Season-of-Tyraels-Gambit",
+  "title": "DIA_DIV_S16_Key_Art_16_9_GG1.jpg",
+  "uses": [
+   {
+    "art": "season:16/wide",
+    "box": [
+     0,
+     0,
+     3557,
+     2000
+    ],
+    "subject": 0.5
+   }
+  ]
+ },
+ {
+  "file": "art-src/press/favorites.webp",
+  "source": "https://blizzard.gamespress.com/en-GB/Diablo-IV---BlizzCon-2019-Press-Kit",
+  "title": "cathedral-2.jpg",
+  "uses": [
+   {
+    "art": "scene:favorites/wide",
+    "box": [
+     0,
+     0,
+     3039,
+     1303
+    ],
+    "subject": 0.68
+   }
+  ]
+ },
+ {
+  "file": "art-src/press/alternate-scosglen.webp",
+  "source": "https://blizzard.gamespress.com/en-GB/Diablo-IV---BlizzCon-2019-Press-Kit",
+  "title": "Scosglen.jpg",
+  "uses": [
+   {
+    "art": "scene:account/wide",
+    "box": [
+     0,
+     0,
+     4096,
+     1802
+    ],
+    "subject": 0.68
+   }
+  ]
+ },
+ {
+  "file": "art-src/press/barbarian.webp",
+  "source": "https://blizzard.gamespress.com/Diablo-IV-Launch-Press-Kit",
+  "title": "Barb_01.png",
+  "uses": [
+   {
+    "art": "class:barbarian/wide",
+    "box": [
+     0,
+     0,
+     4096,
+     1152
+    ],
+    "subject": 0.485
+   }
+  ]
+ },
+ {
+  "file": "art-src/press/druid.webp",
+  "source": "https://blizzard.gamespress.com/Diablo-IV-Launch-Press-Kit",
+  "title": "Druid_01.png",
+  "uses": [
+   {
+    "art": "class:druid/wide",
+    "box": [
+     0,
+     0,
+     4096,
+     1152
+    ],
+    "subject": 0.5
+   }
+  ]
+ },
+ {
+  "file": "art-src/press/necromancer.webp",
+  "source": "https://blizzard.gamespress.com/Diablo-IV-Launch-Press-Kit",
+  "title": "Necro_01.png",
+  "uses": [
+   {
+    "art": "class:necromancer/wide",
+    "box": [
+     0,
+     0,
+     4096,
+     1152
+    ],
+    "subject": 0.46
+   }
+  ]
+ },
+ {
+  "file": "art-src/press/rogue.webp",
+  "source": "https://blizzard.gamespress.com/Diablo-IV-Launch-Press-Kit",
+  "title": "Rogue_01.png",
+  "uses": [
+   {
+    "art": "class:rogue/wide",
+    "box": [
+     0,
+     0,
+     4096,
+     1152
+    ],
+    "subject": 0.48
+   }
+  ]
+ },
+ {
+  "file": "art-src/press/sorcerer.webp",
+  "source": "https://blizzard.gamespress.com/Diablo-IV-Launch-Press-Kit",
+  "title": "Sorc_01.png",
+  "uses": [
+   {
+    "art": "class:sorcerer/wide",
+    "box": [
+     0,
+     0,
+     4096,
+     1152
+    ],
+    "subject": 0.505
+   }
+  ]
+ },
+ {
+  "file": "art-src/press/spiritborn.webp",
+  "source": "https://blizzard.gamespress.com/en/Kit/Details/Diablo-IV-Spiritborn-Reveal-Press-Kit",
+  "title": "Spiritborn_Posing_14.png",
+  "uses": [
+   {
+    "art": "class:spiritborn/wide",
+    "box": [
+     0,
+     0,
+     3840,
+     2160
+    ],
+    "subject": 0.66
+   }
+  ]
+ },
+ {
+  "file": "art-src/press/paladin.webp",
+  "source": "https://blizzard.gamespress.com/Diablo-IV-Lord-of-Hatred",
+  "title": "Cinematic_Paladin_Spread.png",
+  "uses": [
+   {
+    "art": "class:paladin/wide",
+    "box": [
+     0,
+     0,
+     3840,
+     1600
+    ],
+    "subject": 0.5
+   }
+  ]
+ },
+ {
+  "file": "art-src/press/warlock.webp",
+  "source": "https://blizzard.gamespress.com/Diablo-IV-Lord-of-Hatred",
+  "title": "Warlock_Cinematic_03.png",
+  "uses": [
+   {
+    "art": "class:warlock/wide",
+    "box": [
+     0,
+     0,
+     2160,
+     900
+    ],
+    "subject": 0.45
    }
   ]
  }

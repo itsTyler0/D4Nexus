@@ -110,13 +110,13 @@ Progress is saved in the browser first and synced to `account_progress`. When tw
 
 `data/curated/art.json` lists every official image, the Blizzard article it came from, and which part is used for which boss, class, item or page. `npm run art:build` downloads and crops them into `public/art`. Anything without an entry shows a neutral placeholder.
 
-To swap a background, put the original in `art-src/` and point its entry at the file, for example:
+To swap a background, put the file in `art-src/press/` and point its entry at the file, for example:
 
 ```json
-{ "file": "art-src/rogue.jpg", "title": "Rogue, Blizzard Press Center", "uses": [{ "art": "class:rogue/wide", "box": [0, 0, 3840, 2160] }] }
+{ "file": "art-src/press/rogue.webp", "source": "https://blizzard.gamespress.com/Diablo-IV-Launch-Press-Kit", "title": "Rogue_01.png", "uses": [{ "art": "class:rogue/wide", "box": [0, 0, 4096, 1152], "subject": 0.48 }] }
 ```
 
-Remove the old `class:rogue/wide` use, run the build, and adjust the focus point in `src/config/backgrounds.ts` if the subject is cut off. Blizzard's fansite terms cover noncommercial use only, so don't run ads on the site.
+`subject` is where the character stands, from 0 (left) to 1 (right), and phones get a crop around it. Remove the old `class:rogue/wide` use, run the build, and adjust the focus point in `src/config/backgrounds.ts` if the subject is cut off. Blizzard's fansite terms cover noncommercial use only, so don't run ads on the site.
 
 ## Rename the site
 
