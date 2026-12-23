@@ -1,0 +1,369 @@
+[
+ {
+  "id": "raiment-of-the-sea-source",
+  "itemId": "raiment-of-the-sea",
+  "question": "Does Raiment of the Sea belong to Varshan?",
+  "claims": [
+   {
+    "bossId": "varshan",
+    "citations": [
+     "aoeah",
+     "pcgamer",
+     "fdaytalk",
+     "kami"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "morlu-fleshward-source",
+  "itemId": "morlu-fleshward",
+  "question": "Is Morlu Fleshward in Duriel’s pool?",
+  "claims": [
+   {
+    "bossId": "duriel",
+    "citations": [
+     "icy-loot",
+     "kami"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "supplication-source",
+  "itemId": "supplication",
+  "question": "Icy Veins leaves Supplication out of Duriel’s pool; the other guides include it.",
+  "claims": [
+   {
+    "bossId": "duriel",
+    "citations": [
+     "aoeah",
+     "pcgamer",
+     "fdaytalk",
+     "nexttier",
+     "kami"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ward-of-the-white-dove-source",
+  "itemId": "ward-of-the-white-dove",
+  "question": "Icy Veins leaves Ward of the White Dove out of Duriel’s pool; the other guides include it.",
+  "claims": [
+   {
+    "bossId": "duriel",
+    "citations": [
+     "aoeah",
+     "pcgamer",
+     "fdaytalk",
+     "nexttier",
+     "kami"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rod-of-kepeleke-source",
+  "itemId": "rod-of-kepeleke",
+  "question": "Duriel or Astaroth? Guides disagree.",
+  "claims": [
+   {
+    "bossId": "duriel",
+    "citations": [
+     "aoeah",
+     "pcgamer",
+     "fdaytalk",
+     "nexttier"
+    ]
+   },
+   {
+    "bossId": "astaroth",
+    "citations": [
+     "icy-loot"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "band-of-first-breath-source",
+  "itemId": "band-of-first-breath",
+  "question": "Older guides (Seasons 13 and 14) also list Band of First Breath under a second boss.",
+  "claims": [
+   {
+    "bossId": "grigoire",
+    "citations": [
+     "fdaytalk",
+     "nexttier"
+    ],
+    "drop": false
+   }
+  ]
+ },
+ {
+  "id": "sunbirds-gorget-source",
+  "itemId": "sunbirds-gorget",
+  "question": "Older guides (Seasons 13 and 14) also list Sunbird's Gorget under a second boss.",
+  "claims": [
+   {
+    "bossId": "grigoire",
+    "citations": [
+     "fdaytalk",
+     "nexttier"
+    ],
+    "drop": false
+   }
+  ]
+ },
+ {
+  "id": "hands-of-the-worldbreaker-source",
+  "itemId": "hands-of-the-worldbreaker",
+  "question": "Older guides (Seasons 13 and 14) also list Hands of the Worldbreaker under a second boss.",
+  "claims": [
+   {
+    "bossId": "lord-zir",
+    "citations": [
+     "fdaytalk",
+     "nexttier"
+    ],
+    "drop": false
+   }
+  ]
+ },
+ {
+  "id": "loyaltys-mantle-source",
+  "itemId": "loyaltys-mantle",
+  "question": "Older guides (Seasons 13 and 14) also list Loyalty's Mantle under a second boss.",
+  "claims": [
+   {
+    "bossId": "urivar",
+    "citations": [
+     "fdaytalk",
+     "nexttier"
+    ],
+    "drop": false
+   }
+  ]
+ },
+ {
+  "id": "wushe-nak-pa-source",
+  "itemId": "wushe-nak-pa",
+  "question": "Older guides (Seasons 13 and 14) also list Wushe Nak Pa under a second boss.",
+  "claims": [
+   {
+    "bossId": "urivar",
+    "citations": [
+     "fdaytalk",
+     "nexttier"
+    ],
+    "drop": false
+   }
+  ]
+ },
+ {
+  "id": "elegy-source",
+  "itemId": "elegy",
+  "question": "Older guides (Seasons 13 and 14) also list Elegy under a second boss.",
+  "claims": [
+   {
+    "bossId": "andariel",
+    "citations": [
+     "fdaytalk",
+     "nexttier"
+    ],
+    "drop": false
+   }
+  ]
+ },
+ {
+  "id": "protean-heart-source",
+  "itemId": "protean-heart",
+  "question": "Older guides (Seasons 13 and 14) also list Protean Heart under a second boss.",
+  "claims": [
+   {
+    "bossId": "andariel",
+    "citations": [
+     "fdaytalk",
+     "nexttier"
+    ],
+    "drop": false
+   }
+  ]
+ },
+ {
+  "id": "rictus-of-terror-source",
+  "itemId": "rictus-of-terror",
+  "question": "Older guides (Seasons 13 and 14) also list Rictus of Terror under a second boss.",
+  "claims": [
+   {
+    "bossId": "andariel",
+    "citations": [
+     "fdaytalk",
+     "nexttier"
+    ],
+    "drop": false
+   }
+  ]
+ },
+ {
+  "id": "anathema-of-the-primes-source",
+  "itemId": "anathema-of-the-primes",
+  "question": "Older guides (Seasons 13 and 14) also list Anathema of the Primes under a second boss.",
+  "claims": [
+   {
+    "bossId": "harbinger",
+    "citations": [
+     "fdaytalk",
+     "nexttier"
+    ],
+    "drop": false
+   }
+  ]
+ },
+ {
+  "id": "litany-of-sable-source",
+  "itemId": "litany-of-sable",
+  "question": "Older guides (Seasons 13 and 14) also list Litany of Sable under a second boss.",
+  "claims": [
+   {
+    "bossId": "harbinger",
+    "citations": [
+     "fdaytalk",
+     "nexttier"
+    ],
+    "drop": false
+   }
+  ]
+ },
+ {
+  "id": "cowl-of-malefic-torment-source",
+  "itemId": "cowl-of-malefic-torment",
+  "question": "Older guides (Seasons 13 and 14) also list Cowl of Malefic Torment under a second boss.",
+  "claims": [
+   {
+    "bossId": "astaroth",
+    "citations": [
+     "fdaytalk",
+     "nexttier"
+    ],
+    "drop": false
+   }
+  ]
+ },
+ {
+  "id": "vox-omnium-source",
+  "itemId": "vox-omnium",
+  "question": "Older guides (Seasons 13 and 14) also list Vox Omnium under a second boss.",
+  "claims": [
+   {
+    "bossId": "varshan",
+    "citations": [
+     "fdaytalk",
+     "nexttier"
+    ],
+    "drop": false
+   }
+  ]
+ },
+ {
+  "id": "sunstained-war-crozier-source",
+  "itemId": "sunstained-war-crozier",
+  "question": "Older guides (Seasons 13 and 14) also list Sunstained War-Crozier under a second boss.",
+  "claims": [
+   {
+    "bossId": "varshan",
+    "citations": [
+     "fdaytalk",
+     "nexttier"
+    ],
+    "drop": false
+   }
+  ]
+ },
+ {
+  "id": "dirge-of-airidah-source",
+  "itemId": "dirge-of-airidah",
+  "question": "Older guides (Seasons 13 and 14) also list Dirge of Airidah under a second boss.",
+  "claims": [
+   {
+    "bossId": "lord-zir",
+    "citations": [
+     "fdaytalk",
+     "nexttier"
+    ],
+    "drop": false
+   }
+  ]
+ },
+ {
+  "id": "rage-of-harrogath-source",
+  "itemId": "rage-of-harrogath",
+  "question": "Older guides (Seasons 13 and 14) also list Rage of Harrogath under a second boss.",
+  "claims": [
+   {
+    "bossId": "butcher",
+    "citations": [
+     "fdaytalk",
+     "nexttier"
+    ],
+    "drop": false
+   }
+  ]
+ },
+ {
+  "id": "heralds-morningstar-source",
+  "itemId": "heralds-morningstar",
+  "question": "Icy Veins also lists Herald's Morningstar under Duriel; no other guide does.",
+  "claims": [
+   {
+    "bossId": "duriel",
+    "citations": [
+     "icy-loot"
+    ],
+    "drop": false
+   }
+  ]
+ },
+ {
+  "id": "griswolds-opus-source",
+  "itemId": "griswolds-opus",
+  "question": "Icy Veins also lists Griswold's Opus under Duriel; no other guide does.",
+  "claims": [
+   {
+    "bossId": "duriel",
+    "citations": [
+     "icy-loot"
+    ],
+    "drop": false
+   }
+  ]
+ },
+ {
+  "id": "argent-veil-source",
+  "itemId": "argent-veil",
+  "question": "Icy Veins also lists Argent Veil under Duriel; no other guide does.",
+  "claims": [
+   {
+    "bossId": "duriel",
+    "citations": [
+     "icy-loot"
+    ],
+    "drop": false
+   }
+  ]
+ },
+ {
+  "id": "gate-of-the-red-dawn-source",
+  "itemId": "gate-of-the-red-dawn",
+  "question": "Icy Veins also lists Gate of the Red Dawn under Duriel; no other guide does.",
+  "claims": [
+   {
+    "bossId": "duriel",
+    "citations": [
+     "icy-loot"
+    ],
+    "drop": false
+   }
+  ]
+ }
+]

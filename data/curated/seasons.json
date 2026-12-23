@@ -1,0 +1,18 @@
+[
+ {
+  "id": 16,
+  "name": "Tyrael's Gambit",
+  "startsAt": "2026-12-01T17:30:00Z",
+  "current": true,
+  "hasData": true,
+  "summary": "The live season. No end date has been announced. Season 16 added no new Uniques or Legendary Aspects."
+ },
+ {
+  "id": 15,
+  "name": "Hell's Legacy",
+  "startsAt": null,
+  "current": false,
+  "hasData": false,
+  "summary": "Ended. No verified Season 15 dataset has been imported."
+ }
+]

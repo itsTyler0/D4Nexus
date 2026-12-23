@@ -1,0 +1,8588 @@
+[
+ {
+  "id": "whirlwind-barbarian-build",
+  "name": "Whirlwind",
+  "classId": "barbarian",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "S",
+  "speedTier": "S",
+  "activities": [
+   "general",
+   "speed",
+   "push",
+   "boss"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": "medium",
+  "creator": "Mathris (Icy Veins)",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/whirlwind-barbarian-build",
+  "updatedAt": "2026-11-28",
+  "detail": "guide",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": [
+     "barbarian-rallying-cry",
+     "barbarian-war-cry",
+     "barbarian-challenging-shout",
+     "barbarian-wrath-of-the-berserker",
+     "barbarian-iron-skin",
+     "barbarian-whirlwind"
+    ],
+    "gear": [
+     {
+      "slot": "helm",
+      "requirement": "required",
+      "itemId": "tuskhelm-of-joritz-the-mighty",
+      "affixes": [
+       {
+        "text": "Resistance to All Elements",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "chest",
+      "requirement": "recommended",
+      "aspectId": "aspect-heavenly-strength",
+      "sockets": [
+       "grand-ruby"
+      ],
+      "affixes": [
+       {
+        "text": "Resistance to All Elements",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "gloves",
+      "requirement": "required",
+      "itemId": "gohrs-devastating-grips",
+      "affixes": [
+       {
+        "text": "Critical Strike Damage",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "pants",
+      "requirement": "recommended",
+      "aspectId": "aspect-juggernauts",
+      "sockets": [
+       "grand-ruby"
+      ],
+      "affixes": [
+       {
+        "text": "Resistance to All Elements",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "boots",
+      "requirement": "recommended",
+      "aspectId": "aspect-anger-management",
+      "affixes": [
+       {
+        "text": "Movement Speed",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "amulet",
+      "requirement": "recommended",
+      "aspectId": "aspect-edgemasters",
+      "sockets": [
+       "grand-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring1",
+      "requirement": "recommended",
+      "aspectId": "aspect-crushing",
+      "sockets": [
+       "grand-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring2",
+      "requirement": "recommended",
+      "aspectId": "aspect-berserk-fury",
+      "sockets": [
+       "grand-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "bludgeon",
+      "requirement": "recommended",
+      "aspectId": "aspect-channeling",
+      "sockets": [
+       "grand-skull"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Chance",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "slashing",
+      "requirement": "recommended",
+      "aspectId": "aspect-heavy-hitting",
+      "sockets": [
+       "grand-skull"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Chance",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "dual1",
+      "requirement": "recommended",
+      "aspectId": "aspect-walloping",
+      "sockets": [
+       "grand-skull"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Chance",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "dual2",
+      "requirement": "required",
+      "itemId": "ramaladnis-magnum-opus",
+      "sockets": [
+       "grand-skull"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Chance",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "charm",
+      "requirement": "recommended",
+      "itemId": "fists-of-fate"
+     }
+    ],
+    "runes": [
+     [
+      "rune-bac",
+      "rune-gar"
+     ],
+     [
+      "rune-cir",
+      "rune-vex"
+     ]
+    ],
+    "sets": [
+     {
+      "id": "set-berserkers-crucible",
+      "pieces": 5
+     }
+    ],
+    "specialization": "Arsenal technique: Polearm while above 80% Life",
+    "mercenaries": {
+     "primary": {
+      "id": "raheir",
+      "skills": [
+       "ground-slam",
+       "bastion",
+       "raheirs-aegis",
+       "inspiration"
+      ]
+     },
+     "reinforcement": {
+      "id": "varyana",
+      "skill": "bloodthirst"
+     },
+     "alternatives": []
+    },
+    "notes": [
+     {
+      "section": "How it works",
+      "body": "Keep the shouts rolling so [[skill:Whirlwind]] can channel without running out of Fury, and move through packs instead of standing still.",
+      "scope": "shared"
+     },
+     {
+      "section": "Skill rotation",
+      "body": "Cast in this order: [[skill:Rallying Cry]], [[skill:Whirlwind]], [[skill:Challenging Shout]], [[skill:War Cry]], [[skill:Iron Skin]].",
+      "scope": "shared"
+     }
+    ]
+   }
+  ],
+  "pros": [
+   "Strong area damage",
+   "Mobile",
+   "Layered defenses"
+  ],
+  "cons": [
+   "Resource and cooldown management",
+   "Weaker against single targets"
+  ]
+ },
+ {
+  "id": "double-swing-barbarian-build",
+  "name": "Double Swing",
+  "classId": "barbarian",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "S",
+  "speedTier": null,
+  "activities": [
+   "general",
+   "push"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "Icy Veins",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/double-swing-barbarian-build",
+  "updatedAt": null,
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": []
+   }
+  ]
+ },
+ {
+  "id": "rend-barbarian-build",
+  "name": "Rend",
+  "classId": "barbarian",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "A",
+  "speedTier": "A",
+  "activities": [
+   "general",
+   "speed"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": "medium",
+  "creator": "Mathris (Icy Veins)",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/rend-barbarian-build",
+  "updatedAt": "2026-11-28",
+  "detail": "guide",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": [
+     "barbarian-leap",
+     "barbarian-rend",
+     "barbarian-rallying-cry",
+     "barbarian-war-cry",
+     "barbarian-wrath-of-the-berserker",
+     "barbarian-challenging-shout"
+    ],
+    "gear": [
+     {
+      "slot": "helm",
+      "requirement": "required",
+      "itemId": "ugly-bastard-helm",
+      "sockets": [
+       "grand-ruby"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "chest",
+      "requirement": "recommended",
+      "aspectId": "aspect-disobedience",
+      "sockets": [
+       "grand-ruby"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "gloves",
+      "requirement": "recommended",
+      "itemId": "fists-of-fate",
+      "affixes": [
+       {
+        "text": "Fire Damage",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "pants",
+      "requirement": "recommended",
+      "aspectId": "aspect-anger-management",
+      "sockets": [
+       "grand-ruby"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "boots",
+      "requirement": "recommended",
+      "aspectId": "aspect-overheating",
+      "affixes": [
+       {
+        "text": "Movement Speed",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "amulet",
+      "requirement": "recommended",
+      "aspectId": "aspect-cremators",
+      "sockets": [
+       "grand-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring1",
+      "requirement": "recommended",
+      "aspectId": "aspect-cut-to-the-bone",
+      "sockets": [
+       "grand-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring2",
+      "requirement": "required",
+      "itemId": "ring-of-the-ravenous",
+      "sockets": [
+       "grand-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "bludgeon",
+      "requirement": "recommended",
+      "aspectId": "aspect-wanton-rupture",
+      "affixes": [
+       {
+        "text": "Attack Speed",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "slashing",
+      "requirement": "recommended",
+      "aspectId": "aspect-crushing",
+      "alternatives": [
+       "shattered-vow"
+      ],
+      "affixes": [
+       {
+        "text": "Attack Speed",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "dual1",
+      "requirement": "recommended",
+      "aspectId": "aspect-writhing",
+      "sockets": [
+       "grand-ruby"
+      ],
+      "affixes": [
+       {
+        "text": "Attack Speed",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "dual2",
+      "requirement": "recommended",
+      "itemId": "ramaladnis-magnum-opus",
+      "sockets": [
+       "grand-ruby"
+      ],
+      "affixes": [
+       {
+        "text": "Attack Speed",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "charm",
+      "requirement": "recommended",
+      "itemId": "the-furnace"
+     },
+     {
+      "slot": "seal",
+      "requirement": "optional",
+      "itemId": "seal-of-the-diamond-mind"
+     }
+    ],
+    "runes": [
+     [
+      "rune-cir",
+      "rune-vex"
+     ],
+     [
+      "rune-igni",
+      "rune-que"
+     ]
+    ],
+    "sets": [
+     {
+      "id": "set-sescherons-fury",
+      "pieces": 5
+     }
+    ],
+    "notes": [
+     {
+      "section": "How it works",
+      "body": "Engage with [[skill:Leap]], spread [[skill:Rend]] and keep Berserking active while the bleeds and burns do the work.",
+      "scope": "shared"
+     }
+    ]
+   }
+  ],
+  "pros": [
+   "Strong damage over time",
+   "Large area clear",
+   "Great defenses"
+  ],
+  "cons": [
+   "Damage is not instant",
+   "Struggles against tough single targets"
+  ]
+ },
+ {
+  "id": "hammer-of-the-ancients-barbarian-build",
+  "name": "Hammer of the Ancients",
+  "classId": "barbarian",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "A",
+  "speedTier": "A",
+  "activities": [
+   "general",
+   "speed"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": "high",
+  "creator": "Mathris (Icy Veins)",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/hammer-of-the-ancients-barbarian-build",
+  "updatedAt": "2026-11-28",
+  "detail": "guide",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": [
+     "barbarian-hammer-of-the-ancients",
+     "barbarian-challenging-shout",
+     "barbarian-rallying-cry",
+     "barbarian-war-cry",
+     "barbarian-wrath-of-the-berserker",
+     "barbarian-ground-stomp"
+    ],
+    "gear": [
+     {
+      "slot": "helm",
+      "requirement": "required",
+      "itemId": "tuskhelm-of-joritz-the-mighty",
+      "sockets": [
+       "grand-ruby"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "chest",
+      "requirement": "required",
+      "itemId": "the-relentless-heart",
+      "sockets": [
+       "grand-ruby"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "gloves",
+      "requirement": "recommended",
+      "itemId": "fists-of-fate",
+      "affixes": [
+       {
+        "text": "Critical Strike Damage",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "pants",
+      "requirement": "recommended",
+      "aspectId": "aspect-anger-management",
+      "sockets": [
+       "grand-ruby"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "boots",
+      "requirement": "recommended",
+      "aspectId": "aspect-wildbolt",
+      "affixes": [
+       {
+        "text": "Movement Speed",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "amulet",
+      "requirement": "recommended",
+      "itemId": "locrans-talisman",
+      "sockets": [
+       "grand-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring1",
+      "requirement": "recommended",
+      "aspectId": "aspect-accelerating",
+      "sockets": [
+       "grand-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring2",
+      "requirement": "required",
+      "itemId": "ring-of-red-furor",
+      "sockets": [
+       "grand-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "bludgeon",
+      "requirement": "recommended",
+      "aspectId": "aspect-walloping",
+      "sockets": [
+       "grand-skull"
+      ],
+      "affixes": [
+       {
+        "text": "Attack Speed",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "slashing",
+      "requirement": "recommended",
+      "aspectId": "aspect-crushing",
+      "sockets": [
+       "grand-skull"
+      ],
+      "affixes": [
+       {
+        "text": "Attack Speed",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "dual1",
+      "requirement": "recommended",
+      "aspectId": "aspect-vehement-brawlers",
+      "sockets": [
+       "grand-skull"
+      ],
+      "affixes": [
+       {
+        "text": "Attack Speed",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "dual2",
+      "requirement": "recommended",
+      "itemId": "ramaladnis-magnum-opus",
+      "sockets": [
+       "grand-skull"
+      ],
+      "affixes": [
+       {
+        "text": "Attack Speed",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "charm",
+      "requirement": "recommended",
+      "itemId": "crown-of-lucion"
+     }
+    ],
+    "runes": [
+     [
+      "rune-igni",
+      "rune-gar"
+     ],
+     [
+      "rune-cir",
+      "rune-vex"
+     ]
+    ],
+    "sets": [
+     {
+      "id": "set-sescherons-fury",
+      "pieces": 5
+     }
+    ],
+    "specialization": "Arsenal technique: Polearm while above 80% Life",
+    "notes": [
+     {
+      "section": "How it works",
+      "body": "Build Fury, stun the pack with [[skill:Ground Stomp]], then slam with [[skill:Hammer of the Ancients]] while Fury is high.",
+      "scope": "shared"
+     }
+    ]
+   }
+  ],
+  "pros": [
+   "Huge hits",
+   "Easy stuns",
+   "Screen clearing"
+  ],
+  "cons": [
+   "Stationary",
+   "Resource and cooldown management",
+   "Needs endgame Uniques"
+  ]
+ },
+ {
+  "id": "basic-cleave-barbarian-build",
+  "name": "Basic Cleave",
+  "classId": "barbarian",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "A",
+  "speedTier": "A",
+  "activities": [
+   "general",
+   "speed"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "Icy Veins",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/basic-cleave-barbarian-build",
+  "updatedAt": null,
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": []
+   }
+  ]
+ },
+ {
+  "id": "upheaval-barbarian-build",
+  "name": "Upheaval",
+  "classId": "barbarian",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "A",
+  "speedTier": "A",
+  "activities": [
+   "general",
+   "speed"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": "medium",
+  "creator": "Mathris (Icy Veins)",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/upheaval-barbarian-build",
+  "updatedAt": "2026-11-28",
+  "detail": "guide",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": [
+     "barbarian-upheaval",
+     "barbarian-rallying-cry",
+     "barbarian-iron-skin",
+     "barbarian-war-cry",
+     "barbarian-challenging-shout",
+     "barbarian-wrath-of-the-berserker"
+    ],
+    "gear": [
+     {
+      "slot": "helm",
+      "requirement": "required",
+      "itemId": "tuskhelm-of-joritz-the-mighty",
+      "sockets": [
+       "grand-ruby"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "chest",
+      "requirement": "recommended",
+      "aspectId": "aspect-iron-blood",
+      "sockets": [
+       "grand-ruby"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "gloves",
+      "requirement": "recommended",
+      "itemId": "fists-of-fate",
+      "affixes": [
+       {
+        "text": "Bleeding Damage",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "pants",
+      "requirement": "recommended",
+      "aspectId": "aspect-heavenly-strength",
+      "sockets": [
+       "grand-ruby"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "boots",
+      "requirement": "recommended",
+      "aspectId": "aspect-anger-management",
+      "affixes": [
+       {
+        "text": "Movement Speed",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "amulet",
+      "requirement": "recommended",
+      "itemId": "emblem-of-staalbreak",
+      "sockets": [
+       "grand-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring1",
+      "requirement": "recommended",
+      "aspectId": "aspect-wanton-rupture",
+      "sockets": [
+       "grand-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring2",
+      "requirement": "recommended",
+      "aspectId": "aspect-writhing",
+      "sockets": [
+       "grand-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "bludgeon",
+      "requirement": "required",
+      "itemId": "hellhammer",
+      "sockets": [
+       "grand-skull"
+      ],
+      "affixes": [
+       {
+        "text": "Bleeding Damage",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "slashing",
+      "requirement": "recommended",
+      "aspectId": "aspect-cut-to-the-bone",
+      "sockets": [
+       "grand-skull"
+      ],
+      "affixes": [
+       {
+        "text": "Bleeding Damage",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "dual1",
+      "requirement": "recommended",
+      "itemId": "ramaladnis-magnum-opus",
+      "sockets": [
+       "grand-skull"
+      ],
+      "affixes": [
+       {
+        "text": "Bleeding Damage",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "dual2",
+      "requirement": "recommended",
+      "aspectId": "aspect-crushing",
+      "sockets": [
+       "grand-skull"
+      ],
+      "affixes": [
+       {
+        "text": "Bleeding Damage",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "charm",
+      "requirement": "recommended",
+      "itemId": "rage-of-harrogath"
+     },
+     {
+      "slot": "seal",
+      "requirement": "optional",
+      "itemId": "seal-of-the-diamond-mind"
+     }
+    ],
+    "runes": [
+     [
+      "rune-igni",
+      "rune-que"
+     ],
+     [
+      "rune-cir",
+      "rune-vex"
+     ]
+    ],
+    "sets": [
+     {
+      "id": "set-bloodletters-flow",
+      "pieces": 5
+     }
+    ],
+    "specialization": "Arsenal technique: Two-Handed Sword",
+    "notes": [
+     {
+      "section": "How it works",
+      "body": "[[skill:Upheaval]] sends rubble ahead of you and stacks bleeds, so aim for lines of enemies and keep the shouts active.",
+      "scope": "shared"
+     }
+    ]
+   }
+  ],
+  "pros": [
+   "Great area damage",
+   "Semi-ranged",
+   "Powerful bleeds"
+  ],
+  "cons": [
+   "Positioning matters",
+   "Shout management",
+   "Needs several Uniques"
+  ]
+ },
+ {
+  "id": "blessed-shield-paladin-build",
+  "name": "Blessed Shield",
+  "classId": "paladin",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "S",
+  "speedTier": "S",
+  "activities": [
+   "general",
+   "speed",
+   "push",
+   "boss"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": "medium",
+  "creator": "Mathris and MrLlamaSC (Icy Veins)",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/blessed-shield-paladin-build",
+  "updatedAt": "2026-11-29",
+  "detail": "guide",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": [
+     "paladin-clash",
+     "paladin-blessed-shield",
+     "paladin-fanaticism-aura",
+     "paladin-defiance-aura",
+     "paladin-falling-star",
+     "paladin-rally"
+    ],
+    "gear": [
+     {
+      "slot": "helm",
+      "requirement": "recommended",
+      "aspectId": "aspect-might",
+      "sockets": [
+       "grand-ruby"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Resolve Stacks",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "chest",
+      "requirement": "required",
+      "itemId": "mantle-of-the-grey",
+      "sockets": [
+       "grand-ruby"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Resolve Stacks",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "gloves",
+      "requirement": "recommended",
+      "itemId": "fists-of-fate",
+      "affixes": [
+       {
+        "text": "Critical Strike Damage",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "pants",
+      "requirement": "recommended",
+      "aspectId": "aspect-indomitable",
+      "sockets": [
+       "grand-ruby"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Resolve Stacks",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "boots",
+      "requirement": "recommended",
+      "aspectId": "aspect-wildbolt",
+      "affixes": [
+       {
+        "text": "Movement Speed",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "amulet",
+      "requirement": "recommended",
+      "aspectId": "aspect-chastisement",
+      "sockets": [
+       "grand-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring1",
+      "requirement": "recommended",
+      "aspectId": "aspect-lapas-scripture",
+      "sockets": [
+       "grand-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring2",
+      "requirement": "recommended",
+      "aspectId": "aspect-vanguards",
+      "sockets": [
+       "grand-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "mainhand",
+      "requirement": "recommended",
+      "aspectId": "aspect-utmost-glory",
+      "sockets": [
+       "grand-skull"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Chance",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "offhand",
+      "requirement": "required",
+      "itemId": "ward-of-the-white-dove",
+      "sockets": [
+       "grand-ruby"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "charm",
+      "requirement": "recommended",
+      "itemId": "griswolds-opus"
+     },
+     {
+      "slot": "seal",
+      "requirement": "optional",
+      "itemId": "seal-of-the-golden-epiphany",
+      "alternatives": [
+       "seal-of-the-diamond-mind"
+      ]
+     }
+    ],
+    "runes": [
+     [
+      "rune-igni",
+      "rune-gar"
+     ],
+     [
+      "rune-cir",
+      "rune-vex"
+     ]
+    ],
+    "sets": [
+     {
+      "id": "set-cathans-righteous-will",
+      "pieces": 5
+     }
+    ],
+    "specialization": "Juggernaut Oath",
+    "notes": [
+     {
+      "section": "How it works",
+      "body": "Throw [[skill:Blessed Shield]] from range while [[skill:Fanaticism Aura]] and [[skill:Defiance Aura]] stay up, and use [[skill:Rally]] to refill Faith.",
+      "scope": "shared"
+     },
+     {
+      "section": "Skill rotation",
+      "body": "Cast in this order: [[skill:Clash]], [[skill:Fanaticism Aura]], [[skill:Falling Star]], [[skill:Blessed Shield]], [[skill:Rally]], [[skill:Defiance Aura]].",
+      "scope": "shared"
+     }
+    ]
+   }
+  ],
+  "pros": [
+   "Ranged playstyle",
+   "Strong defensive potential"
+  ],
+  "cons": [
+   "Lower mobility",
+   "Buff management",
+   "Resource heavy"
+  ]
+ },
+ {
+  "id": "zealot-paladin-build",
+  "name": "Zealot",
+  "classId": "paladin",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "S",
+  "speedTier": "S",
+  "activities": [
+   "general",
+   "speed",
+   "push"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": "medium",
+  "creator": "Mathris and MrLlamaSC (Icy Veins)",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/zealot-paladin-build",
+  "updatedAt": "2026-11-29",
+  "detail": "guide",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": [
+     "paladin-divine-lance",
+     "paladin-condemn",
+     "paladin-defiance-aura",
+     "paladin-fanaticism-aura",
+     "paladin-rally",
+     "paladin-fortress"
+    ],
+    "gear": [
+     {
+      "slot": "helm",
+      "requirement": "recommended",
+      "aspectId": "aspect-juggernauts",
+      "sockets": [
+       "grand-ruby"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Resolve Stacks",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "chest",
+      "requirement": "recommended",
+      "aspectId": "aspect-glynns-anvil",
+      "sockets": [
+       "grand-ruby"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Resolve Stacks",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "gloves",
+      "requirement": "recommended",
+      "itemId": "fists-of-fate",
+      "affixes": [
+       {
+        "text": "Critical Strike Damage",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "pants",
+      "requirement": "required",
+      "itemId": "arcadia",
+      "sockets": [
+       "grand-ruby"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Resolve Stacks",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "boots",
+      "requirement": "recommended",
+      "aspectId": "aspect-embattled",
+      "affixes": [
+       {
+        "text": "Movement Speed",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "amulet",
+      "requirement": "recommended",
+      "aspectId": "aspect-zealots-covenant",
+      "sockets": [
+       "grand-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring1",
+      "requirement": "recommended",
+      "aspectId": "aspect-jacques-fervor",
+      "sockets": [
+       "grand-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring2",
+      "requirement": "recommended",
+      "aspectId": "aspect-revelators",
+      "sockets": [
+       "grand-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "mainhand",
+      "requirement": "required",
+      "itemId": "red-sermon",
+      "sockets": [
+       "grand-skull"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Chance",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "charm",
+      "requirement": "recommended",
+      "itemId": "the-furnace",
+      "alternatives": [
+       "griswolds-opus",
+       "blood-mad-idol"
+      ]
+     }
+    ],
+    "runes": [
+     [
+      "rune-cir",
+      "rune-vex"
+     ],
+     [
+      "rune-igni",
+      "rune-gar"
+     ]
+    ],
+    "sets": [
+     {
+      "id": "set-cathans-dauntless-faith",
+      "pieces": 5
+     }
+    ],
+    "specialization": "Zealot Oath",
+    "notes": [
+     {
+      "section": "How it works",
+      "body": "[[item:Red Sermon]] turns Zeal into the main attack. Stay in melee and keep both auras active.",
+      "scope": "shared"
+     }
+    ]
+   }
+  ],
+  "pros": [
+   "Very fast attacks",
+   "Defensive utility",
+   "Large sweeps"
+  ],
+  "cons": [
+   "Spends Life",
+   "Slow in low gear",
+   "Weaker single target"
+  ]
+ },
+ {
+  "id": "auradin-paladin-build",
+  "name": "Auradin",
+  "classId": "paladin",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "A",
+  "speedTier": "A",
+  "activities": [
+   "general",
+   "speed"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": "medium",
+  "creator": "MrLlamaSC and Mathris (Icy Veins)",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/auradin-paladin-build",
+  "updatedAt": "2026-11-29",
+  "detail": "guide",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": [
+     "paladin-advance",
+     "paladin-holy-light-aura",
+     "paladin-defiance-aura",
+     "paladin-fanaticism-aura",
+     "paladin-rally",
+     "paladin-falling-star"
+    ],
+    "gear": [
+     {
+      "slot": "helm",
+      "requirement": "required",
+      "itemId": "crown-of-lucion",
+      "affixes": [
+       {
+        "text": "Maximum Resolve Stacks",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "chest",
+      "requirement": "recommended",
+      "aspectId": "aspect-glynns-anvil",
+      "affixes": [
+       {
+        "text": "Holy Light Aura Potency",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "gloves",
+      "requirement": "required",
+      "itemId": "dawnfire",
+      "affixes": [
+       {
+        "text": "Holy Light Aura Potency",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "pants",
+      "requirement": "recommended",
+      "aspectId": "aspect-indomitable",
+      "sockets": [
+       "grand-ruby"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Resolve Stacks",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "boots",
+      "requirement": "recommended",
+      "aspectId": "aspect-interdiction",
+      "affixes": [
+       {
+        "text": "Movement Speed",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "amulet",
+      "requirement": "recommended",
+      "aspectId": "aspect-redirected-force",
+      "sockets": [
+       "grand-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Holy Light Aura Potency",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring1",
+      "requirement": "recommended",
+      "aspectId": "aspect-watkins-law",
+      "sockets": [
+       "grand-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring2",
+      "requirement": "recommended",
+      "aspectId": "aspect-utmost-glory",
+      "sockets": [
+       "grand-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "mainhand",
+      "requirement": "required",
+      "itemId": "sundered-night",
+      "sockets": [
+       "grand-ruby"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Chance",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "charm",
+      "requirement": "optional",
+      "itemId": "the-furnace",
+      "alternatives": [
+       "stone-of-jordan",
+       "blood-mad-idol"
+      ]
+     },
+     {
+      "slot": "seal",
+      "requirement": "optional",
+      "itemId": "seal-of-the-diamond-mind"
+     }
+    ],
+    "runes": [
+     [
+      "rune-bac",
+      "rune-ohm"
+     ],
+     [
+      "rune-cir",
+      "rune-gar"
+     ]
+    ],
+    "sets": [
+     {
+      "id": "set-cathans-iron-conviction",
+      "pieces": 5
+     },
+     {
+      "id": "set-heavens-radiant-fire",
+      "pieces": 5
+     }
+    ],
+    "specialization": "Judicator Oath",
+    "mercenaries": {
+     "primary": {
+      "id": "raheir",
+      "skills": [
+       "ground-slam",
+       "raheirs-aegis",
+       "bastion",
+       "inspiration"
+      ]
+     },
+     "reinforcement": {
+      "id": "varyana",
+      "skill": "bloodthirst",
+      "trigger": "When you cast any skill in combat"
+     },
+     "alternatives": []
+    },
+    "notes": [
+     {
+      "section": "How it works",
+      "body": "Your auras deal the damage. Keep moving through enemies with [[skill:Advance]] and let [[skill:Holy Light Aura]] burn everything nearby.",
+      "scope": "shared"
+     }
+    ]
+   }
+  ],
+  "pros": [
+   "Farms every activity",
+   "Strong defenses",
+   "Easy to play"
+  ],
+  "cons": [
+   "Close range",
+   "Needs a Unique to start"
+  ]
+ },
+ {
+  "id": "spear-of-the-heavens-paladin-build",
+  "name": "Spear of the Heavens",
+  "classId": "paladin",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "A",
+  "speedTier": "A",
+  "activities": [
+   "general",
+   "speed"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": "high",
+  "creator": "Mathris and MrLlamaSC (Icy Veins)",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/spear-of-the-heavens-paladin-build",
+  "updatedAt": "2026-11-29",
+  "detail": "guide",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": [
+     "paladin-spear-of-the-heavens",
+     "paladin-aegis",
+     "paladin-holy-light-aura",
+     "paladin-fanaticism-aura",
+     "paladin-defiance-aura",
+     "paladin-rally"
+    ],
+    "gear": [
+     {
+      "slot": "helm",
+      "requirement": "required",
+      "itemId": "judicants-glaivehelm",
+      "affixes": [
+       {
+        "text": "Maximum Resolve Stacks",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "chest",
+      "requirement": "recommended",
+      "aspectId": "aspect-glynns-anvil",
+      "affixes": [
+       {
+        "text": "Maximum Resolve Stacks",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "gloves",
+      "requirement": "recommended",
+      "aspectId": "aspect-judicator",
+      "affixes": [
+       {
+        "text": "Critical Strike Damage",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "pants",
+      "requirement": "recommended",
+      "aspectId": "aspect-firm-decree",
+      "sockets": [
+       "grand-ruby"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Resolve Stacks",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "boots",
+      "requirement": "recommended",
+      "aspectId": "aspect-wildbolt",
+      "affixes": [
+       {
+        "text": "Movement Speed",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "amulet",
+      "requirement": "recommended",
+      "aspectId": "aspect-golden-hour",
+      "sockets": [
+       "grand-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring1",
+      "requirement": "recommended",
+      "itemId": "seal-of-the-second-trumpet",
+      "sockets": [
+       "grand-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring2",
+      "requirement": "recommended",
+      "aspectId": "aspect-holy-punishment",
+      "sockets": [
+       "grand-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "mainhand",
+      "requirement": "required",
+      "itemId": "griswolds-opus",
+      "affixes": [
+       {
+        "text": "Critical Strike Chance",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "offhand",
+      "requirement": "required",
+      "itemId": "herald-of-zakarum",
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "charm",
+      "requirement": "recommended",
+      "itemId": "fists-of-fate"
+     }
+    ],
+    "runes": [
+     [
+      "rune-cir",
+      "rune-vex"
+     ],
+     [
+      "rune-igni",
+      "rune-gar"
+     ]
+    ],
+    "sets": [
+     {
+      "id": "set-heavens-radiant-fire",
+      "pieces": 5
+     }
+    ],
+    "specialization": "Judicator Oath",
+    "notes": [
+     {
+      "section": "How it works",
+      "body": "Call down [[skill:Spear of the Heavens]] on a pack and let Judgement detonations chain to the rest.",
+      "scope": "shared"
+     }
+    ]
+   }
+  ],
+  "pros": [
+   "Screen-clearing explosions",
+   "Little resource management"
+  ],
+  "cons": [
+   "Cooldown reliant",
+   "Slower pace",
+   "Middling defenses"
+  ]
+ },
+ {
+  "id": "arbiter-paladin-build",
+  "name": "Arbiter",
+  "classId": "paladin",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "B",
+  "speedTier": "B",
+  "activities": [
+   "general"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "Icy Veins",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/arbiter-paladin-build",
+  "updatedAt": null,
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": []
+   }
+  ]
+ },
+ {
+  "id": "arbiter-evade-paladin-build",
+  "name": "Arbiter Evade",
+  "classId": "paladin",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "B",
+  "speedTier": "B",
+  "activities": [
+   "general"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "Icy Veins",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/arbiter-evade-paladin-build",
+  "updatedAt": null,
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": []
+   }
+  ]
+ },
+ {
+  "id": "blessed-hammer-paladin-build",
+  "name": "Blessed Hammer",
+  "classId": "paladin",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "B",
+  "speedTier": "B",
+  "activities": [
+   "general"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "Icy Veins",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/blessed-hammer-paladin-build",
+  "updatedAt": null,
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": []
+   }
+  ]
+ },
+ {
+  "id": "penetrating-shot-rogue-build",
+  "name": "Penetrating Shot",
+  "classId": "rogue",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "S",
+  "speedTier": "S",
+  "activities": [
+   "general",
+   "speed",
+   "push"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": "medium",
+  "creator": "Lexyu (Icy Veins)",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/penetrating-shot-rogue-build",
+  "updatedAt": "2026-12-01",
+  "detail": "guide",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": [
+     "rogue-heartseeker",
+     "rogue-penetrating-shot",
+     "rogue-shadow-step",
+     "rogue-concealment",
+     "rogue-dark-shroud",
+     "rogue-cold-imbuement"
+    ],
+    "gear": [
+     {
+      "slot": "helm",
+      "requirement": "recommended",
+      "aspectId": "aspect-might",
+      "alternatives": [
+       "harlequin-crest"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "chest",
+      "requirement": "recommended",
+      "aspectId": "aspect-debilitating-toxins",
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "gloves",
+      "requirement": "recommended",
+      "aspectId": "aspect-shivering",
+      "sockets": [
+       "horadric-emerald"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Damage",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "pants",
+      "requirement": "recommended",
+      "aspectId": "aspect-heavenly-strength",
+      "sockets": [
+       "horadric-emerald"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "boots",
+      "requirement": "recommended",
+      "aspectId": "aspect-biting-cold",
+      "sockets": [
+       "horadric-emerald"
+      ],
+      "affixes": [
+       {
+        "text": "Movement Speed",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "amulet",
+      "requirement": "recommended",
+      "aspectId": "aspect-synergy",
+      "sockets": [
+       "horadric-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring1",
+      "requirement": "recommended",
+      "aspectId": "aspect-ferocious",
+      "sockets": [
+       "horadric-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring2",
+      "requirement": "optional",
+      "itemId": "ring-of-starless-skies",
+      "alternatives": [
+       "aspect-vanquishing"
+      ],
+      "sockets": [
+       "horadric-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ranged",
+      "requirement": "required",
+      "itemId": "eaglehorn",
+      "alternatives": [
+       "aspect-edgemasters"
+      ],
+      "sockets": [
+       "horadric-sapphire"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Chance",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "dual2",
+      "requirement": "required",
+      "itemId": "azurewrath",
+      "alternatives": [
+       "aspect-high-velocity"
+      ],
+      "sockets": [
+       "horadric-sapphire"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Chance",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "charm",
+      "requirement": "recommended",
+      "itemId": "scoundrels-kiss"
+     }
+    ],
+    "runes": [
+     [
+      "rune-cir",
+      "rune-vex"
+     ],
+     [
+      "rune-neo",
+      "rune-gar"
+     ]
+    ],
+    "sets": [
+     {
+      "id": "set-nilfurs-narrow-eye",
+      "pieces": 5
+     }
+    ],
+    "specialization": "Combo Points (Inner Sight until you have the 5-piece set)",
+    "mercenaries": {
+     "primary": {
+      "id": "subo",
+      "skills": [
+       "wire-trap",
+       "piercing-arrows",
+       "cover-fire",
+       "opening-fire"
+      ]
+     },
+     "reinforcement": {
+      "id": "raheir",
+      "skill": "bastion",
+      "trigger": "When you cast Dark Shroud"
+     },
+     "alternatives": []
+    },
+    "notes": [
+     {
+      "section": "How it works",
+      "body": "Open from stealth, apply [[skill:Cold Imbuement]] and line enemies up for [[skill:Penetrating Shot]]. [[item:Azurewrath]] punishes them when Freeze ends.",
+      "scope": "shared"
+     },
+     {
+      "section": "Skill rotation",
+      "body": "Cast in this order: [[skill:Dark Shroud]], [[skill:Concealment]], [[skill:Shadow Step]], [[skill:Heartseeker]], [[skill:Cold Imbuement]], [[skill:Penetrating Shot]].",
+      "scope": "shared"
+     }
+    ]
+   }
+  ],
+  "pros": [
+   "Safe at range",
+   "Freeze and shatter clears packs",
+   "Automatic Combo Points"
+  ],
+  "cons": [
+   "Boss damage relies on Stagger",
+   "Weak against Unstoppable enemies"
+  ]
+ },
+ {
+  "id": "dance-of-knives-rogue-build",
+  "name": "Dance of Knives",
+  "classId": "rogue",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "S",
+  "speedTier": "S",
+  "activities": [
+   "general",
+   "speed",
+   "push"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": "low",
+  "creator": "Lexyu (Icy Veins)",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/dance-of-knives-rogue-build",
+  "updatedAt": "2026-12-01",
+  "detail": "guide",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": [
+     "rogue-blade-shift",
+     "rogue-dance-of-knives",
+     "rogue-dark-shroud",
+     "rogue-concealment",
+     "rogue-cold-imbuement",
+     "rogue-shadow-clone"
+    ],
+    "gear": [
+     {
+      "slot": "helm",
+      "requirement": "recommended",
+      "aspectId": "aspect-debilitating-toxins",
+      "alternatives": [
+       "harlequin-crest"
+      ],
+      "sockets": [
+       "rune-cir",
+       "rune-vex"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "chest",
+      "requirement": "recommended",
+      "aspectId": "aspect-glynns-anvil",
+      "sockets": [
+       "rune-noc",
+       "rune-mot"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "gloves",
+      "requirement": "recommended",
+      "aspectId": "aspect-vanquishing",
+      "sockets": [
+       "horadric-emerald"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Damage",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "pants",
+      "requirement": "recommended",
+      "itemId": "deaths-pavane",
+      "alternatives": [
+       "aspect-biting-cold"
+      ],
+      "sockets": [
+       "horadric-emerald"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "boots",
+      "requirement": "recommended",
+      "aspectId": "aspect-forward-momentum",
+      "sockets": [
+       "horadric-emerald"
+      ],
+      "affixes": [
+       {
+        "text": "Movement Speed",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "amulet",
+      "requirement": "recommended",
+      "aspectId": "aspect-shivering",
+      "sockets": [
+       "horadric-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring1",
+      "requirement": "recommended",
+      "aspectId": "aspect-orange-herald",
+      "sockets": [
+       "horadric-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring2",
+      "requirement": "optional",
+      "itemId": "ring-of-starless-skies",
+      "alternatives": [
+       "saboteurs-signet",
+       "aspect-channeling"
+      ],
+      "sockets": [
+       "horadric-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ranged",
+      "requirement": "recommended",
+      "aspectId": "aspect-frozen-memories",
+      "sockets": [
+       "horadric-sapphire"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Chance",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "dual1",
+      "requirement": "optional",
+      "itemId": "in-geom",
+      "alternatives": [
+       "aspect-imitated-imbuement"
+      ],
+      "sockets": [
+       "horadric-sapphire"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Chance",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "dual2",
+      "requirement": "recommended",
+      "itemId": "azurewrath",
+      "alternatives": [
+       "aspect-encircling-blades"
+      ],
+      "sockets": [
+       "horadric-sapphire"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Chance",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "charm",
+      "requirement": "recommended",
+      "itemId": "godslayer-crown"
+     }
+    ],
+    "runes": [
+     [
+      "rune-cir",
+      "rune-vex"
+     ],
+     [
+      "rune-noc",
+      "rune-mot"
+     ]
+    ],
+    "sets": [
+     {
+      "id": "set-legacy-of-the-sightless",
+      "pieces": 5
+     }
+    ],
+    "specialization": "Combo Points",
+    "mercenaries": {
+     "primary": {
+      "id": "subo",
+      "skills": [
+       "wire-trap",
+       "piercing-arrows",
+       "cover-fire",
+       "opening-fire"
+      ]
+     },
+     "reinforcement": {
+      "id": "raheir",
+      "skill": "bastion",
+      "trigger": "When you cast Dark Shroud"
+     },
+     "alternatives": []
+    },
+    "notes": [
+     {
+      "section": "How it works",
+      "body": "Channel [[skill:Dance of Knives]] while moving. Knives find targets for you, so your job is positioning and keeping [[skill:Dark Shroud]] up.",
+      "scope": "shared"
+     },
+     {
+      "section": "Stat priorities",
+      "body": "Critical Strike Damage multiplier, then Critical Strike Chance, Attack Speed and skill ranks.",
+      "scope": "shared"
+     }
+    ]
+   }
+  ],
+  "pros": [
+   "Simple to play",
+   "Auto-targets",
+   "Fast"
+  ],
+  "cons": [
+   "Crowd control interrupts the channel",
+   "Boss damage relies on Stagger"
+  ]
+ },
+ {
+  "id": "rapid-fire-rogue-build",
+  "name": "Rapid Fire",
+  "classId": "rogue",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "A",
+  "speedTier": "S",
+  "activities": [
+   "general",
+   "speed"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": "medium",
+  "creator": "Lexyu (Icy Veins)",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/rapid-fire-rogue-build",
+  "updatedAt": "2026-12-01",
+  "detail": "guide",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": [
+     "rogue-heartseeker",
+     "rogue-rapid-fire",
+     "rogue-dash",
+     "rogue-dark-shroud",
+     "rogue-cold-imbuement",
+     "rogue-shadow-clone"
+    ],
+    "gear": [
+     {
+      "slot": "helm",
+      "requirement": "recommended",
+      "aspectId": "aspect-might",
+      "alternatives": [
+       "harlequin-crest"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "chest",
+      "requirement": "recommended",
+      "aspectId": "aspect-debilitating-toxins",
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "gloves",
+      "requirement": "recommended",
+      "aspectId": "aspect-shivering",
+      "sockets": [
+       "horadric-emerald"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Damage",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "pants",
+      "requirement": "recommended",
+      "aspectId": "aspect-heavenly-strength",
+      "sockets": [
+       "horadric-emerald"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "boots",
+      "requirement": "recommended",
+      "aspectId": "aspect-forward-momentum",
+      "sockets": [
+       "horadric-emerald"
+      ],
+      "affixes": [
+       {
+        "text": "Movement Speed",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "amulet",
+      "requirement": "recommended",
+      "aspectId": "aspect-frozen-memories",
+      "sockets": [
+       "horadric-sapphire"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring1",
+      "requirement": "recommended",
+      "aspectId": "aspect-orange-herald",
+      "sockets": [
+       "horadric-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring2",
+      "requirement": "optional",
+      "itemId": "ring-of-starless-skies",
+      "alternatives": [
+       "saboteurs-signet",
+       "aspect-vanquishing"
+      ],
+      "sockets": [
+       "horadric-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ranged",
+      "requirement": "required",
+      "itemId": "skyhunter",
+      "alternatives": [
+       "aspect-edgemasters"
+      ],
+      "sockets": [
+       "horadric-sapphire"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Chance",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "dual1",
+      "requirement": "recommended",
+      "aspectId": "aspect-imitated-imbuement",
+      "alternatives": [
+       "in-geom"
+      ],
+      "sockets": [
+       "horadric-sapphire"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Chance",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "dual2",
+      "requirement": "recommended",
+      "aspectId": "aspect-high-velocity",
+      "sockets": [
+       "horadric-sapphire"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Chance",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "charm",
+      "requirement": "recommended",
+      "itemId": "azurewrath",
+      "alternatives": [
+       "condemnation"
+      ]
+     }
+    ],
+    "runes": [
+     [
+      "rune-cir",
+      "rune-vex"
+     ],
+     [
+      "rune-noc",
+      "rune-jah"
+     ]
+    ],
+    "sets": [
+     {
+      "id": "set-nilfurs-narrow-eye",
+      "pieces": 5
+     }
+    ],
+    "specialization": "Combo Points (Inner Sight until you have the 5-piece set)",
+    "mercenaries": {
+     "primary": {
+      "id": "subo",
+      "skills": [
+       "wire-trap",
+       "piercing-arrows",
+       "cover-fire",
+       "opening-fire"
+      ]
+     },
+     "reinforcement": {
+      "id": "raheir",
+      "skill": "bastion",
+      "trigger": "When you cast Dark Shroud"
+     },
+     "alternatives": []
+    },
+    "notes": [
+     {
+      "section": "How it works",
+      "body": "Generate with [[skill:Heartseeker]], imbue with cold, then unload [[skill:Rapid Fire]] into the frozen pack.",
+      "scope": "shared"
+     }
+    ]
+   }
+  ],
+  "pros": [
+   "Safe at range",
+   "Freeze and shatter clears packs"
+  ],
+  "cons": [
+   "Boss damage relies on Stagger",
+   "Weak against Unstoppable enemies"
+  ]
+ },
+ {
+  "id": "flurry-rogue-build",
+  "name": "Flurry",
+  "classId": "rogue",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "A",
+  "speedTier": "B",
+  "activities": [
+   "general"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "Icy Veins",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/flurry-rogue-build",
+  "updatedAt": null,
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": []
+   }
+  ]
+ },
+ {
+  "id": "barrage-rogue-build",
+  "name": "Barrage",
+  "classId": "rogue",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "A",
+  "speedTier": "A",
+  "activities": [
+   "general",
+   "speed"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "Icy Veins",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/barrage-rogue-build",
+  "updatedAt": null,
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": []
+   }
+  ]
+ },
+ {
+  "id": "soar-swarm-spiritborn-build",
+  "name": "Soar Swarm",
+  "classId": "spiritborn",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "S",
+  "speedTier": "S",
+  "activities": [
+   "general",
+   "speed",
+   "push"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": "high",
+  "creator": "Lollash and Cashlarond (Icy Veins)",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/soar-swarm-spiritborn-build",
+  "updatedAt": "2026-12-01",
+  "detail": "guide",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": [
+     "spiritborn-scourge",
+     "spiritborn-toxic-skin",
+     "spiritborn-counterattack",
+     "spiritborn-ravager",
+     "spiritborn-soar",
+     "spiritborn-the-devourer"
+    ],
+    "gear": [
+     {
+      "slot": "helm",
+      "requirement": "required",
+      "itemId": "harmony-of-ebewaka",
+      "sockets": [
+       "rune-zan",
+       "rune-kry"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Resolve Stacks",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "chest",
+      "requirement": "recommended",
+      "aspectId": "aspect-glynns-anvil",
+      "sockets": [
+       "rune-yul",
+       "rune-tzic"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Resolve Stacks",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "gloves",
+      "requirement": "recommended",
+      "aspectId": "aspect-pestilence",
+      "affixes": [
+       {
+        "text": "Damage over Time",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "pants",
+      "requirement": "recommended",
+      "aspectId": "aspect-debilitating-toxins",
+      "sockets": [
+       "grand-emerald"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Resolve Stacks",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "boots",
+      "requirement": "required",
+      "itemId": "scorn-of-the-earth",
+      "affixes": [
+       {
+        "text": "Movement Speed",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "amulet",
+      "requirement": "required",
+      "itemId": "widows-web",
+      "sockets": [
+       "grand-ruby"
+      ],
+      "affixes": [
+       {
+        "text": "Damage over Time",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring1",
+      "requirement": "required",
+      "itemId": "ring-of-writhing-moon",
+      "sockets": [
+       "grand-topaz"
+      ],
+      "affixes": [
+       {
+        "text": "Damage over Time",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring2",
+      "requirement": "recommended",
+      "aspectId": "aspect-infestation",
+      "sockets": [
+       "grand-emerald"
+      ],
+      "affixes": [
+       {
+        "text": "Damage over Time",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "mainhand",
+      "requirement": "recommended",
+      "aspectId": "aspect-supremacy",
+      "sockets": [
+       "grand-emerald"
+      ],
+      "affixes": [
+       {
+        "text": "Damage over Time",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "charm",
+      "requirement": "recommended",
+      "itemId": "protean-heart"
+     }
+    ],
+    "runes": [
+     [
+      "rune-zan",
+      "rune-kry"
+     ],
+     [
+      "rune-yul",
+      "rune-tzic"
+     ]
+    ],
+    "sets": [
+     {
+      "id": "set-kwatlis-grace",
+      "pieces": 5
+     }
+    ],
+    "specialization": "Spirit Hall: Gorilla primary, Eagle secondary",
+    "mercenaries": {
+     "primary": {
+      "id": "subo",
+      "skills": []
+     },
+     "reinforcement": {
+      "id": "varyana"
+     },
+     "alternatives": []
+    },
+    "notes": [
+     {
+      "section": "How it works",
+      "body": "[[item:Scorn of the Earth]] turns Evade into [[skill:Soar]]. Dive in, apply poison and leave while it ticks.",
+      "scope": "shared"
+     },
+     {
+      "section": "Skill priority",
+      "body": "[[skill:Counterattack]] and [[skill:Ravager]] on cooldown, [[skill:Scourge]] and [[skill:Toxic Skin]] maintained, [[skill:The Devourer]] for Elites and bosses.",
+      "scope": "shared"
+     }
+    ]
+   }
+  ],
+  "pros": [
+   "Highly mobile",
+   "Hit-and-run damage",
+   "Poison explosions"
+  ],
+  "cons": [
+   "Requires certain Uniques",
+   "Needs every skill used consistently"
+  ]
+ },
+ {
+  "id": "withering-fist-spiritborn-build",
+  "name": "Withering Fist",
+  "classId": "spiritborn",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "S",
+  "speedTier": "S",
+  "activities": [
+   "general",
+   "speed",
+   "push"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": "high",
+  "creator": "Lollash and Cashlarond (Icy Veins)",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/withering-fist-spiritborn-build",
+  "updatedAt": "2026-12-01",
+  "detail": "guide",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": [
+     "spiritborn-ravager",
+     "spiritborn-counterattack",
+     "spiritborn-toxic-skin",
+     "spiritborn-scourge",
+     "spiritborn-withering-fist",
+     "spiritborn-the-devourer"
+    ],
+    "gear": [
+     {
+      "slot": "helm",
+      "requirement": "required",
+      "itemId": "harmony-of-ebewaka",
+      "sockets": [
+       "rune-cir",
+       "rune-tzic"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Resolve Stacks",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "chest",
+      "requirement": "recommended",
+      "itemId": "jacinth-shell",
+      "sockets": [
+       "rune-yul",
+       "rune-kry"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Resolve Stacks",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "gloves",
+      "requirement": "recommended",
+      "aspectId": "aspect-moonrise",
+      "affixes": [
+       {
+        "text": "Poison Damage",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "pants",
+      "requirement": "recommended",
+      "itemId": "balazans-maxtlatl",
+      "sockets": [
+       "grand-emerald"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Resolve Stacks",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "boots",
+      "requirement": "recommended",
+      "aspectId": "aspect-apprehension",
+      "affixes": [
+       {
+        "text": "Movement Speed",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "amulet",
+      "requirement": "required",
+      "itemId": "widows-web",
+      "sockets": [
+       "grand-ruby"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Resolve Stacks",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring1",
+      "requirement": "recommended",
+      "itemId": "band-of-first-breath",
+      "sockets": [
+       "grand-topaz"
+      ],
+      "affixes": [
+       {
+        "text": "Poison Damage",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring2",
+      "requirement": "recommended",
+      "aspectId": "aspect-supremacy",
+      "sockets": [
+       "grand-emerald"
+      ],
+      "affixes": [
+       {
+        "text": "Poison Damage",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "mainhand",
+      "requirement": "required",
+      "itemId": "sepazontec",
+      "sockets": [
+       "grand-emerald"
+      ],
+      "affixes": [
+       {
+        "text": "Attack Speed",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "charm",
+      "requirement": "recommended",
+      "itemId": "sunstained-war-crozier"
+     },
+     {
+      "slot": "charm",
+      "requirement": "recommended",
+      "itemId": "protean-heart"
+     }
+    ],
+    "runes": [
+     [
+      "rune-cir",
+      "rune-tzic"
+     ],
+     [
+      "rune-yul",
+      "rune-kry"
+     ]
+    ],
+    "sets": [
+     {
+      "id": "set-balazans-bite",
+      "pieces": 5
+     }
+    ],
+    "specialization": "Spirit Hall: Gorilla primary, Eagle secondary",
+    "mercenaries": {
+     "primary": {
+      "id": "subo",
+      "skills": []
+     },
+     "reinforcement": {
+      "id": "varyana"
+     },
+     "alternatives": []
+    },
+    "notes": [
+     {
+      "section": "How it works",
+      "body": "Spam [[skill:Withering Fist]] as the main attack while [[item:Widow's Web]] detonates the poison it applies.",
+      "scope": "shared"
+     }
+    ]
+   }
+  ],
+  "pros": [
+   "Hit-and-run",
+   "Strong poison explosions",
+   "Durable"
+  ],
+  "cons": [
+   "Jacinth Shell drains Life, so keep the pace up",
+   "Needs many Uniques"
+  ]
+ },
+ {
+  "id": "quill-volley-spiritborn-build",
+  "name": "Quill Volley",
+  "classId": "spiritborn",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "S",
+  "speedTier": "S",
+  "activities": [
+   "general",
+   "speed",
+   "push"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": "high",
+  "creator": "Cashlarond and Lollash (Icy Veins)",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/quill-volley-spiritborn-build",
+  "updatedAt": "2026-12-01",
+  "detail": "guide",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": [
+     "spiritborn-quill-volley",
+     "spiritborn-counterattack",
+     "spiritborn-scourge",
+     "spiritborn-ravager",
+     "spiritborn-armored-hide",
+     "spiritborn-the-seeker"
+    ],
+    "gear": [
+     {
+      "slot": "helm",
+      "requirement": "required",
+      "itemId": "harmony-of-ebewaka",
+      "affixes": [
+       {
+        "text": "Maximum Resolve Stacks",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "chest",
+      "requirement": "recommended",
+      "aspectId": "aspect-debilitating-toxins",
+      "sockets": [
+       "rune-yul",
+       "rune-tzic"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Resolve Stacks",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "gloves",
+      "requirement": "recommended",
+      "aspectId": "aspect-ferocious",
+      "affixes": [
+       {
+        "text": "Lightning Damage",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "pants",
+      "requirement": "recommended",
+      "aspectId": "aspect-glynns-anvil",
+      "sockets": [
+       "rune-zan",
+       "rune-kry"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Resolve Stacks",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "boots",
+      "requirement": "recommended",
+      "aspectId": "aspect-sky-power",
+      "affixes": [
+       {
+        "text": "Movement Speed",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "amulet",
+      "requirement": "recommended",
+      "aspectId": "aspect-plains-power",
+      "sockets": [
+       "grand-ruby"
+      ]
+     },
+     {
+      "slot": "ring1",
+      "requirement": "required",
+      "itemId": "ring-of-the-midnight-sun"
+     },
+     {
+      "slot": "ring2",
+      "requirement": "recommended",
+      "aspectId": "aspect-supremacy"
+     },
+     {
+      "slot": "mainhand",
+      "requirement": "required",
+      "itemId": "rod-of-kepeleke",
+      "sockets": [
+       "grand-topaz"
+      ],
+      "note": "Upgrade to the Mythic version as soon as you can."
+     },
+     {
+      "slot": "charm",
+      "requirement": "recommended",
+      "itemId": "ring-of-the-midday-hunt"
+     }
+    ],
+    "runes": [
+     [
+      "rune-yul",
+      "rune-tzic"
+     ],
+     [
+      "rune-zan",
+      "rune-kry"
+     ]
+    ],
+    "sets": [
+     {
+      "id": "set-rezokas-rage",
+      "pieces": 5
+     }
+    ],
+    "specialization": "Spirit Hall: Gorilla primary, Jaguar secondary",
+    "mercenaries": {
+     "primary": {
+      "id": "raheir",
+      "skills": []
+     },
+     "reinforcement": {
+      "id": "varyana"
+     },
+     "alternatives": []
+    },
+    "notes": [
+     {
+      "section": "How it works",
+      "body": "Throw [[skill:Quill Volley]] at close range so several feathers hit the same target, and keep Vigor high for [[item:Rod of Kepeleke]].",
+      "scope": "shared"
+     }
+    ]
+   }
+  ],
+  "pros": [
+   "Great mobility",
+   "Good area and single-target damage"
+  ],
+  "cons": [
+   "Somewhat squishy",
+   "Specific Vigor breakpoints"
+  ]
+ },
+ {
+  "id": "payback-spiritborn-build",
+  "name": "Payback",
+  "classId": "spiritborn",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "A",
+  "speedTier": "A",
+  "activities": [
+   "general",
+   "speed"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "Icy Veins",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/payback-spiritborn-build",
+  "updatedAt": null,
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": []
+   }
+  ]
+ },
+ {
+  "id": "beat-strike-spiritborn-build",
+  "name": "Beat Strike",
+  "classId": "spiritborn",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "A",
+  "speedTier": "A",
+  "activities": [
+   "general",
+   "speed"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "Icy Veins",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/beat-strike-spiritborn-build",
+  "updatedAt": null,
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": []
+   }
+  ]
+ },
+ {
+  "id": "touch-of-death-spiritborn-build",
+  "name": "Touch of Death",
+  "classId": "spiritborn",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "B",
+  "speedTier": "B",
+  "activities": [
+   "general"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "Icy Veins",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/touch-of-death-spiritborn-build",
+  "updatedAt": null,
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": []
+   }
+  ]
+ },
+ {
+  "id": "blazing-abyss-warlock-build",
+  "name": "Infinistep Blazing Abyss",
+  "classId": "warlock",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "S",
+  "speedTier": "S",
+  "activities": [
+   "general",
+   "speed",
+   "push",
+   "boss"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": "medium",
+  "creator": "GhazzyTV and Cashlarond (Icy Veins)",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/blazing-abyss-warlock-build",
+  "updatedAt": "2026-12-01",
+  "detail": "guide",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": [
+     "warlock-nether-step",
+     "warlock-blazing-scream",
+     "warlock-metamorphosis",
+     "warlock-dark-prison",
+     "warlock-profane-sentinel",
+     "warlock-command-laalish"
+    ],
+    "gear": [
+     {
+      "slot": "helm",
+      "requirement": "required",
+      "itemId": "rictus-of-terror",
+      "sockets": [
+       "grand-sapphire"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "chest",
+      "requirement": "recommended",
+      "aspectId": "aspect-deeper-shadows",
+      "sockets": [
+       "rune-nagu",
+       "rune-kry"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "gloves",
+      "requirement": "recommended",
+      "aspectId": "aspect-calamity",
+      "affixes": [
+       {
+        "text": "Critical Strike Damage",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "pants",
+      "requirement": "recommended",
+      "aspectId": "aspect-crippling-darkness",
+      "sockets": [
+       "rune-neo",
+       "rune-vex"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "boots",
+      "requirement": "required",
+      "itemId": "footfalls-of-the-waning-world",
+      "affixes": [
+       {
+        "text": "Movement Speed",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "amulet",
+      "requirement": "required",
+      "itemId": "seed-of-horazon",
+      "sockets": [
+       "grand-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Damage",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring1",
+      "requirement": "required",
+      "itemId": "seal-of-the-ophanim",
+      "sockets": [
+       "grand-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Damage",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring2",
+      "requirement": "recommended",
+      "aspectId": "aspect-hellbent-commander",
+      "sockets": [
+       "grand-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Damage",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "mainhand",
+      "requirement": "recommended",
+      "aspectId": "aspect-insidious",
+      "sockets": [
+       "grand-amethyst"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Chance",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "charm",
+      "requirement": "recommended",
+      "itemId": "night-terror"
+     },
+     {
+      "slot": "charm",
+      "requirement": "optional",
+      "itemId": "hellfire-torch"
+     }
+    ],
+    "runes": [
+     [
+      "rune-nagu",
+      "rune-kry"
+     ],
+     [
+      "rune-neo",
+      "rune-vex"
+     ]
+    ],
+    "sets": [
+     {
+      "id": "set-shadow-of-harash",
+      "pieces": 5
+     }
+    ],
+    "specialization": "Soul Shards: Mastermind Shard with Blasphemous Fragment",
+    "mercenaries": {
+     "primary": {
+      "id": "raheir",
+      "skills": []
+     },
+     "reinforcement": {
+      "id": "varyana"
+     },
+     "alternatives": []
+    },
+    "notes": [
+     {
+      "section": "How it works",
+      "body": "Chain [[skill:Nether Step]] to stay mobile and burn packs with [[skill:Blazing Scream]].",
+      "scope": "shared"
+     },
+     {
+      "section": "Skill rotation",
+      "body": "Cast in this order: [[skill:Command Laalish]], [[skill:Metamorphosis]], [[skill:Dark Prison]], [[skill:Blazing Scream]], [[skill:Profane Sentinel]], [[skill:Nether Step]].",
+      "scope": "shared"
+     }
+    ]
+   }
+  ],
+  "pros": [
+   "High damage",
+   "Nearly immortal",
+   "Easy start"
+  ],
+  "cons": [
+   "Ground effects still hurt",
+   "Skill durations to track"
+  ]
+ },
+ {
+  "id": "abyss-rampage-endgame-warlock-build",
+  "name": "Abyss Rampage",
+  "classId": "warlock",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "S",
+  "speedTier": "S",
+  "activities": [
+   "general",
+   "speed",
+   "push"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": "medium",
+  "creator": "GhazzyTV and Cashlarond (Icy Veins)",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/abyss-rampage-endgame-warlock-build",
+  "updatedAt": "2026-11-28",
+  "detail": "guide",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": [
+     "warlock-command-fallen",
+     "warlock-metamorphosis",
+     "warlock-rampage",
+     "warlock-nether-step",
+     "warlock-command-laalish",
+     "warlock-blazing-scream"
+    ],
+    "gear": [
+     {
+      "slot": "helm",
+      "requirement": "required",
+      "itemId": "rictus-of-terror",
+      "sockets": [
+       "grand-sapphire"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "chest",
+      "requirement": "recommended",
+      "aspectId": "aspect-deeper-shadows",
+      "sockets": [
+       "rune-nagu",
+       "rune-prid"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "gloves",
+      "requirement": "recommended",
+      "aspectId": "aspect-calamity",
+      "affixes": [
+       {
+        "text": "Critical Strike Damage",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "pants",
+      "requirement": "recommended",
+      "aspectId": "aspect-bane-link",
+      "sockets": [
+       "rune-neo",
+       "rune-ohm"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "boots",
+      "requirement": "required",
+      "itemId": "footfalls-of-the-waning-world",
+      "affixes": [
+       {
+        "text": "Movement Speed",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "amulet",
+      "requirement": "required",
+      "itemId": "seed-of-horazon",
+      "sockets": [
+       "grand-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Damage",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring1",
+      "requirement": "required",
+      "itemId": "lurid-pact",
+      "sockets": [
+       "grand-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Damage",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring2",
+      "requirement": "recommended",
+      "aspectId": "aspect-demonic",
+      "sockets": [
+       "grand-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Damage",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "mainhand",
+      "requirement": "optional",
+      "itemId": "the-grandfather",
+      "alternatives": [
+       "aspect-insidious"
+      ],
+      "sockets": [
+       "grand-amethyst"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Chance",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "charm",
+      "requirement": "recommended",
+      "itemId": "night-terror"
+     },
+     {
+      "slot": "charm",
+      "requirement": "optional",
+      "itemId": "hellfire-torch"
+     },
+     {
+      "slot": "seal",
+      "requirement": "optional",
+      "itemId": "seal-of-the-diamond-mind"
+     }
+    ],
+    "runes": [
+     [
+      "rune-nagu",
+      "rune-prid"
+     ],
+     [
+      "rune-neo",
+      "rune-ohm"
+     ]
+    ],
+    "sets": [
+     {
+      "id": "set-shadow-of-harash",
+      "pieces": 5
+     }
+    ],
+    "specialization": "Soul Shards: Mastermind Shard with Blasphemous Fragment",
+    "mercenaries": {
+     "primary": {
+      "id": "raheir",
+      "skills": []
+     },
+     "reinforcement": {
+      "id": "varyana"
+     },
+     "alternatives": []
+    },
+    "notes": [
+     {
+      "section": "How it works",
+      "body": "Stay in Demonform and charge through packs with [[skill:Rampage]].",
+      "scope": "shared"
+     },
+     {
+      "section": "Skill rotation",
+      "body": "Cast in this order: [[skill:Command Fallen]], [[skill:Blazing Scream]], [[skill:Metamorphosis]], [[skill:Command Laalish]], [[skill:Nether Step]], [[skill:Rampage]].",
+      "scope": "shared"
+     }
+    ]
+   }
+  ],
+  "pros": [
+   "High damage",
+   "Nearly immortal",
+   "Easy start"
+  ],
+  "cons": [
+   "Ground effects still hurt",
+   "Skill durations to track"
+  ]
+ },
+ {
+  "id": "tortured-saws-demons-warlock-build",
+  "name": "Tortured Saws Demons",
+  "classId": "warlock",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "A",
+  "speedTier": "B",
+  "activities": [
+   "general"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "Icy Veins",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/tortured-saws-demons-warlock-build",
+  "updatedAt": null,
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": []
+   }
+  ]
+ },
+ {
+  "id": "hellfire-apocalypse-warlock-build",
+  "name": "Hellfire Apocalypse",
+  "classId": "warlock",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "A",
+  "speedTier": "B",
+  "activities": [
+   "general"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "Icy Veins",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/hellfire-apocalypse-warlock-build",
+  "updatedAt": null,
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": []
+   }
+  ]
+ },
+ {
+  "id": "hellfire-blazing-scream-warlock-build",
+  "name": "Hellfire Blazing Scream",
+  "classId": "warlock",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "A",
+  "speedTier": "A",
+  "activities": [
+   "general",
+   "speed"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "Icy Veins",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/hellfire-blazing-scream-warlock-build",
+  "updatedAt": null,
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": []
+   }
+  ]
+ },
+ {
+  "id": "abaddon-summoner-warlock-build",
+  "name": "Abaddon Summoner",
+  "classId": "warlock",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "A",
+  "speedTier": "A",
+  "activities": [
+   "general",
+   "speed"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "Icy Veins",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/abaddon-summoner-warlock-build",
+  "updatedAt": null,
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": []
+   }
+  ]
+ },
+ {
+  "id": "dread-claws-warlock-build",
+  "name": "Dread Claws",
+  "classId": "warlock",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "B",
+  "speedTier": "A",
+  "activities": [
+   "general",
+   "speed"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "Icy Veins",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/dread-claws-warlock-build",
+  "updatedAt": null,
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": []
+   }
+  ]
+ },
+ {
+  "id": "wolf-companion-druid-build",
+  "name": "Wolf Companion",
+  "classId": "druid",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "S",
+  "speedTier": "S",
+  "activities": [
+   "general",
+   "speed",
+   "push"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": "high",
+  "creator": "TheSteve (Icy Veins)",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/wolf-companion-druid-build",
+  "updatedAt": "2026-12-07",
+  "detail": "guide",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": [
+     "druid-poison-creeper",
+     "druid-wolves",
+     "druid-grizzly-rage",
+     "druid-debilitating-roar",
+     "druid-cyclone-armor",
+     "druid-trample"
+    ],
+    "gear": [
+     {
+      "slot": "helm",
+      "requirement": "recommended",
+      "aspectId": "aspect-debilitating-toxins",
+      "sockets": [
+       "flawless-horadric-sapphire",
+       "flawless-horadric-sapphire"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "chest",
+      "requirement": "required",
+      "itemId": "insatiable-fury",
+      "sockets": [
+       "rune-nagu",
+       "rune-que"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "gloves",
+      "requirement": "required",
+      "itemId": "dark-howl",
+      "affixes": [
+       {
+        "text": "Crowd Control Duration",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "pants",
+      "requirement": "required",
+      "itemId": "storms-companion",
+      "sockets": [
+       "rune-igni",
+       "rune-ceh"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "boots",
+      "requirement": "recommended",
+      "aspectId": "aspect-overcharged",
+      "affixes": [
+       {
+        "text": "Movement Speed",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "amulet",
+      "requirement": "recommended",
+      "aspectId": "aspect-wildrage",
+      "sockets": [
+       "flawless-horadric-topaz"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring1",
+      "requirement": "recommended",
+      "aspectId": "aspect-stampede",
+      "sockets": [
+       "flawless-horadric-ruby"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring2",
+      "requirement": "recommended",
+      "aspectId": "aspect-crushing",
+      "sockets": [
+       "flawless-horadric-ruby"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "mainhand",
+      "requirement": "recommended",
+      "aspectId": "aspect-shepherds",
+      "sockets": [
+       "flawless-horadric-topaz"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Chance",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "offhand",
+      "requirement": "required",
+      "itemId": "ifehs-dire-totem",
+      "sockets": [
+       "flawless-horadric-topaz"
+      ],
+      "affixes": [
+       {
+        "text": "Lucky Hit: Chance to Apply Poisoning",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "charm",
+      "requirement": "recommended",
+      "itemId": "accord-of-the-wilds"
+     }
+    ],
+    "runes": [
+     [
+      "rune-nagu",
+      "rune-que"
+     ],
+     [
+      "rune-igni",
+      "rune-ceh"
+     ]
+    ],
+    "sets": [
+     {
+      "id": "set-nafains-bestiary",
+      "pieces": 5
+     },
+     {
+      "id": "set-song-of-the-old-mountain",
+      "pieces": 3
+     }
+    ],
+    "specialization": "Spirit Boons: Wariness, Scythe Talons, Avian Wrath, Pack Leader, Calm Before the Storm",
+    "mercenaries": {
+     "primary": {
+      "id": "subo",
+      "skills": [
+       "cover-fire"
+      ],
+      "why": "Marks points of interest on the minimap, with Cover Fire for Critical Strike Damage. Swap to Raheir with Mocking Lure in the Mythic setup."
+     },
+     "alternatives": [
+      "raheir"
+     ]
+    },
+    "notes": [
+     {
+      "section": "How it works",
+      "body": "Direct the pack with [[skill:Wolves]], keep [[skill:Grizzly Rage]] rolling and let Pack Leader reset your companions.",
+      "scope": "shared"
+     },
+     {
+      "section": "Skill rotation",
+      "body": "Cast in this order: [[skill:Debilitating Roar]], [[skill:Grizzly Rage]], [[skill:Wolves]], [[skill:Cyclone Armor]], [[skill:Poison Creeper]], [[skill:Trample]].",
+      "scope": "shared"
+     }
+    ]
+   }
+  ],
+  "pros": [
+   "Your wolves do the work",
+   "Strong focused damage"
+  ],
+  "cons": [
+   "Pet targeting can be unreliable",
+   "Moderate area damage"
+  ]
+ },
+ {
+  "id": "trample-druid-build",
+  "name": "Trample",
+  "classId": "druid",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "S",
+  "speedTier": "S",
+  "activities": [
+   "general",
+   "speed",
+   "push",
+   "boss"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": "high",
+  "creator": "TheSteve (Icy Veins)",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/trample-druid-build",
+  "updatedAt": "2026-12-06",
+  "detail": "guide",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": [
+     "druid-grizzly-rage",
+     "druid-debilitating-roar",
+     "druid-cyclone-armor",
+     "druid-hurricane",
+     "druid-ravens",
+     "druid-trample"
+    ],
+    "gear": [
+     {
+      "slot": "helm",
+      "requirement": "required",
+      "itemId": "crown-of-lucion",
+      "sockets": [
+       "flawless-horadric-sapphire",
+       "flawless-horadric-sapphire"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "chest",
+      "requirement": "required",
+      "itemId": "insatiable-fury",
+      "sockets": [
+       "rune-moni",
+       "rune-kry"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "gloves",
+      "requirement": "required",
+      "itemId": "dark-howl",
+      "affixes": [
+       {
+        "text": "Crowd Control Duration",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "pants",
+      "requirement": "recommended",
+      "aspectId": "aspect-debilitating-toxins",
+      "sockets": [
+       "rune-nagu",
+       "rune-que"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "boots",
+      "requirement": "recommended",
+      "aspectId": "aspect-anger-management",
+      "sockets": [
+       "flawless-horadric-topaz"
+      ],
+      "affixes": [
+       {
+        "text": "Movement Speed",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "amulet",
+      "requirement": "required",
+      "itemId": "malefic-crescent",
+      "sockets": [
+       "flawless-horadric-topaz"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring1",
+      "requirement": "recommended",
+      "aspectId": "aspect-crushing",
+      "sockets": [
+       "flawless-horadric-ruby"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring2",
+      "requirement": "recommended",
+      "aspectId": "aspect-envenomed",
+      "sockets": [
+       "flawless-horadric-ruby"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "mainhand",
+      "requirement": "recommended",
+      "aspectId": "aspect-archdruids",
+      "sockets": [
+       "flawless-horadric-skull"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Chance",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "offhand",
+      "requirement": "required",
+      "itemId": "ifehs-dire-totem",
+      "sockets": [
+       "flawless-horadric-skull"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Chance",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "charm",
+      "requirement": "optional",
+      "itemId": "fists-of-fate"
+     }
+    ],
+    "runes": [
+     [
+      "rune-moni",
+      "rune-kry"
+     ],
+     [
+      "rune-nagu",
+      "rune-que"
+     ]
+    ],
+    "sets": [
+     {
+      "id": "set-rush-of-the-red-wolf-moon",
+      "pieces": 5
+     },
+     {
+      "id": "set-song-of-the-old-mountain",
+      "pieces": 3
+     }
+    ],
+    "specialization": "Spirit Boons: Wariness, Scythe Talons, Avian Wrath, Calamity, Masochistic",
+    "mercenaries": {
+     "primary": {
+      "id": "subo",
+      "skills": [
+       "cover-fire"
+      ],
+      "why": "Marks points of interest on the minimap, with Cover Fire for Critical Strike Damage. Swap to Raheir with Mocking Lure in the Mythic setup."
+     },
+     "alternatives": [
+      "raheir"
+     ]
+    },
+    "notes": [
+     {
+      "section": "How it works",
+      "body": "Charge back and forth with [[skill:Trample]] in Werewolf form, recasting within five seconds.",
+      "scope": "shared"
+     },
+     {
+      "section": "Skill rotation",
+      "body": "Cast in this order: [[skill:Hurricane]], [[skill:Debilitating Roar]], [[skill:Grizzly Rage]], [[skill:Trample]], [[skill:Cyclone Armor]].",
+      "scope": "shared"
+     }
+    ]
+   }
+  ],
+  "pros": [
+   "High mobility",
+   "Little resource management"
+  ],
+  "cons": [
+   "Requires several Uniques",
+   "Screen shake"
+  ]
+ },
+ {
+  "id": "lightning-storm-druid-build",
+  "name": "Lightning Storm",
+  "classId": "druid",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "A",
+  "speedTier": "A",
+  "activities": [
+   "general",
+   "speed",
+   "push"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": "high",
+  "creator": "TheSteve (Icy Veins)",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/lightning-storm-druid-build",
+  "updatedAt": "2026-12-06",
+  "detail": "guide",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": [
+     "druid-hurricane",
+     "druid-grizzly-rage",
+     "druid-debilitating-roar",
+     "druid-wolves",
+     "druid-storm-strike",
+     "druid-lightning-storm"
+    ],
+    "gear": [
+     {
+      "slot": "helm",
+      "requirement": "recommended",
+      "aspectId": "aspect-disobedience",
+      "sockets": [
+       "flawless-horadric-sapphire",
+       "flawless-horadric-sapphire"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "chest",
+      "requirement": "recommended",
+      "aspectId": "aspect-debilitating-toxins",
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "gloves",
+      "requirement": "required",
+      "itemId": "dark-howl",
+      "affixes": [
+       {
+        "text": "Crowd Control Duration",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "pants",
+      "requirement": "recommended",
+      "itemId": "tibaults-will",
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "boots",
+      "requirement": "recommended",
+      "aspectId": "aspect-overcharged",
+      "affixes": [
+       {
+        "text": "Movement Speed",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "amulet",
+      "requirement": "recommended",
+      "aspectId": "aspect-crushing",
+      "sockets": [
+       "flawless-horadric-topaz"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring1",
+      "requirement": "required",
+      "itemId": "airidahs-inexorable-will",
+      "sockets": [
+       "flawless-horadric-ruby"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring2",
+      "requirement": "recommended",
+      "aspectId": "aspect-archdruids",
+      "sockets": [
+       "flawless-horadric-ruby"
+      ],
+      "affixes": [
+       {
+        "text": "Lucky Hit: Restore Spirit",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "mainhand",
+      "requirement": "required",
+      "itemId": "shard-of-verathiel",
+      "sockets": [
+       "flawless-horadric-topaz"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Chance",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "offhand",
+      "requirement": "required",
+      "itemId": "ifehs-dire-totem",
+      "sockets": [
+       "flawless-horadric-topaz"
+      ],
+      "affixes": [
+       {
+        "text": "Lucky Hit: Chance to Apply Poisoning",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "charm",
+      "requirement": "optional",
+      "itemId": "hellfire-torch"
+     },
+     {
+      "slot": "seal",
+      "requirement": "optional",
+      "itemId": "annihilus",
+      "alternatives": [
+       "seal-of-the-diamond-mind"
+      ]
+     }
+    ],
+    "runes": [
+     [
+      "rune-que",
+      "rune-igni"
+     ],
+     [
+      "rune-cir",
+      "rune-gar"
+     ]
+    ],
+    "sets": [
+     {
+      "id": "set-storm-shepherds-call",
+      "pieces": 5
+     },
+     {
+      "id": "set-song-of-the-old-mountain",
+      "pieces": 3
+     }
+    ],
+    "specialization": "Spirit Boons: Gift of the Stag, Avian Wrath, Energize, Overload, Calm Before the Storm",
+    "mercenaries": {
+     "primary": {
+      "id": "subo",
+      "skills": [
+       "cover-fire"
+      ],
+      "why": "Marks points of interest on the minimap, with Cover Fire for Critical Strike Damage. Swap to Raheir with Mocking Lure in the Mythic setup."
+     },
+     "alternatives": [
+      "raheir"
+     ]
+    },
+    "notes": [
+     {
+      "section": "How it works",
+      "body": "Channel [[skill:Lightning Storm]] until the full storm forms, then keep it moving over packs.",
+      "scope": "shared"
+     }
+    ]
+   }
+  ],
+  "pros": [
+   "Covers large areas",
+   "High damage for pushing"
+  ],
+  "cons": [
+   "Relies on Uniques and Talisman sets"
+  ]
+ },
+ {
+  "id": "rabies-lacerate-druid-build",
+  "name": "Rabies Lacerate",
+  "classId": "druid",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "A",
+  "speedTier": "A",
+  "activities": [
+   "general",
+   "speed"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "Icy Veins",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/rabies-lacerate-druid-build",
+  "updatedAt": null,
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": []
+   }
+  ]
+ },
+ {
+  "id": "shred-druid-build",
+  "name": "Shred",
+  "classId": "druid",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "A",
+  "speedTier": "A",
+  "activities": [
+   "general",
+   "speed"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": "high",
+  "creator": "TheSteve (Icy Veins)",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/shred-druid-build",
+  "updatedAt": "2026-11-28",
+  "detail": "guide",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": [
+     "druid-lightning-storm",
+     "druid-cyclone-armor",
+     "druid-debilitating-roar",
+     "druid-grizzly-rage",
+     "druid-wolves",
+     "druid-shred"
+    ],
+    "gear": [
+     {
+      "slot": "helm",
+      "requirement": "recommended",
+      "aspectId": "aspect-disobedience",
+      "sockets": [
+       "flawless-horadric-sapphire",
+       "flawless-horadric-sapphire"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "chest",
+      "requirement": "recommended",
+      "aspectId": "aspect-debilitating-toxins",
+      "sockets": [
+       "rune-que",
+       "rune-moni"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "gloves",
+      "requirement": "required",
+      "itemId": "dark-howl",
+      "affixes": [
+       {
+        "text": "Critical Strike Damage",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "pants",
+      "requirement": "recommended",
+      "itemId": "tibaults-will",
+      "sockets": [
+       "rune-igni",
+       "rune-gar"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "boots",
+      "requirement": "recommended",
+      "aspectId": "aspect-overcharged",
+      "affixes": [
+       {
+        "text": "Movement Speed",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "amulet",
+      "requirement": "required",
+      "itemId": "malefic-crescent",
+      "sockets": [
+       "flawless-horadric-topaz"
+      ],
+      "affixes": [
+       {
+        "text": "Lucky Hit: Restore Spirit",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring1",
+      "requirement": "recommended",
+      "aspectId": "aspect-crushing",
+      "sockets": [
+       "flawless-horadric-ruby"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring2",
+      "requirement": "recommended",
+      "aspectId": "aspect-followed-path",
+      "alternatives": [
+       "aspect-balanced",
+       "aspect-vulpines"
+      ],
+      "sockets": [
+       "flawless-horadric-ruby"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "mainhand",
+      "requirement": "required",
+      "itemId": "waxing-gibbous",
+      "sockets": [
+       "flawless-horadric-topaz"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Chance",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "offhand",
+      "requirement": "required",
+      "itemId": "ifehs-dire-totem",
+      "sockets": [
+       "flawless-horadric-topaz"
+      ],
+      "affixes": [
+       {
+        "text": "Lucky Hit: Chance to Apply Poisoning",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "charm",
+      "requirement": "optional",
+      "itemId": "hellfire-torch"
+     }
+    ],
+    "runes": [
+     [
+      "rune-que",
+      "rune-moni"
+     ],
+     [
+      "rune-igni",
+      "rune-gar"
+     ]
+    ],
+    "sets": [
+     {
+      "id": "set-rush-of-the-red-wolf-moon",
+      "pieces": 5
+     },
+     {
+      "id": "set-song-of-the-old-mountain",
+      "pieces": 3
+     }
+    ],
+    "specialization": "Spirit Boons: Gift of the Stag, Scythe Talons, Avian Wrath, Energize, Calm Before the Storm",
+    "mercenaries": {
+     "primary": {
+      "id": "subo",
+      "skills": [
+       "cover-fire"
+      ],
+      "why": "Marks points of interest on the minimap, with Cover Fire for Critical Strike Damage. Swap to Raheir with Mocking Lure in the Mythic setup."
+     },
+     "alternatives": [
+      "raheir"
+     ]
+    },
+    "notes": [
+     {
+      "section": "How it works",
+      "body": "Dash between targets with [[skill:Shred]] and keep [[skill:Grizzly Rage]] active.",
+      "scope": "shared"
+     }
+    ]
+   }
+  ],
+  "pros": [
+   "Fast and mobile",
+   "Always in Werewolf form"
+  ],
+  "cons": [
+   "Very busy to play",
+   "Melee range only"
+  ]
+ },
+ {
+  "id": "shifter-pulverize-druid-build",
+  "name": "Shifter Pulverize",
+  "classId": "druid",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "B",
+  "speedTier": "B",
+  "activities": [
+   "general"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "Icy Veins",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/shifter-pulverize-druid-build",
+  "updatedAt": null,
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": []
+   }
+  ]
+ },
+ {
+  "id": "ball-lightning-sorcerer-build",
+  "name": "Ball Lightning",
+  "classId": "sorcerer",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "S",
+  "speedTier": "S",
+  "activities": [
+   "general",
+   "speed",
+   "push",
+   "boss"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": "medium",
+  "creator": "Lexyu (Icy Veins)",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/ball-lightning-sorcerer-build",
+  "updatedAt": "2026-12-13",
+  "detail": "guide",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": [
+     "sorcerer-ball-lightning",
+     "sorcerer-ice-armor",
+     "sorcerer-flame-shield",
+     "sorcerer-frost-nova",
+     "sorcerer-teleport",
+     "sorcerer-unstable-currents"
+    ],
+    "gear": [
+     {
+      "slot": "helm",
+      "requirement": "recommended",
+      "aspectId": "aspect-arcane-ward",
+      "alternatives": [
+       "harlequin-crest"
+      ],
+      "sockets": [
+       "rune-cir",
+       "rune-vex"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "chest",
+      "requirement": "recommended",
+      "aspectId": "aspect-snowveiled",
+      "alternatives": [
+       "raiment-of-the-infinite"
+      ],
+      "sockets": [
+       "rune-igni",
+       "rune-thul"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "gloves",
+      "requirement": "recommended",
+      "aspectId": "aspect-storm-splitters",
+      "sockets": [
+       "horadric-topaz"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Damage",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "pants",
+      "requirement": "recommended",
+      "aspectId": "aspect-mage-lords",
+      "sockets": [
+       "horadric-topaz"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "boots",
+      "requirement": "recommended",
+      "itemId": "esus-heirloom",
+      "alternatives": [
+       "aspect-shredding-blades"
+      ],
+      "sockets": [
+       "horadric-topaz"
+      ],
+      "affixes": [
+       {
+        "text": "Movement Speed",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "amulet",
+      "requirement": "recommended",
+      "aspectId": "aspect-lingering",
+      "sockets": [
+       "horadric-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring1",
+      "requirement": "recommended",
+      "aspectId": "aspect-elemental-attunement",
+      "sockets": [
+       "horadric-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring2",
+      "requirement": "recommended",
+      "aspectId": "aspect-prodigys",
+      "alternatives": [
+       "ring-of-starless-skies"
+      ],
+      "sockets": [
+       "horadric-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "mainhand",
+      "requirement": "optional",
+      "itemId": "in-geom",
+      "alternatives": [
+       "aspect-duelists"
+      ],
+      "sockets": [
+       "horadric-topaz"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Chance",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "offhand",
+      "requirement": "required",
+      "itemId": "strike-of-stormhorn",
+      "alternatives": [
+       "aspect-conceited"
+      ],
+      "sockets": [
+       "horadric-topaz"
+      ]
+     },
+     {
+      "slot": "charm",
+      "requirement": "recommended",
+      "itemId": "azurewrath"
+     }
+    ],
+    "runes": [
+     [
+      "rune-cir",
+      "rune-vex"
+     ],
+     [
+      "rune-igni",
+      "rune-thul"
+     ]
+    ],
+    "sets": [
+     {
+      "id": "set-cains-wild-lightning",
+      "pieces": 5
+     }
+    ],
+    "specialization": "Enchantments: Ice Armor and Teleport",
+    "mercenaries": {
+     "primary": {
+      "id": "subo",
+      "skills": [
+       "wire-trap",
+       "piercing-arrows",
+       "cover-fire",
+       "opening-fire"
+      ]
+     },
+     "reinforcement": {
+      "id": "raheir",
+      "skill": "bastion",
+      "trigger": "When you become Injured"
+     },
+     "alternatives": []
+    },
+    "notes": [
+     {
+      "section": "How it works",
+      "body": "Teleport in, start [[skill:Unstable Currents]] and keep [[skill:Ball Lightning]] orbiting you while the defensive skills refresh.",
+      "scope": "shared"
+     },
+     {
+      "section": "Skill rotation",
+      "body": "Cast in this order: [[skill:Teleport]], [[skill:Unstable Currents]], [[skill:Frost Nova]], [[skill:Ice Armor]], [[skill:Flame Shield]], [[skill:Ball Lightning]].",
+      "scope": "shared"
+     }
+    ]
+   }
+  ],
+  "pros": [
+   "High damage",
+   "Endless Mana",
+   "Fast"
+  ],
+  "cons": [
+   "Slow damage ramp-up",
+   "Plays in melee range"
+  ]
+ },
+ {
+  "id": "crackling-energy-sorcerer-build",
+  "name": "Crackling Energy",
+  "classId": "sorcerer",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "A",
+  "speedTier": "S",
+  "activities": [
+   "general",
+   "speed"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": "medium",
+  "creator": "Lexyu (Icy Veins)",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/crackling-energy-sorcerer-build",
+  "updatedAt": "2026-12-01",
+  "detail": "guide",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": [
+     "sorcerer-charged-bolts",
+     "sorcerer-flame-shield",
+     "sorcerer-ice-armor",
+     "sorcerer-teleport",
+     "sorcerer-frost-nova",
+     "sorcerer-unstable-currents"
+    ],
+    "gear": [
+     {
+      "slot": "helm",
+      "requirement": "recommended",
+      "aspectId": "aspect-heavenly-strength",
+      "alternatives": [
+       "harlequin-crest"
+      ],
+      "sockets": [
+       "rune-cir",
+       "rune-vex"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "chest",
+      "requirement": "required",
+      "itemId": "raiment-of-the-infinite",
+      "sockets": [
+       "rune-yul",
+       "rune-mot"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "gloves",
+      "requirement": "recommended",
+      "aspectId": "aspect-overwhelming-currents",
+      "sockets": [
+       "horadric-topaz"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Damage",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "pants",
+      "requirement": "recommended",
+      "aspectId": "aspect-mage-lords",
+      "alternatives": [
+       "tibaults-will"
+      ],
+      "sockets": [
+       "horadric-topaz"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "boots",
+      "requirement": "required",
+      "itemId": "esus-heirloom",
+      "sockets": [
+       "horadric-topaz"
+      ],
+      "affixes": [
+       {
+        "text": "Movement Speed",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "amulet",
+      "requirement": "required",
+      "itemId": "esadoras-overflowing-cameo",
+      "sockets": [
+       "horadric-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring1",
+      "requirement": "recommended",
+      "aspectId": "aspect-elemental-attunement",
+      "sockets": [
+       "horadric-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring2",
+      "requirement": "recommended",
+      "aspectId": "aspect-armageddon",
+      "sockets": [
+       "horadric-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "mainhand",
+      "requirement": "recommended",
+      "aspectId": "aspect-shivering",
+      "sockets": [
+       "horadric-topaz"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Chance",
+        "source": "temper",
+        "priority": "high"
+       }
+      ],
+      "note": "Two-handed staff."
+     },
+     {
+      "slot": "charm",
+      "requirement": "recommended",
+      "itemId": "azurewrath"
+     }
+    ],
+    "runes": [
+     [
+      "rune-cir",
+      "rune-vex"
+     ],
+     [
+      "rune-yul",
+      "rune-mot"
+     ]
+    ],
+    "sets": [
+     {
+      "id": "set-cains-wild-lightning",
+      "pieces": 5
+     }
+    ],
+    "specialization": "Enchantments: Ball Lightning and Teleport",
+    "mercenaries": {
+     "primary": {
+      "id": "subo",
+      "skills": [
+       "wire-trap",
+       "piercing-arrows",
+       "cover-fire",
+       "opening-fire"
+      ]
+     },
+     "reinforcement": {
+      "id": "raheir",
+      "skill": "bastion",
+      "trigger": "When you become Injured"
+     },
+     "alternatives": []
+    },
+    "notes": [
+     {
+      "section": "How it works",
+      "body": "[[item:Esadora's Overflowing Cameo]] turns Crackling Energy into the main damage source, so collect as much of it as you can.",
+      "scope": "shared"
+     },
+     {
+      "section": "Skill rotation",
+      "body": "Cast in this order: [[skill:Unstable Currents]], [[skill:Ice Armor]], [[skill:Flame Shield]], [[skill:Teleport]], [[skill:Frost Nova]], [[skill:Charged Bolts]].",
+      "scope": "shared"
+     }
+    ]
+   }
+  ],
+  "pros": [
+   "Excellent single-target damage",
+   "Defenses refresh rapidly"
+  ],
+  "cons": [
+   "Variable damage",
+   "Lots of button presses",
+   "Close range"
+  ]
+ },
+ {
+  "id": "charged-bolts-sorcerer-build",
+  "name": "Charged Bolts",
+  "classId": "sorcerer",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "A",
+  "speedTier": "A",
+  "activities": [
+   "general",
+   "speed"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": "medium",
+  "creator": "Lexyu (Icy Veins)",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/charged-bolts-sorcerer-build",
+  "updatedAt": "2026-12-01",
+  "detail": "guide",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": [
+     "sorcerer-charged-bolts",
+     "sorcerer-ice-armor",
+     "sorcerer-flame-shield",
+     "sorcerer-teleport",
+     "sorcerer-frost-nova",
+     "sorcerer-unstable-currents"
+    ],
+    "gear": [
+     {
+      "slot": "helm",
+      "requirement": "recommended",
+      "aspectId": "aspect-heavenly-strength",
+      "alternatives": [
+       "harlequin-crest"
+      ],
+      "sockets": [
+       "rune-cir",
+       "rune-vex"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "chest",
+      "requirement": "recommended",
+      "itemId": "raiment-of-the-infinite",
+      "alternatives": [
+       "aspect-snowveiled"
+      ],
+      "sockets": [
+       "rune-noc",
+       "rune-thul"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "gloves",
+      "requirement": "recommended",
+      "aspectId": "aspect-overwhelming-currents",
+      "sockets": [
+       "horadric-topaz"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Damage",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "pants",
+      "requirement": "recommended",
+      "aspectId": "aspect-mage-lords",
+      "alternatives": [
+       "tibaults-will"
+      ],
+      "sockets": [
+       "horadric-topaz"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "boots",
+      "requirement": "recommended",
+      "itemId": "esus-heirloom",
+      "alternatives": [
+       "aspect-shredding-blades"
+      ],
+      "sockets": [
+       "horadric-topaz"
+      ],
+      "affixes": [
+       {
+        "text": "Movement Speed",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "amulet",
+      "requirement": "recommended",
+      "aspectId": "aspect-ferocious",
+      "sockets": [
+       "horadric-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring1",
+      "requirement": "recommended",
+      "aspectId": "aspect-elemental-attunement",
+      "sockets": [
+       "horadric-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring2",
+      "requirement": "recommended",
+      "aspectId": "aspect-storm-splitters",
+      "alternatives": [
+       "ring-of-starless-skies"
+      ],
+      "sockets": [
+       "horadric-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "mainhand",
+      "requirement": "required",
+      "itemId": "staff-of-lam-esen",
+      "alternatives": [
+       "aspect-armageddon"
+      ],
+      "sockets": [
+       "horadric-topaz"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Chance",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "charm",
+      "requirement": "recommended",
+      "itemId": "azurewrath"
+     }
+    ],
+    "runes": [
+     [
+      "rune-cir",
+      "rune-vex"
+     ],
+     [
+      "rune-noc",
+      "rune-thul"
+     ]
+    ],
+    "sets": [
+     {
+      "id": "set-cains-wild-lightning",
+      "pieces": 5
+     }
+    ],
+    "specialization": "Enchantments: Teleport and Charged Bolts",
+    "mercenaries": {
+     "primary": {
+      "id": "subo",
+      "skills": [
+       "wire-trap",
+       "piercing-arrows",
+       "cover-fire",
+       "opening-fire"
+      ]
+     },
+     "reinforcement": {
+      "id": "raheir",
+      "skill": "bastion",
+      "trigger": "When you become Injured"
+     },
+     "alternatives": []
+    },
+    "notes": [
+     {
+      "section": "How it works",
+      "body": "[[item:Staff of Lam Esen]] makes [[skill:Charged Bolts]] pierce and seek, which removes the need to stand on top of enemies.",
+      "scope": "shared"
+     }
+    ]
+   }
+  ],
+  "pros": [
+   "Piercing, seeking bolts",
+   "Defenses refresh rapidly",
+   "Mobile"
+  ],
+  "cons": [
+   "Damage varies with Shock stacks",
+   "Close range without Staff of Lam Esen"
+  ]
+ },
+ {
+  "id": "fireball-sorcerer-build",
+  "name": "Fireball",
+  "classId": "sorcerer",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "B",
+  "speedTier": "B",
+  "activities": [
+   "general"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "Icy Veins",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/fireball-sorcerer-build",
+  "updatedAt": null,
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": []
+   }
+  ]
+ },
+ {
+  "id": "blizzard-sorcerer-build",
+  "name": "Blizzard",
+  "classId": "sorcerer",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "B",
+  "speedTier": "S",
+  "activities": [
+   "general",
+   "speed"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": "low",
+  "creator": "Lexyu (Icy Veins)",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/blizzard-sorcerer-build",
+  "updatedAt": "2026-12-01",
+  "detail": "guide",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": [
+     "sorcerer-blizzard",
+     "sorcerer-ice-armor",
+     "sorcerer-flame-shield",
+     "sorcerer-teleport",
+     "sorcerer-unstable-currents",
+     "sorcerer-frost-nova"
+    ],
+    "gear": [
+     {
+      "slot": "helm",
+      "requirement": "recommended",
+      "aspectId": "aspect-mage-lords",
+      "alternatives": [
+       "harlequin-crest"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "chest",
+      "requirement": "recommended",
+      "itemId": "raiment-of-the-sea",
+      "alternatives": [
+       "aspect-heavenly-strength"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "gloves",
+      "requirement": "recommended",
+      "aspectId": "aspect-storm-splitters",
+      "sockets": [
+       "horadric-topaz"
+      ],
+      "affixes": [
+       {
+        "text": "Damage over Time",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "pants",
+      "requirement": "recommended",
+      "aspectId": "aspect-disobedience",
+      "alternatives": [
+       "tibaults-will"
+      ],
+      "sockets": [
+       "horadric-topaz"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "boots",
+      "requirement": "recommended",
+      "aspectId": "aspect-shredding-blades",
+      "sockets": [
+       "horadric-topaz"
+      ],
+      "affixes": [
+       {
+        "text": "Movement Speed",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "amulet",
+      "requirement": "recommended",
+      "aspectId": "aspect-vanquishing",
+      "sockets": [
+       "horadric-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring1",
+      "requirement": "recommended",
+      "aspectId": "aspect-armageddon",
+      "sockets": [
+       "horadric-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring2",
+      "requirement": "optional",
+      "itemId": "ring-of-starless-skies",
+      "alternatives": [
+       "aspect-arrogance"
+      ],
+      "sockets": [
+       "horadric-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Cooldown Reduction",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "mainhand",
+      "requirement": "recommended",
+      "aspectId": "aspect-shivering",
+      "sockets": [
+       "horadric-topaz"
+      ],
+      "affixes": [
+       {
+        "text": "Attack Speed",
+        "source": "temper",
+        "priority": "high"
+       }
+      ],
+      "note": "Two-handed staff."
+     },
+     {
+      "slot": "charm",
+      "requirement": "recommended",
+      "itemId": "azurewrath"
+     }
+    ],
+    "runes": [
+     [
+      "rune-cir",
+      "rune-vex"
+     ],
+     [
+      "rune-noc",
+      "rune-thul"
+     ]
+    ],
+    "sets": [
+     {
+      "id": "set-cains-wild-lightning",
+      "pieces": 5
+     }
+    ],
+    "specialization": "Enchantments: Ice Armor and Teleport",
+    "mercenaries": {
+     "primary": {
+      "id": "subo",
+      "skills": [
+       "molotov",
+       "scorched-earth",
+       "explosive-charge",
+       "bargaining-chips"
+      ]
+     },
+     "reinforcement": {
+      "id": "raheir",
+      "skill": "bastion",
+      "trigger": "When you become Injured"
+     },
+     "alternatives": []
+    },
+    "notes": [
+     {
+      "section": "How it works",
+      "body": "Drop [[skill:Blizzard]] on the pack, freeze it with [[skill:Frost Nova]] and reposition with [[skill:Teleport]].",
+      "scope": "shared"
+     }
+    ]
+   }
+  ],
+  "pros": [
+   "Clears groups well",
+   "Strong in early Torment",
+   "Mobile"
+  ],
+  "cons": [
+   "Slow damage ramp-up",
+   "Falls behind in late Torment"
+  ]
+ },
+ {
+  "id": "bone-spirit-necromancer-build",
+  "name": "Bone Spirit",
+  "classId": "necromancer",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "S",
+  "speedTier": "S",
+  "activities": [
+   "general",
+   "speed",
+   "push"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": "high",
+  "creator": "GhazzyTV and Garm Z (Icy Veins)",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/bone-spirit-necromancer-build",
+  "updatedAt": "2026-11-28",
+  "detail": "guide",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": [
+     "necromancer-bone-spirit",
+     "necromancer-sever",
+     "necromancer-soulrift",
+     "necromancer-blood-mist",
+     "necromancer-bone-prison",
+     "necromancer-skeleton-mage"
+    ],
+    "gear": [
+     {
+      "slot": "helm",
+      "requirement": "optional",
+      "itemId": "heir-of-perdition",
+      "alternatives": [
+       "aspect-hardened-bones"
+      ],
+      "sockets": [
+       "grand-topaz"
+      ]
+     },
+     {
+      "slot": "chest",
+      "requirement": "required",
+      "itemId": "vengeful-sinew",
+      "sockets": [
+       "rune-poc",
+       "rune-que"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "gloves",
+      "requirement": "required",
+      "itemId": "gravewalkers-hand",
+      "affixes": [
+       {
+        "text": "Critical Strike Damage",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "pants",
+      "requirement": "recommended",
+      "itemId": "tibaults-will",
+      "sockets": [
+       "rune-igni",
+       "rune-kry"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "boots",
+      "requirement": "recommended",
+      "aspectId": "aspect-necrotic-carapace",
+      "affixes": [
+       {
+        "text": "Movement Speed",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "amulet",
+      "requirement": "recommended",
+      "aspectId": "aspect-bursting-bones",
+      "sockets": [
+       "grand-ruby"
+      ],
+      "affixes": [
+       {
+        "text": "Lucky Hit: Restore Essence",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring1",
+      "requirement": "recommended",
+      "aspectId": "aspect-compound-fracture",
+      "alternatives": [
+       "aspect-rapid-ossification"
+      ],
+      "sockets": [
+       "grand-topaz"
+      ],
+      "affixes": [
+       {
+        "text": "Lucky Hit: Restore Essence",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring2",
+      "requirement": "recommended",
+      "aspectId": "aspect-splintering",
+      "sockets": [
+       "grand-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Lucky Hit: Restore Essence",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "mainhand",
+      "requirement": "recommended",
+      "aspectId": "aspect-serration",
+      "sockets": [
+       "grand-skull"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Chance",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "offhand",
+      "requirement": "required",
+      "itemId": "lidless-wall",
+      "sockets": [
+       "grand-topaz"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Chance",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "charm",
+      "requirement": "optional",
+      "itemId": "hellfire-torch"
+     },
+     {
+      "slot": "charm",
+      "requirement": "recommended",
+      "itemId": "blood-mad-idol"
+     },
+     {
+      "slot": "charm",
+      "requirement": "optional",
+      "itemId": "the-grandfather"
+     },
+     {
+      "slot": "charm",
+      "requirement": "recommended",
+      "itemId": "endurant-faith"
+     },
+     {
+      "slot": "charm",
+      "requirement": "recommended",
+      "itemId": "will-of-rathma"
+     },
+     {
+      "slot": "seal",
+      "requirement": "optional",
+      "itemId": "seal-of-the-diamond-mind",
+      "alternatives": [
+       "annihilus"
+      ]
+     }
+    ],
+    "runes": [
+     [
+      "rune-poc",
+      "rune-que"
+     ],
+     [
+      "rune-igni",
+      "rune-kry"
+     ]
+    ],
+    "sets": [
+     {
+      "id": "set-radaments-desecration",
+      "pieces": 5
+     },
+     {
+      "id": "set-art-of-the-bone-weaver",
+      "pieces": 5
+     }
+    ],
+    "specialization": "Book of the Dead: Reapers (sacrifice), Shadow Mages (upgrade 2), Iron Golem (sacrifice)",
+    "mercenaries": {
+     "primary": {
+      "id": "raheir",
+      "skills": [],
+      "why": "Extra survivability. Varyana is the pick for faster casts."
+     },
+     "alternatives": [
+      "varyana"
+     ]
+    },
+    "notes": [
+     {
+      "section": "How it works",
+      "body": "Spend all Essence on one enormous [[skill:Bone Spirit]], then refill while the cooldown resets.",
+      "scope": "shared"
+     }
+    ]
+   }
+  ],
+  "pros": [
+   "Very high damage",
+   "Adapts to any content",
+   "Good speed"
+  ],
+  "cons": [
+   "High gear requirements",
+   "Must get close"
+  ]
+ },
+ {
+  "id": "corpse-explosion-necromancer-build",
+  "name": "Corpse Explosion",
+  "classId": "necromancer",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "S",
+  "speedTier": "A",
+  "activities": [
+   "general",
+   "speed",
+   "push"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": "high",
+  "creator": "GhazzyTV and Garm Z (Icy Veins)",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/corpse-explosion-necromancer-build",
+  "updatedAt": "2026-11-29",
+  "detail": "guide",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": [
+     "necromancer-corpse-explosion",
+     "necromancer-sever",
+     "necromancer-corpse-tendrils",
+     "necromancer-bone-storm",
+     "necromancer-bone-prison",
+     "necromancer-skeleton-warrior"
+    ],
+    "gear": [
+     {
+      "slot": "helm",
+      "requirement": "required",
+      "itemId": "the-undercrown",
+      "sockets": [
+       "rune-igni",
+       "rune-thul"
+      ]
+     },
+     {
+      "slot": "chest",
+      "requirement": "recommended",
+      "aspectId": "aspect-hardened-bones",
+      "sockets": [
+       "rune-nagu",
+       "rune-kry"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "gloves",
+      "requirement": "required",
+      "itemId": "howl-from-below",
+      "affixes": [
+       {
+        "text": "Critical Strike Damage",
+        "source": "temper",
+        "priority": "high"
+       },
+       {
+        "text": "Vulnerable Damage",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "pants",
+      "requirement": "recommended",
+      "itemId": "blood-moon-breeches",
+      "alternatives": [
+       "tibaults-will"
+      ],
+      "sockets": [
+       "grand-topaz"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "boots",
+      "requirement": "recommended",
+      "aspectId": "aspect-hewed-flesh",
+      "affixes": [
+       {
+        "text": "Movement Speed",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "amulet",
+      "requirement": "recommended",
+      "aspectId": "aspect-great-feast",
+      "sockets": [
+       "grand-ruby"
+      ],
+      "affixes": [
+       {
+        "text": "Lucky Hit: Restore Essence",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring1",
+      "requirement": "recommended",
+      "aspectId": "aspect-splintering",
+      "sockets": [
+       "grand-topaz"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Damage",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring2",
+      "requirement": "recommended",
+      "aspectId": "aspect-compound-fracture",
+      "sockets": [
+       "grand-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Damage",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "mainhand",
+      "requirement": "recommended",
+      "aspectId": "aspect-serration",
+      "sockets": [
+       "grand-skull"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Chance",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "offhand",
+      "requirement": "recommended",
+      "itemId": "lidless-wall",
+      "sockets": [
+       "grand-topaz"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Chance",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "charm",
+      "requirement": "optional",
+      "itemId": "hellfire-torch"
+     },
+     {
+      "slot": "charm",
+      "requirement": "recommended",
+      "itemId": "blood-mad-idol"
+     },
+     {
+      "slot": "charm",
+      "requirement": "optional",
+      "itemId": "the-grandfather"
+     },
+     {
+      "slot": "charm",
+      "requirement": "recommended",
+      "itemId": "endurant-faith"
+     },
+     {
+      "slot": "charm",
+      "requirement": "recommended",
+      "itemId": "will-of-rathma"
+     }
+    ],
+    "runes": [
+     [
+      "rune-igni",
+      "rune-thul"
+     ],
+     [
+      "rune-nagu",
+      "rune-kry"
+     ]
+    ],
+    "sets": [
+     {
+      "id": "set-rathmas-waking-touch",
+      "pieces": 5
+     }
+    ],
+    "specialization": "Book of the Dead: Reapers (upgrade 1), Bone Mages (sacrifice), Iron Golem (sacrifice)",
+    "mercenaries": {
+     "primary": {
+      "id": "raheir",
+      "skills": [],
+      "why": "Extra survivability. Varyana is the pick for faster casts."
+     },
+     "alternatives": [
+      "varyana"
+     ]
+    },
+    "notes": [
+     {
+      "section": "How it works",
+      "body": "Let your Reapers make corpses, pull enemies in with [[skill:Corpse Tendrils]] and detonate.",
+      "scope": "shared"
+     },
+     {
+      "section": "Skill rotation",
+      "body": "Cast in this order: [[skill:Skeleton Warrior]], [[skill:Sever]], [[skill:Bone Storm]], [[skill:Corpse Tendrils]], [[skill:Bone Prison]], [[skill:Corpse Explosion]].",
+      "scope": "shared"
+     }
+    ]
+   }
+  ],
+  "pros": [
+   "Very high damage",
+   "Adapts to any content"
+  ],
+  "cons": [
+   "High gear requirements",
+   "Must get close"
+  ]
+ },
+ {
+  "id": "golem-summoner-necromancer-build",
+  "name": "Golem Summoner",
+  "classId": "necromancer",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "A",
+  "speedTier": "B",
+  "activities": [
+   "general"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "Icy Veins",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/golem-summoner-necromancer-build",
+  "updatedAt": null,
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": []
+   }
+  ]
+ },
+ {
+  "id": "mendeln-summoner-necromancer-build",
+  "name": "Naz Mages",
+  "classId": "necromancer",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "A",
+  "speedTier": "A",
+  "activities": [
+   "general",
+   "speed"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": "high",
+  "creator": "GhazzyTV and Garm Z (Icy Veins)",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/mendeln-summoner-necromancer-build",
+  "updatedAt": "2026-11-28",
+  "detail": "guide",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": [
+     "necromancer-skeleton-mage",
+     "necromancer-sever",
+     "necromancer-golem",
+     "necromancer-skeleton-warrior",
+     "necromancer-army-of-the-dead",
+     "necromancer-hemorrhage"
+    ],
+    "gear": [
+     {
+      "slot": "helm",
+      "requirement": "required",
+      "itemId": "the-undercrown",
+      "sockets": [
+       "rune-nagu",
+       "rune-kry"
+      ]
+     },
+     {
+      "slot": "chest",
+      "requirement": "recommended",
+      "aspectId": "aspect-hardened-bones",
+      "sockets": [
+       "rune-igni",
+       "rune-gar"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "gloves",
+      "requirement": "required",
+      "itemId": "the-hand-of-naz",
+      "affixes": [
+       {
+        "text": "Critical Strike Damage",
+        "source": "temper",
+        "priority": "high"
+       },
+       {
+        "text": "Vulnerable Damage",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "pants",
+      "requirement": "recommended",
+      "itemId": "blood-moon-breeches",
+      "alternatives": [
+       "aspect-deaths-defense"
+      ],
+      "sockets": [
+       "grand-topaz"
+      ],
+      "affixes": [
+       {
+        "text": "Maximum Life",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "boots",
+      "requirement": "recommended",
+      "aspectId": "aspect-exploiters",
+      "affixes": [
+       {
+        "text": "Movement Speed",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "amulet",
+      "requirement": "recommended",
+      "aspectId": "aspect-reanimation",
+      "sockets": [
+       "grand-ruby"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Damage",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring1",
+      "requirement": "recommended",
+      "aspectId": "aspect-gloom",
+      "sockets": [
+       "grand-topaz"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Damage",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "ring2",
+      "requirement": "recommended",
+      "aspectId": "aspect-hellbent-commander",
+      "alternatives": [
+       "pact-of-bone"
+      ],
+      "sockets": [
+       "grand-diamond"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Damage",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "mainhand",
+      "requirement": "recommended",
+      "itemId": "bloodless-scream",
+      "alternatives": [
+       "aspect-reanimation"
+      ],
+      "sockets": [
+       "grand-amethyst"
+      ],
+      "affixes": [
+       {
+        "text": "Critical Strike Chance",
+        "source": "temper",
+        "priority": "high"
+       }
+      ]
+     },
+     {
+      "slot": "charm",
+      "requirement": "optional",
+      "itemId": "hellfire-torch"
+     },
+     {
+      "slot": "charm",
+      "requirement": "recommended",
+      "itemId": "blood-mad-idol"
+     },
+     {
+      "slot": "charm",
+      "requirement": "optional",
+      "itemId": "the-grandfather"
+     },
+     {
+      "slot": "charm",
+      "requirement": "recommended",
+      "itemId": "endurant-faith"
+     },
+     {
+      "slot": "charm",
+      "requirement": "recommended",
+      "itemId": "will-of-rathma"
+     },
+     {
+      "slot": "seal",
+      "requirement": "optional",
+      "itemId": "seal-of-the-diamond-mind",
+      "alternatives": [
+       "annihilus"
+      ]
+     }
+    ],
+    "runes": [
+     [
+      "rune-nagu",
+      "rune-kry"
+     ],
+     [
+      "rune-igni",
+      "rune-gar"
+     ]
+    ],
+    "sets": [
+     {
+      "id": "set-rathmas-waking-touch",
+      "pieces": 5
+     }
+    ],
+    "specialization": "Book of the Dead: Reapers (sacrifice), Shadow Mages (upgrade 1), Iron Golem (sacrifice)",
+    "mercenaries": {
+     "primary": {
+      "id": "varyana",
+      "skills": []
+     },
+     "alternatives": []
+    },
+    "notes": [
+     {
+      "section": "How it works",
+      "body": "Your mages deal the damage. Keep them alive, point them at Elites and stay out of reach.",
+      "scope": "shared"
+     }
+    ]
+   }
+  ],
+  "pros": [
+   "Exceptional damage",
+   "Fight from off-screen"
+  ],
+  "cons": [
+   "Minions get stuck on objects",
+   "Focus fire is on a cooldown"
+  ]
+ },
+ {
+  "id": "army-of-the-dead-necromancer-build",
+  "name": "Army of the Dead",
+  "classId": "necromancer",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "B",
+  "speedTier": "B",
+  "activities": [
+   "general"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "Icy Veins",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/army-of-the-dead-necromancer-build",
+  "updatedAt": null,
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": []
+   }
+  ]
+ },
+ {
+  "id": "whirlwind-barbarian-leveling-build",
+  "name": "Whirlwind Leveling",
+  "classId": "barbarian",
+  "season": 16,
+  "phase": "leveling",
+  "tier": "S",
+  "speedTier": null,
+  "activities": [
+   "leveling"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": "low",
+  "creator": "Mathris (Icy Veins)",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/whirlwind-barbarian-leveling-build",
+  "updatedAt": "2026-11-28",
+  "detail": "guide",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": [
+     "barbarian-whirlwind",
+     "barbarian-lunging-strike",
+     "barbarian-wrath-of-the-berserker",
+     "barbarian-challenging-shout",
+     "barbarian-rallying-cry",
+     "barbarian-war-cry"
+    ],
+    "gear": [
+     {
+      "slot": "helm",
+      "requirement": "recommended",
+      "aspectId": "aspect-heavenly-strength"
+     },
+     {
+      "slot": "chest",
+      "requirement": "recommended",
+      "aspectId": "aspect-might"
+     },
+     {
+      "slot": "gloves",
+      "requirement": "recommended",
+      "aspectId": "aspect-crushing"
+     },
+     {
+      "slot": "pants",
+      "requirement": "recommended",
+      "aspectId": "aspect-battle-mad"
+     },
+     {
+      "slot": "boots",
+      "requirement": "recommended",
+      "aspectId": "aspect-wildbolt"
+     },
+     {
+      "slot": "amulet",
+      "requirement": "recommended",
+      "aspectId": "aspect-anger-management"
+     },
+     {
+      "slot": "ring1",
+      "requirement": "recommended",
+      "aspectId": "aspect-berserk-fury"
+     },
+     {
+      "slot": "ring2",
+      "requirement": "recommended",
+      "aspectId": "aspect-vocalized-empowerment"
+     },
+     {
+      "slot": "bludgeon",
+      "requirement": "recommended",
+      "aspectId": "aspect-channeling"
+     },
+     {
+      "slot": "slashing",
+      "requirement": "recommended",
+      "aspectId": "aspect-vehement-brawlers"
+     },
+     {
+      "slot": "dual1",
+      "requirement": "recommended",
+      "aspectId": "aspect-edgemasters"
+     },
+     {
+      "slot": "dual2",
+      "requirement": "recommended",
+      "aspectId": "aspect-elemental-fate"
+     }
+    ],
+    "runes": [],
+    "sets": [],
+    "mercenaries": {
+     "primary": {
+      "id": "raheir",
+      "skills": []
+     },
+     "reinforcement": {
+      "id": "varyana"
+     },
+     "alternatives": []
+    },
+    "notes": [
+     {
+      "section": "How it works",
+      "body": "Generate Fury with [[skill:Lunging Strike]] and spend it all on [[skill:Whirlwind]].",
+      "scope": "shared"
+     }
+    ]
+   }
+  ],
+  "pros": [
+   "Mobile",
+   "High Berserking uptime"
+  ],
+  "cons": [
+   "Arsenal unlocks at level 15"
+  ]
+ },
+ {
+  "id": "hammer-of-the-ancients-barbarian-leveling-build",
+  "name": "Hammer of the Ancients Leveling",
+  "classId": "barbarian",
+  "season": 16,
+  "phase": "leveling",
+  "tier": "S",
+  "speedTier": null,
+  "activities": [
+   "leveling"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "Icy Veins",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/hammer-of-the-ancients-barbarian-leveling-build",
+  "updatedAt": "2026-11-29",
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": []
+   }
+  ]
+ },
+ {
+  "id": "blessed-hammer-paladin-leveling-build",
+  "name": "Blessed Hammer Leveling",
+  "classId": "paladin",
+  "season": 16,
+  "phase": "leveling",
+  "tier": "S",
+  "speedTier": null,
+  "activities": [
+   "leveling"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "Icy Veins",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/blessed-hammer-paladin-leveling-build",
+  "updatedAt": "2026-11-29",
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": []
+   }
+  ]
+ },
+ {
+  "id": "dance-of-knives-rogue-leveling-build",
+  "name": "Dance of Knives Leveling",
+  "classId": "rogue",
+  "season": 16,
+  "phase": "leveling",
+  "tier": "S",
+  "speedTier": null,
+  "activities": [
+   "leveling"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": "low",
+  "creator": "Lexyu (Icy Veins)",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/dance-of-knives-rogue-leveling-build",
+  "updatedAt": "2026-12-01",
+  "detail": "guide",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": [
+     "rogue-blade-shift",
+     "rogue-dance-of-knives",
+     "rogue-dark-shroud",
+     "rogue-shadow-imbuement",
+     "rogue-concealment",
+     "rogue-shadow-clone"
+    ],
+    "gear": [
+     {
+      "slot": "dual1",
+      "requirement": "recommended",
+      "aspectId": "aspect-imitated-imbuement"
+     },
+     {
+      "slot": "ring1",
+      "requirement": "recommended",
+      "aspectId": "aspect-channeling"
+     },
+     {
+      "slot": "dual2",
+      "requirement": "recommended",
+      "aspectId": "aspect-encircling-blades"
+     },
+     {
+      "slot": "amulet",
+      "requirement": "recommended",
+      "aspectId": "aspect-edgemasters"
+     },
+     {
+      "slot": "gloves",
+      "requirement": "recommended",
+      "aspectId": "aspect-breakneck-bandits"
+     }
+    ],
+    "runes": [],
+    "sets": [],
+    "mercenaries": {
+     "primary": {
+      "id": "raheir",
+      "skills": [
+       "ground-slam",
+       "raheirs-aegis",
+       "bastion",
+       "inspiration"
+      ]
+     },
+     "reinforcement": {
+      "id": "varyana",
+      "skill": "bloodthirst",
+      "trigger": "When you cast any skill in combat"
+     },
+     "alternatives": []
+    },
+    "notes": [
+     {
+      "section": "How it works",
+      "body": "Hold [[skill:Dance of Knives]] and keep moving. Leveling gives 69 points, plus 14 from Renown or Seasonal Ranks.",
+      "scope": "shared"
+     }
+    ]
+   }
+  ],
+  "pros": [
+   "High mobility",
+   "Auto-aiming knives",
+   "Simple to play"
+  ],
+  "cons": []
+ },
+ {
+  "id": "quill-volley-spiritborn-leveling-build",
+  "name": "Quill Volley Leveling",
+  "classId": "spiritborn",
+  "season": 16,
+  "phase": "leveling",
+  "tier": "S",
+  "speedTier": null,
+  "activities": [
+   "leveling"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "Icy Veins",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/quill-volley-spiritborn-leveling-build",
+  "updatedAt": "2026-11-29",
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": []
+   }
+  ]
+ },
+ {
+  "id": "payback-spiritborn-leveling-build",
+  "name": "Payback Leveling",
+  "classId": "spiritborn",
+  "season": 16,
+  "phase": "leveling",
+  "tier": "S",
+  "speedTier": null,
+  "activities": [
+   "leveling"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "Icy Veins",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/payback-spiritborn-leveling-build",
+  "updatedAt": "2026-11-29",
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": []
+   }
+  ]
+ },
+ {
+  "id": "charged-bolts-sorcerer-leveling-build",
+  "name": "Charged Bolts Leveling",
+  "classId": "sorcerer",
+  "season": 16,
+  "phase": "leveling",
+  "tier": "S",
+  "speedTier": null,
+  "activities": [
+   "leveling"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "Icy Veins",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/charged-bolts-sorcerer-leveling-build",
+  "updatedAt": "2026-11-29",
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": []
+   }
+  ]
+ },
+ {
+  "id": "demon-summoner-warlock-leveling-build",
+  "name": "Demon Summoner Leveling",
+  "classId": "warlock",
+  "season": 16,
+  "phase": "leveling",
+  "tier": "S",
+  "speedTier": null,
+  "activities": [
+   "leveling"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "Icy Veins",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/demon-summoner-warlock-leveling-build",
+  "updatedAt": "2026-11-29",
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": []
+   }
+  ]
+ },
+ {
+  "id": "lightning-storm-druid-leveling-build",
+  "name": "Lightning Storm Leveling",
+  "classId": "druid",
+  "season": 16,
+  "phase": "leveling",
+  "tier": "S",
+  "speedTier": null,
+  "activities": [
+   "leveling"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "Icy Veins",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/lightning-storm-druid-leveling-build",
+  "updatedAt": "2026-11-29",
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": []
+   }
+  ]
+ },
+ {
+  "id": "abyss-rampage-warlock-leveling-build",
+  "name": "Abyss Rampage Leveling",
+  "classId": "warlock",
+  "season": 16,
+  "phase": "leveling",
+  "tier": "S",
+  "speedTier": null,
+  "activities": [
+   "leveling"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "Icy Veins",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/abyss-rampage-warlock-leveling-build",
+  "updatedAt": "2026-11-29",
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": []
+   }
+  ]
+ },
+ {
+  "id": "summoner-necromancer-leveling-build",
+  "name": "Summoner Leveling",
+  "classId": "necromancer",
+  "season": 16,
+  "phase": "leveling",
+  "tier": "S",
+  "speedTier": null,
+  "activities": [
+   "leveling"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "Icy Veins",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/summoner-necromancer-leveling-build",
+  "updatedAt": "2026-11-29",
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": []
+   }
+  ]
+ },
+ {
+  "id": "double-swing-barbarian-leveling-build",
+  "name": "Double Swing Leveling",
+  "classId": "barbarian",
+  "season": 16,
+  "phase": "leveling",
+  "tier": "A",
+  "speedTier": null,
+  "activities": [
+   "leveling"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "Icy Veins",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/double-swing-barbarian-leveling-build",
+  "updatedAt": "2026-11-29",
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": []
+   }
+  ]
+ },
+ {
+  "id": "zeal-paladin-leveling-build",
+  "name": "Zeal Leveling",
+  "classId": "paladin",
+  "season": 16,
+  "phase": "leveling",
+  "tier": "A",
+  "speedTier": null,
+  "activities": [
+   "leveling"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "Icy Veins",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/zeal-paladin-leveling-build",
+  "updatedAt": "2026-11-29",
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": []
+   }
+  ]
+ },
+ {
+  "id": "divine-lance-paladin-leveling-build",
+  "name": "Divine Lance Leveling",
+  "classId": "paladin",
+  "season": 16,
+  "phase": "leveling",
+  "tier": "A",
+  "speedTier": null,
+  "activities": [
+   "leveling"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "Icy Veins",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/divine-lance-paladin-leveling-build",
+  "updatedAt": "2026-11-29",
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": []
+   }
+  ]
+ },
+ {
+  "id": "pulverize-druid-leveling-build",
+  "name": "Pulverize Leveling",
+  "classId": "druid",
+  "season": 16,
+  "phase": "leveling",
+  "tier": "A",
+  "speedTier": null,
+  "activities": [
+   "leveling"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "Icy Veins",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/pulverize-druid-leveling-build",
+  "updatedAt": "2026-11-29",
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": []
+   }
+  ]
+ },
+ {
+  "id": "shred-druid-leveling-build",
+  "name": "Shred Leveling",
+  "classId": "druid",
+  "season": 16,
+  "phase": "leveling",
+  "tier": "A",
+  "speedTier": null,
+  "activities": [
+   "leveling"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "Icy Veins",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/shred-druid-leveling-build",
+  "updatedAt": "2026-11-29",
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": []
+   }
+  ]
+ },
+ {
+  "id": "companion-druid-leveling-build",
+  "name": "Companion Leveling",
+  "classId": "druid",
+  "season": 16,
+  "phase": "leveling",
+  "tier": "A",
+  "speedTier": null,
+  "activities": [
+   "leveling"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "Icy Veins",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/companion-druid-leveling-build",
+  "updatedAt": "2026-11-29",
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": []
+   }
+  ]
+ },
+ {
+  "id": "rapid-fire-rogue-leveling-build",
+  "name": "Rapid Fire Leveling",
+  "classId": "rogue",
+  "season": 16,
+  "phase": "leveling",
+  "tier": "A",
+  "speedTier": null,
+  "activities": [
+   "leveling"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "Icy Veins",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/rapid-fire-rogue-leveling-build",
+  "updatedAt": "2026-11-29",
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": []
+   }
+  ]
+ },
+ {
+  "id": "fireball-sorcerer-leveling-build",
+  "name": "Fireball Leveling",
+  "classId": "sorcerer",
+  "season": 16,
+  "phase": "leveling",
+  "tier": "A",
+  "speedTier": null,
+  "activities": [
+   "leveling"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "Icy Veins",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/fireball-sorcerer-leveling-build",
+  "updatedAt": "2026-11-29",
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": []
+   }
+  ]
+ },
+ {
+  "id": "blizzard-sorcerer-leveling-build",
+  "name": "Blizzard Leveling",
+  "classId": "sorcerer",
+  "season": 16,
+  "phase": "leveling",
+  "tier": "A",
+  "speedTier": null,
+  "activities": [
+   "leveling"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "Icy Veins",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/blizzard-sorcerer-leveling-build",
+  "updatedAt": "2026-11-29",
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": []
+   }
+  ]
+ },
+ {
+  "id": "hellfire-abodian-warlock-leveling-build",
+  "name": "Hellfire Abodian Leveling",
+  "classId": "warlock",
+  "season": 16,
+  "phase": "leveling",
+  "tier": "A",
+  "speedTier": null,
+  "activities": [
+   "leveling"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "Icy Veins",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/hellfire-abodian-warlock-leveling-build",
+  "updatedAt": "2026-11-29",
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": []
+   }
+  ]
+ },
+ {
+  "id": "blessed-shield-paladin-leveling-build",
+  "name": "Blessed Shield Leveling",
+  "classId": "paladin",
+  "season": 16,
+  "phase": "leveling",
+  "tier": "A",
+  "speedTier": null,
+  "activities": [
+   "leveling"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "Icy Veins",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/blessed-shield-paladin-leveling-build",
+  "updatedAt": "2026-11-29",
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": []
+   }
+  ]
+ },
+ {
+  "id": "flurry-rogue-leveling-build",
+  "name": "Flurry Leveling",
+  "classId": "rogue",
+  "season": 16,
+  "phase": "leveling",
+  "tier": "B",
+  "speedTier": null,
+  "activities": [
+   "leveling"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "Icy Veins",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/flurry-rogue-leveling-build",
+  "updatedAt": "2026-11-29",
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": []
+   }
+  ]
+ },
+ {
+  "id": "blood-lance-necromancer-leveling",
+  "name": "Blood Lance Leveling",
+  "classId": "necromancer",
+  "season": 16,
+  "phase": "leveling",
+  "tier": "B",
+  "speedTier": null,
+  "activities": [
+   "leveling"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "Icy Veins",
+  "sourceId": "icy-veins",
+  "sourceUrl": "https://www.icy-veins.com/d4/guides/blood-lance-necromancer-leveling",
+  "updatedAt": "2026-11-29",
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": []
+   }
+  ]
+ },
+ {
+  "id": "ball-lightning-sorcerer-endgame",
+  "name": "Ball Lightning",
+  "classId": "sorcerer",
+  "season": 16,
+  "phase": "endgame",
+  "tier": null,
+  "speedTier": null,
+  "activities": [
+   "push",
+   "boss"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "D4Builds",
+  "sourceId": "d4builds",
+  "sourceUrl": "https://d4builds.gg/builds/ball-lightning-sorcerer-endgame/",
+  "updatedAt": null,
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": [
+     "sorcerer-unstable-currents",
+     "sorcerer-flame-shield",
+     "sorcerer-ice-armor",
+     "sorcerer-lightning-spear",
+     "sorcerer-teleport",
+     "sorcerer-ball-lightning"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "blessed-shield-paladin-endgame",
+  "name": "Blessed Shield",
+  "classId": "paladin",
+  "season": 16,
+  "phase": "endgame",
+  "tier": null,
+  "speedTier": null,
+  "activities": [
+   "push",
+   "boss"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "D4Builds",
+  "sourceId": "d4builds",
+  "sourceUrl": "https://d4builds.gg/builds/blessed-shield-paladin-endgame/",
+  "updatedAt": null,
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": [
+     "paladin-blessed-shield",
+     "paladin-fanaticism-aura",
+     "paladin-defiance-aura",
+     "paladin-clash",
+     "paladin-aegis",
+     "paladin-arbiter-of-justice"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "evade-spiritborn-endgame",
+  "name": "Evade",
+  "classId": "spiritborn",
+  "season": 16,
+  "phase": "endgame",
+  "tier": null,
+  "speedTier": null,
+  "activities": [
+   "push"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "D4Builds",
+  "sourceId": "d4builds",
+  "sourceUrl": "https://d4builds.gg/builds/evade-spiritborn-endgame/",
+  "updatedAt": null,
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": [
+     "spiritborn-the-seeker",
+     "spiritborn-toxic-skin",
+     "spiritborn-ravager",
+     "spiritborn-armored-hide",
+     "spiritborn-scourge",
+     "spiritborn-rushing-claw"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "flay-barbarian-endgame",
+  "name": "Flay",
+  "classId": "barbarian",
+  "season": 16,
+  "phase": "endgame",
+  "tier": null,
+  "speedTier": null,
+  "activities": [
+   "push"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "D4Builds",
+  "sourceId": "d4builds",
+  "sourceUrl": "https://d4builds.gg/builds/flay-barbarian-endgame/",
+  "updatedAt": null,
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": [
+     "barbarian-flay",
+     "barbarian-war-cry",
+     "barbarian-challenging-shout",
+     "barbarian-rallying-cry",
+     "barbarian-wrath-of-the-berserker",
+     "barbarian-steel-grasp"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "leap-trample-druid-endgame",
+  "name": "Leap Trample",
+  "classId": "druid",
+  "season": 16,
+  "phase": "endgame",
+  "tier": null,
+  "speedTier": null,
+  "activities": [
+   "push"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "D4Builds",
+  "sourceId": "d4builds",
+  "sourceUrl": "https://d4builds.gg/builds/leap-trample-druid-endgame/",
+  "updatedAt": null,
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": [
+     "druid-trample",
+     "druid-cyclone-armor",
+     "druid-debilitating-roar",
+     "druid-grizzly-rage",
+     "druid-lightning-storm",
+     "druid-hurricane"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "meteor-sorcerer-endgame",
+  "name": "Meteor",
+  "classId": "sorcerer",
+  "season": 16,
+  "phase": "endgame",
+  "tier": null,
+  "speedTier": null,
+  "activities": [
+   "push",
+   "boss"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "D4Builds",
+  "sourceId": "d4builds",
+  "sourceUrl": "https://d4builds.gg/builds/meteor-sorcerer-endgame/",
+  "updatedAt": null,
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": [
+     "sorcerer-meteor",
+     "sorcerer-ice-armor",
+     "sorcerer-flame-shield",
+     "sorcerer-inferno",
+     "sorcerer-frost-nova",
+     "sorcerer-teleport"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "minion-necromancer-endgame",
+  "name": "Minion",
+  "classId": "necromancer",
+  "season": 16,
+  "phase": "endgame",
+  "tier": null,
+  "speedTier": null,
+  "activities": [
+   "push"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "D4Builds",
+  "sourceId": "d4builds",
+  "sourceUrl": "https://d4builds.gg/builds/minion-necromancer-endgame/",
+  "updatedAt": null,
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": [
+     "necromancer-golem",
+     "necromancer-army-of-the-dead",
+     "necromancer-blood-mist",
+     "necromancer-corpse-tendrils",
+     "necromancer-skeleton-warrior",
+     "necromancer-skeleton-mage"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "stinger-spiritborn-endgame",
+  "name": "Stinger",
+  "classId": "spiritborn",
+  "season": 16,
+  "phase": "endgame",
+  "tier": null,
+  "speedTier": null,
+  "activities": [
+   "push"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "D4Builds",
+  "sourceId": "d4builds",
+  "sourceUrl": "https://d4builds.gg/builds/stinger-spiritborn-endgame/",
+  "updatedAt": null,
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": [
+     "spiritborn-stinger",
+     "spiritborn-counterattack",
+     "spiritborn-ravager",
+     "spiritborn-the-protector",
+     "spiritborn-scourge",
+     "spiritborn-thunderspike"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "umbral-chains-warlock-endgame",
+  "name": "Umbral Chains",
+  "classId": "warlock",
+  "season": 16,
+  "phase": "endgame",
+  "tier": null,
+  "speedTier": null,
+  "activities": [
+   "push"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "D4Builds",
+  "sourceId": "d4builds",
+  "sourceUrl": "https://d4builds.gg/builds/umbral-chains-warlock-endgame/",
+  "updatedAt": null,
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": [
+     "warlock-sigil-of-subversion",
+     "warlock-sigil-of-summons",
+     "warlock-tortured-wretch",
+     "warlock-command-valloch",
+     "warlock-umbral-chains",
+     "warlock-metamorphosis"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rain-of-arrows-rogue-endgame",
+  "name": "Rain of Arrows",
+  "classId": "rogue",
+  "season": 16,
+  "phase": "endgame",
+  "tier": null,
+  "speedTier": null,
+  "activities": [
+   "push"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": null,
+  "creator": "D4Builds",
+  "sourceId": "d4builds",
+  "sourceUrl": "https://d4builds.gg/builds/rain-of-arrows-rogue-endgame/",
+  "updatedAt": null,
+  "detail": "metadata",
+  "variants": [
+   {
+    "id": "standard",
+    "name": "Standard",
+    "skills": [
+     "rogue-rain-of-arrows",
+     "rogue-puncture",
+     "rogue-concealment",
+     "rogue-dark-shroud",
+     "rogue-cold-imbuement",
+     "rogue-barrage"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "flurry-rogue-endgame",
+  "name": "Dance of Knives Spin2Win Poison",
+  "classId": "rogue",
+  "season": 16,
+  "phase": "endgame",
+  "tier": null,
+  "speedTier": null,
+  "activities": [
+   "speed",
+   "push"
+  ],
+  "beginner": null,
+  "hardcore": null,
+  "gearNeed": "high",
+  "creator": "Rob2628",
+  "sourceId": "d4builds",
+  "sourceUrl": "https://d4builds.gg/builds/flurry-rogue-endgame/",
+  "updatedAt": "2026-12-13",
+  "detail": "guide",
+  "variants": [
+   {
+    "id": "speed-nameless",
+    "name": "Speed Nameless (Paragon 300)",
+    "skills": [
+     "rogue-flurry",
+     "rogue-dark-shroud",
+     "rogue-concealment",
+     "rogue-shadow-clone",
+     "rogue-poison-imbuement",
+     "rogue-dance-of-knives"
+    ],
+    "gear": [
+     {
+      "slot": "helm",
+      "requirement": "required",
+      "itemId": "cowl-of-the-nameless",
+      "sockets": [
+       "horadric-emerald",
+       "horadric-emerald"
+      ],
+      "affixes": [
+       {
+        "text": "Dexterity",
+        "priority": "high",
+        "source": "affix",
+        "greater": true
+       },
+       {
+        "text": "Ranks to Imbuement Skills",
+        "priority": "mandatory",
+        "source": "affix",
+        "greater": true
+       },
+       {
+        "text": "Maximum Life",
+        "priority": "high",
+        "source": "affix"
+       },
+       {
+        "text": "Cooldown Reduction",
+        "priority": "high",
+        "source": "affix"
+       },
+       {
+        "text": "Maximum Life",
+        "priority": "high",
+        "source": "temper"
+       }
+      ]
+     },
+     {
+      "slot": "chest",
+      "requirement": "recommended",
+      "aspectId": "aspect-debilitating-toxins",
+      "sockets": [
+       "rune-cir",
+       "rune-vex"
+      ],
+      "affixes": [
+       {
+        "text": "Dexterity",
+        "priority": "high",
+        "source": "affix",
+        "greater": true
+       },
+       {
+        "text": "Maximum Life",
+        "priority": "high",
+        "source": "affix"
+       },
+       {
+        "text": "Armor",
+        "priority": "high",
+        "source": "affix"
+       },
+       {
+        "text": "Resistance to All Elements",
+        "priority": "high",
+        "source": "affix"
+       },
+       {
+        "text": "Maximum Life",
+        "priority": "mandatory",
+        "source": "temper",
+        "greater": true
+       },
+       {
+        "text": "Spellbound Steel: Poison Damage",
+        "priority": "high",
+        "source": "horadric"
+       }
+      ]
+     },
+     {
+      "slot": "gloves",
+      "requirement": "required",
+      "itemId": "fist-of-the-iron-rose",
+      "affixes": [
+       {
+        "text": "Dexterity",
+        "priority": "high",
+        "source": "affix"
+       },
+       {
+        "text": "All Damage Multiplier",
+        "priority": "high",
+        "source": "affix"
+       },
+       {
+        "text": "Damage Over Time Multiplier",
+        "priority": "high",
+        "source": "affix",
+        "greater": true
+       },
+       {
+        "text": "Vulnerable Damage Multiplier",
+        "priority": "mandatory",
+        "source": "affix",
+        "greater": true
+       },
+       {
+        "text": "Damage Over Time",
+        "priority": "high",
+        "source": "temper",
+        "greater": true
+       }
+      ]
+     },
+     {
+      "slot": "pants",
+      "requirement": "recommended",
+      "aspectId": "aspect-disobedience",
+      "sockets": [
+       "rune-yax",
+       "rune-kry"
+      ],
+      "affixes": [
+       {
+        "text": "Dexterity",
+        "priority": "high",
+        "source": "affix"
+       },
+       {
+        "text": "Armor",
+        "priority": "high",
+        "source": "affix"
+       },
+       {
+        "text": "Maximum Life",
+        "priority": "high",
+        "source": "affix",
+        "greater": true
+       },
+       {
+        "text": "Resistance to All Elements",
+        "priority": "high",
+        "source": "affix"
+       },
+       {
+        "text": "Maximum Life",
+        "priority": "mandatory",
+        "source": "temper"
+       },
+       {
+        "text": "Spellbound Steel: Resistance to All Elements",
+        "priority": "high",
+        "source": "horadric"
+       }
+      ]
+     },
+     {
+      "slot": "boots",
+      "requirement": "recommended",
+      "aspectId": "aspect-siphoning-strikes",
+      "affixes": [
+       {
+        "text": "Dexterity",
+        "priority": "high",
+        "source": "affix"
+       },
+       {
+        "text": "Movement Speed",
+        "priority": "high",
+        "source": "affix",
+        "greater": true
+       },
+       {
+        "text": "Maximum Life",
+        "priority": "high",
+        "source": "affix"
+       },
+       {
+        "text": "Resistance to All Elements",
+        "priority": "high",
+        "source": "affix"
+       },
+       {
+        "text": "Movement Speed",
+        "priority": "mandatory",
+        "source": "temper",
+        "greater": true
+       },
+       {
+        "text": "Spellbound Steel: Poison Damage",
+        "priority": "high",
+        "source": "horadric"
+       }
+      ]
+     },
+     {
+      "slot": "amulet",
+      "requirement": "recommended",
+      "aspectId": "aspect-crushing",
+      "sockets": [
+       "horadric-ruby"
+      ],
+      "affixes": [
+       {
+        "text": "All Skills",
+        "priority": "high",
+        "source": "affix",
+        "greater": true
+       },
+       {
+        "text": "Vulnerable Damage Multiplier",
+        "priority": "mandatory",
+        "source": "affix",
+        "greater": true
+       },
+       {
+        "text": "All Damage Multiplier",
+        "priority": "high",
+        "source": "affix"
+       },
+       {
+        "text": "Damage Over Time Multiplier",
+        "priority": "high",
+        "source": "affix"
+       },
+       {
+        "text": "Movement Speed",
+        "priority": "high",
+        "source": "temper",
+        "greater": true
+       },
+       {
+        "text": "Earthstriker's Aspect",
+        "priority": "high",
+        "source": "transfigure"
+       },
+       {
+        "text": "+1 Set Count to Legacy of the Sightless",
+        "priority": "high",
+        "source": "horadric"
+       }
+      ]
+     },
+     {
+      "slot": "ring1",
+      "requirement": "recommended",
+      "aspectId": "aspect-malice",
+      "sockets": [
+       "horadric-topaz"
+      ],
+      "affixes": []
+     },
+     {
+      "slot": "ring2",
+      "requirement": "recommended",
+      "aspectId": "aspect-imitated-imbuement",
+      "sockets": [
+       "horadric-skull"
+      ],
+      "affixes": []
+     },
+     {
+      "slot": "ranged",
+      "requirement": "recommended",
+      "aspectId": "aspect-writhing",
+      "sockets": [
+       "horadric-emerald",
+       "horadric-emerald"
+      ],
+      "affixes": []
+     },
+     {
+      "slot": "dual1",
+      "requirement": "required",
+      "itemId": "ashearas-khanjar",
+      "sockets": [
+       "horadric-emerald"
+      ],
+      "affixes": []
+     },
+     {
+      "slot": "dual2",
+      "requirement": "required",
+      "itemId": "etnas-lost-dagger",
+      "sockets": [
+       "horadric-emerald"
+      ],
+      "affixes": []
+     }
+    ],
+    "runes": [
+     [
+      "rune-cir",
+      "rune-vex"
+     ],
+     [
+      "rune-yax",
+      "rune-kry"
+     ]
+    ],
+    "sets": [
+     {
+      "id": "set-spellbound-steel",
+      "pieces": 5
+     },
+     {
+      "id": "set-legacy-of-the-sightless",
+      "pieces": 5
+     }
+    ],
+    "notes": [
+     {
+      "section": "About this variant",
+      "body": "Gear facts for this variant were transcribed by hand from a screenshot of the original guide. Rings, ranged and dagger affixes were not visible. Skill tree, Paragon and written notes have not been imported.",
+      "scope": "variant"
+     }
+    ]
+   },
+   {
+    "id": "starter",
+    "name": "Starter (Paragon 200)",
+    "imported": false
+   },
+   {
+    "id": "lucion",
+    "name": "Lucion (Paragon 300)",
+    "imported": false
+   },
+   {
+    "id": "spin-teleport",
+    "name": "Spin Teleport",
+    "imported": false
+   },
+   {
+    "id": "psn-shadow",
+    "name": "PSN & Shadow DPS 150+",
+    "imported": false
+   }
+  ]
+ }
+]

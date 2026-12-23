@@ -1,0 +1,626 @@
+[
+  {
+    "entity": "item",
+    "entityId": "hooves-of-the-mountain-god",
+    "patchId": "3.3.0",
+    "change": "buff",
+    "detail": "Works with Frenzy – Throwing; Fury drain much lower",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "kilt-of-blackwing",
+    "patchId": "3.3.0",
+    "change": "buff",
+    "detail": "Higher chance of an Unkindness",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "gospel-of-the-devotee",
+    "patchId": "3.3.0",
+    "change": "buff",
+    "detail": "30–40% → 40–50%",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "cruors-embrace",
+    "patchId": "3.3.0",
+    "change": "buff",
+    "detail": "80–100% → 120–140%",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "deathless-visage",
+    "patchId": "3.3.0",
+    "change": "buff",
+    "detail": "60–70% → 80–100%",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "mutilator-plate",
+    "patchId": "3.3.0",
+    "change": "buff",
+    "detail": "80–90% → 100–120%",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "red-sermon",
+    "patchId": "3.3.0",
+    "change": "buff",
+    "detail": "100–120% → 140–160%",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "wreath-of-auric-laurel",
+    "patchId": "3.3.0",
+    "change": "buff",
+    "detail": "45–55% → 60–70%",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "orphan-maker",
+    "patchId": "3.3.0",
+    "change": "buff",
+    "detail": "80–100% → 150–180%",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "skyhunter",
+    "patchId": "3.3.0",
+    "change": "buff",
+    "detail": "80–100% → 135–175%",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "molten-band",
+    "patchId": "3.3.0",
+    "change": "buff",
+    "detail": "4 → 8 seconds",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "strike-of-stormhorn",
+    "patchId": "3.3.0",
+    "change": "buff",
+    "detail": "40–60% → 75–100%",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "raiment-of-the-sea",
+    "patchId": "3.3.0",
+    "change": "buff",
+    "detail": "Adds 20–25% damage reduction in a blizzard and for 8 seconds after",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "fractured-winterglass",
+    "patchId": "3.3.0",
+    "change": "buff",
+    "detail": "Triggers throughout Incinerate's channel",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "band-of-first-breath",
+    "patchId": "3.3.0",
+    "change": "buff",
+    "detail": "50–60% → 60–70%",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "peacemongers-signet",
+    "patchId": "3.3.0",
+    "change": "buff",
+    "detail": "Damage 15–20% → 30–40%, Armor 60–80% → 80–100%",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "protection-of-the-prime",
+    "patchId": "3.3.0",
+    "change": "buff",
+    "detail": "2 second grace period after moving",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "sunstained-war-crozier",
+    "patchId": "3.3.0",
+    "change": "buff",
+    "detail": "Potency Skill gains 1 extra Charge",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "rictus-of-terror",
+    "patchId": "3.3.0",
+    "change": "buff",
+    "detail": "100–120% → 180–220%",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "the-fecund-seal",
+    "patchId": "3.3.0",
+    "change": "buff",
+    "detail": "2 → 3",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "seed-of-horazon",
+    "patchId": "3.3.0",
+    "change": "buff",
+    "detail": "0.6–0.75 → 0.75–0.8",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "thundergods-blessing",
+    "patchId": "3.3.0",
+    "change": "buff",
+    "detail": "250–300% → 300–350%",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "sundered-night",
+    "patchId": "3.3.0",
+    "change": "nerf",
+    "detail": "160–200% → 140–180%",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "harmony-of-ebewaka",
+    "patchId": "3.3.0",
+    "change": "nerf",
+    "detail": "25–30% → 20–25%",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "the-eightfold-idol",
+    "patchId": "3.3.0",
+    "change": "nerf",
+    "detail": "60–80% → 55–75%",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "hands-of-the-worldbreaker",
+    "patchId": "3.3.0",
+    "change": "nerf",
+    "detail": "290–350% → 250–300%",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "infernal-homunculus",
+    "patchId": "3.3.0",
+    "change": "nerf",
+    "detail": "80–110% → 75–100%",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "molochs-beating-flame",
+    "patchId": "3.3.0",
+    "change": "nerf",
+    "detail": "20–30% → 15–20%",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "banished-lords-talisman",
+    "patchId": "3.3.0",
+    "change": "nerf",
+    "detail": "130–150% → 80–100%",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "temerity",
+    "patchId": "3.3.0",
+    "change": "nerf",
+    "detail": "8 → 4 seconds",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "insatiable-fury",
+    "patchId": "3.3.0",
+    "change": "buff",
+    "detail": "Trample casts can chain; window 2 → 5 seconds",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "dolmen-stone",
+    "patchId": "3.3.0",
+    "change": "rework",
+    "detail": "Boulder becomes a Core Skill and costs 30 Spirit",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "storms-companion",
+    "patchId": "3.3.0",
+    "change": "rework",
+    "detail": "No longer adds the Nature Magic tag; Companion Skills now have it",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "ifehs-dire-totem",
+    "patchId": "3.3.0",
+    "change": "rework",
+    "detail": "Poison Damage affix replaced with All Damage",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "earthbreaker",
+    "patchId": "3.3.0",
+    "change": "buff",
+    "detail": "Landslide's Tectonic Spikes gain Nature Magic and Earth tags",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "the-mortacrux",
+    "patchId": "3.3.0",
+    "change": "rework",
+    "detail": "New effect: every 8 Corpses empower your next Core Skill",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "blood-moon-breeches",
+    "patchId": "3.3.0",
+    "change": "rework",
+    "detail": "New curse effect and affix",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "arcadia",
+    "patchId": "3.3.0",
+    "change": "rework",
+    "detail": "New Rally effect: Fortify converts to Barrier, damage reduction added",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "march-of-the-stalwart-soul",
+    "patchId": "3.3.0",
+    "change": "rework",
+    "detail": "Advance deals more damage and cleaves; 3 Skill Ranks removed",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "assassins-stride",
+    "patchId": "3.3.0",
+    "change": "rework",
+    "detail": "Shadow Imbuement bonus no longer tied to Mobility Skills",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "pitfighters-gull",
+    "patchId": "3.3.0",
+    "change": "rework",
+    "detail": "Now also adds 45–60% Grenade Skill damage",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "flamescar",
+    "patchId": "3.3.0",
+    "change": "rework",
+    "detail": "New Incinerate effect: 80–100% damage, hits surrounding enemies",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "jacinth-shell",
+    "patchId": "3.3.0",
+    "change": "rework",
+    "detail": "New effect: damage reduction per active Cooldown",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "loyaltys-mantle",
+    "patchId": "3.3.0",
+    "change": "rework",
+    "detail": "Spirit Hall bonus changed",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "hellbrand-signet",
+    "patchId": "3.3.0",
+    "change": "rework",
+    "detail": "New Sigil of Chaos effect: 60–75% Occult Skill damage",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "eye-of-baal",
+    "patchId": "3.3.0",
+    "change": "rework",
+    "detail": "Bonus now rolls 8–10% per stack, 40–50% at most",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "morlu-fleshward",
+    "patchId": "3.3.0",
+    "change": "rework",
+    "detail": "Life limit now rolls 60–75%",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "elegy",
+    "patchId": "3.3.0",
+    "change": "rework",
+    "detail": "Mini Skull damage applies to Channeled Variants only; skulls spawn twice as fast for others",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "scourge-of-duriel",
+    "patchId": "3.3.0",
+    "change": "buff",
+    "detail": "Umbral Chains also becomes a Greater Demonology Skill",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "litany-of-sable",
+    "patchId": "3.3.0",
+    "change": "buff",
+    "detail": "Casts a full Dread Claws when gaining several stacks at once",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "gauntlets-of-sheol",
+    "patchId": "3.3.0",
+    "change": "rework",
+    "detail": "Sacrifice explosion scales with the Fiend of Abaddon Variants",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "footfalls-of-the-waning-world",
+    "patchId": "3.3.0",
+    "change": "rework",
+    "detail": "Abyss Walk Variant from Evade can be cancelled early",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "messerschmidts-reaver",
+    "patchId": "3.3.0",
+    "change": "rework",
+    "detail": "Life on Hit affix replaced with Critical Strike Damage Multiplier",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "signet-of-pelghain",
+    "patchId": "3.3.0",
+    "change": "rework",
+    "detail": "Now limited to Necromancer, Sorcerer and Rogue",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "wendigo-brand",
+    "patchId": "3.3.0",
+    "change": "rework",
+    "detail": "Attack Speed bonus replaced with Armor",
+    "verified": true
+  },
+  {
+    "entity": "item",
+    "entityId": "seed-of-horazon",
+    "patchId": "3.3.1",
+    "change": "fix",
+    "detail": "Fixed: granted less damage per Wrath than intended",
+    "verified": true
+  },
+  {
+    "entity": "skill",
+    "entityId": "barbarian-double-swing",
+    "patchId": "3.3.0",
+    "change": "buff",
+    "detail": "75% → 150% damage",
+    "verified": true
+  },
+  {
+    "entity": "skill",
+    "entityId": "barbarian-war-cry",
+    "patchId": "3.3.0",
+    "change": "rework",
+    "detail": "Diminishing returns per rank; Mighty Roar Variant 10% → 20%",
+    "verified": true
+  },
+  {
+    "entity": "skill",
+    "entityId": "druid-trample",
+    "patchId": "3.3.0",
+    "change": "buff",
+    "detail": "75% → 150% damage",
+    "verified": true
+  },
+  {
+    "entity": "skill",
+    "entityId": "druid-pulverize",
+    "patchId": "3.3.0",
+    "change": "buff",
+    "detail": "175% → 250% damage",
+    "verified": true
+  },
+  {
+    "entity": "skill",
+    "entityId": "druid-boulder",
+    "patchId": "3.3.0",
+    "change": "buff",
+    "detail": "60% → 120% damage",
+    "verified": true
+  },
+  {
+    "entity": "skill",
+    "entityId": "druid-lacerate",
+    "patchId": "3.3.0",
+    "change": "buff",
+    "detail": "600% → 900% damage",
+    "verified": true
+  },
+  {
+    "entity": "skill",
+    "entityId": "necromancer-bone-spear",
+    "patchId": "3.3.0",
+    "change": "buff",
+    "detail": "160% → 175% damage",
+    "verified": true
+  },
+  {
+    "entity": "skill",
+    "entityId": "rogue-penetrating-shot",
+    "patchId": "3.3.0",
+    "change": "nerf",
+    "detail": "Ferocity 7 → 4",
+    "verified": true
+  },
+  {
+    "entity": "skill",
+    "entityId": "rogue-rapid-fire",
+    "patchId": "3.3.0",
+    "change": "nerf",
+    "detail": "Ferocity 7 → 4",
+    "verified": true
+  },
+  {
+    "entity": "skill",
+    "entityId": "rogue-rain-of-arrows",
+    "patchId": "3.3.0",
+    "change": "nerf",
+    "detail": "Ferocity 10 → 4",
+    "verified": true
+  },
+  {
+    "entity": "skill",
+    "entityId": "spiritborn-stinger",
+    "patchId": "3.3.0",
+    "change": "nerf",
+    "detail": "140% → 125% damage",
+    "verified": true
+  },
+  {
+    "entity": "skill",
+    "entityId": "spiritborn-payback",
+    "patchId": "3.3.0",
+    "change": "buff",
+    "detail": "175% → 250% damage",
+    "verified": true
+  },
+  {
+    "entity": "skill",
+    "entityId": "spiritborn-touch-of-death",
+    "patchId": "3.3.0",
+    "change": "buff",
+    "detail": "400% → 450% damage",
+    "verified": true
+  },
+  {
+    "entity": "skill",
+    "entityId": "spiritborn-razor-wings",
+    "patchId": "3.3.0",
+    "change": "buff",
+    "detail": "120% → 160% damage",
+    "verified": true
+  },
+  {
+    "entity": "skill",
+    "entityId": "paladin-zeal",
+    "patchId": "3.3.0",
+    "change": "buff",
+    "detail": "Lucky Hit Chance 3% → 5%; Death or Glory bonus 60% → 70%",
+    "verified": true
+  },
+  {
+    "entity": "skill",
+    "entityId": "warlock-blazing-scream",
+    "patchId": "3.3.0",
+    "change": "nerf",
+    "detail": "130% → 115% damage",
+    "verified": true
+  },
+  {
+    "entity": "skill",
+    "entityId": "warlock-umbral-chains",
+    "patchId": "3.3.0",
+    "change": "buff",
+    "detail": "25% → 60% damage",
+    "verified": true
+  },
+  {
+    "entity": "skill",
+    "entityId": "warlock-command-laalish",
+    "patchId": "3.3.0",
+    "change": "buff",
+    "detail": "100% → 300% damage",
+    "verified": true
+  },
+  {
+    "entity": "skill",
+    "entityId": "sorcerer-meteor",
+    "patchId": "3.3.0",
+    "change": "rework",
+    "detail": "Damage and size upgrade cooldown 15 → 10 seconds; Overpower capped at 2 per cast",
+    "verified": true
+  },
+  {
+    "entity": "skill",
+    "entityId": "sorcerer-hydra",
+    "patchId": "3.3.0",
+    "change": "buff",
+    "detail": "Overpower needed for an extra head 3 → 2",
+    "verified": true
+  },
+  {
+    "entity": "skill",
+    "entityId": "sorcerer-inferno",
+    "patchId": "3.3.0",
+    "change": "buff",
+    "detail": "Pull is in the base skill; Living Bomb damage 106% → 225%",
+    "verified": true
+  },
+  {
+    "entity": "skill",
+    "entityId": "sorcerer-incinerate",
+    "patchId": "3.3.0",
+    "change": "rework",
+    "detail": "Damage ramp becomes Intensity and lasts 4 seconds after channeling",
+    "verified": true
+  }
+]

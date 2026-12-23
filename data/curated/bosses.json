@@ -1,0 +1,410 @@
+[
+ {
+  "id": "varshan",
+  "name": "Varshan",
+  "categoryId": "initiate",
+  "location": "Malignant Burrow",
+  "region": "Hawezar",
+  "materials": [
+   {
+    "materialId": "lair-key",
+    "qty": 1,
+    "note": "Per player, spent when you open the hoard rather than to start the fight."
+   }
+  ],
+  "minTorment": 1,
+  "mechanics": [],
+  "mythicNote": "Can drop the iconic Mythics at the standard lair rate.",
+  "mythicWeight": 1,
+  "dedicatedPool": true,
+  "notes": [],
+  "citations": [
+   "icy-loot",
+   "icy-lair",
+   "gamedata"
+  ],
+  "title": "The Consumed"
+ },
+ {
+  "id": "grigoire",
+  "name": "Grigoire",
+  "categoryId": "initiate",
+  "location": "Hall of the Penitent",
+  "region": "Dry Steppes",
+  "materials": [
+   {
+    "materialId": "lair-key",
+    "qty": 1,
+    "note": "Per player, spent when you open the hoard rather than to start the fight."
+   }
+  ],
+  "minTorment": 1,
+  "mechanics": [],
+  "mythicNote": "Can drop the iconic Mythics at the standard lair rate.",
+  "mythicWeight": 1,
+  "dedicatedPool": true,
+  "notes": [
+   "Grigoire's Knight encounters also drop Grigoire Uniques since patch 3.3.0."
+  ],
+  "citations": [
+   "icy-loot",
+   "icy-lair",
+   "gamedata"
+  ],
+  "title": "The Galvanic Saint"
+ },
+ {
+  "id": "beast-in-the-ice",
+  "name": "The Beast in the Ice",
+  "categoryId": "initiate",
+  "location": "Glacial Fissure",
+  "region": "Fractured Peaks",
+  "materials": [
+   {
+    "materialId": "lair-key",
+    "qty": 1,
+    "note": "Per player, spent when you open the hoard rather than to start the fight."
+   }
+  ],
+  "minTorment": 1,
+  "mechanics": [],
+  "mythicNote": "Can drop the iconic Mythics at the standard lair rate.",
+  "mythicWeight": 1,
+  "dedicatedPool": true,
+  "notes": [],
+  "citations": [
+   "icy-loot",
+   "icy-lair",
+   "gamedata"
+  ]
+ },
+ {
+  "id": "lord-zir",
+  "name": "Lord Zir",
+  "categoryId": "initiate",
+  "location": "Ancient's Seat, the Darkened Way",
+  "region": "Fractured Peaks",
+  "materials": [
+   {
+    "materialId": "lair-key",
+    "qty": 1,
+    "note": "Per player, spent when you open the hoard rather than to start the fight."
+   }
+  ],
+  "minTorment": 1,
+  "mechanics": [],
+  "mythicNote": "Can drop the iconic Mythics at the standard lair rate.",
+  "mythicWeight": 1,
+  "dedicatedPool": true,
+  "notes": [
+   "Bloodseekers in the Pit also drop Lord Zir Uniques since patch 3.3.0."
+  ],
+  "citations": [
+   "icy-loot",
+   "icy-lair",
+   "gamedata"
+  ],
+  "title": "The Dark Master"
+ },
+ {
+  "id": "urivar",
+  "name": "Urivar",
+  "categoryId": "initiate",
+  "location": "Fields of Judgement",
+  "region": "Nahantu",
+  "materials": [
+   {
+    "materialId": "lair-key",
+    "qty": 1,
+    "note": "Per player, spent when you open the hoard rather than to start the fight."
+   }
+  ],
+  "minTorment": 1,
+  "mechanics": [],
+  "mythicNote": "Can drop the iconic Mythics at the standard lair rate.",
+  "mythicWeight": 1,
+  "dedicatedPool": true,
+  "notes": [],
+  "citations": [
+   "icy-loot",
+   "icy-lair",
+   "gamedata"
+  ],
+  "requires": "Vessel of Hatred"
+ },
+ {
+  "id": "duriel",
+  "name": "Duriel",
+  "categoryId": "greater",
+  "location": "Gaping Crevasse",
+  "region": "Kehjistan",
+  "materials": [
+   {
+    "materialId": "greater-lair-key",
+    "qty": 1,
+    "note": "Per player, spent when you open the hoard rather than to start the fight."
+   }
+  ],
+  "minTorment": 1,
+  "mechanics": [],
+  "mythicNote": "Reported at about twice the Mythic rate of other lair bosses (Icy Veins, not an official figure).",
+  "mythicWeight": 2,
+  "dedicatedPool": true,
+  "notes": [
+   "Duriel in Helltide also drops Duriel Uniques since patch 3.3.0."
+  ],
+  "citations": [
+   "icy-loot",
+   "icy-lair",
+   "gamedata"
+  ],
+  "title": "King of Maggots"
+ },
+ {
+  "id": "andariel",
+  "name": "Andariel",
+  "categoryId": "greater",
+  "location": "Hanged Man's Hall",
+  "region": "Kehjistan",
+  "materials": [
+   {
+    "materialId": "greater-lair-key",
+    "qty": 1,
+    "note": "Per player, spent when you open the hoard rather than to start the fight."
+   }
+  ],
+  "minTorment": 1,
+  "mechanics": [],
+  "mythicNote": "Reported at about twice the Mythic rate of other lair bosses (Icy Veins, not an official figure).",
+  "mythicWeight": 2,
+  "dedicatedPool": true,
+  "notes": [
+   "Andariel in the Pit also drops Andariel Uniques since patch 3.3.0."
+  ],
+  "citations": [
+   "icy-loot",
+   "icy-lair",
+   "gamedata"
+  ],
+  "title": "Maiden of Anguish"
+ },
+ {
+  "id": "harbinger",
+  "name": "Harbinger of Hatred",
+  "categoryId": "greater",
+  "location": "Harbinger's Den",
+  "region": "Nahantu",
+  "materials": [
+   {
+    "materialId": "greater-lair-key",
+    "qty": 1,
+    "note": "Per player, spent when you open the hoard rather than to start the fight."
+   }
+  ],
+  "minTorment": 1,
+  "mechanics": [],
+  "mythicNote": "Reported at about twice the Mythic rate of other lair bosses (Icy Veins, not an official figure).",
+  "mythicWeight": 2,
+  "dedicatedPool": true,
+  "notes": [],
+  "citations": [
+   "icy-loot",
+   "icy-lair",
+   "gamedata"
+  ],
+  "requires": "Vessel of Hatred"
+ },
+ {
+  "id": "butcher",
+  "name": "The Butcher",
+  "categoryId": "greater",
+  "location": "The Broiler",
+  "region": "Gea Kul, Kehjistan",
+  "materials": [
+   {
+    "materialId": "greater-lair-key",
+    "qty": 1,
+    "note": "Per player, spent when you open the hoard rather than to start the fight."
+   }
+  ],
+  "minTorment": 1,
+  "mechanics": [],
+  "mythicNote": "Can drop the iconic Mythics at the standard lair rate.",
+  "mythicWeight": 1,
+  "dedicatedPool": true,
+  "notes": [],
+  "citations": [
+   "icy-loot",
+   "icy-lair",
+   "gamedata"
+  ],
+  "requires": "Vessel of Hatred"
+ },
+ {
+  "id": "belial",
+  "name": "Belial",
+  "categoryId": "superior",
+  "location": "Palace of the Deceiver",
+  "region": "Kehjistan",
+  "materials": [
+   {
+    "materialId": "superior-lair-key",
+    "qty": 1,
+    "note": "Per player, spent when you open the hoard rather than to start the fight."
+   }
+  ],
+  "minTorment": 1,
+  "mechanics": [
+   "Before opening the hoard you choose which lair boss pool it uses."
+  ],
+  "mythicNote": "Higher Mythic chance than standard lair bosses. The exact rate is not published.",
+  "mythicWeight": 3,
+  "dedicatedPool": false,
+  "notes": [
+   "The hoard guarantees one Ancestral Unique.",
+   "Some guides still list 2 Betrayer’s Husks. The in-game chest asks for 1 Superior Lair Key, and Husks convert to keys at the Alchemist."
+  ],
+  "citations": [
+   "icy-loot",
+   "icy-lair",
+   "gamedata"
+  ],
+  "title": "Lord of Lies"
+ },
+ {
+  "id": "reaper-council",
+  "name": "Reaper Council",
+  "categoryId": "superior",
+  "location": "Pandemonium Threshold",
+  "region": "Zarbinzet, Hawezar",
+  "materials": [
+   {
+    "materialId": "superior-lair-key",
+    "qty": 1,
+    "note": "Per player, spent when you open the hoard rather than to start the fight."
+   }
+  ],
+  "minTorment": 1,
+  "mechanics": [
+   "Two bosses at once: the Corrupted Reaper and the Fractured Reaper."
+  ],
+  "mythicNote": "Blizzard calls it an excellent source of Mythic Uniques at high Torment. No rate is published.",
+  "mythicWeight": 3,
+  "dedicatedPool": false,
+  "notes": [
+   "No guide publishes a dedicated Unique list for this seasonal fight."
+  ],
+  "citations": [
+   "icy-lair",
+   "gamedata"
+  ],
+  "requires": "Season 16 questline"
+ },
+ {
+  "id": "prime-evils",
+  "name": "The Prime Evils",
+  "categoryId": "pinnacle",
+  "location": "Uber Tristram",
+  "region": "Tristram",
+  "materials": [
+   {
+    "materialId": "wirts-coin",
+    "qty": 1,
+    "note": "Per player, spent when you open the hoard rather than to start the fight."
+   }
+  ],
+  "minTorment": 1,
+  "mechanics": [
+   "Diablo, Mephisto and Baal."
+  ],
+  "mythicNote": "Legacy Uniques are the main draw.",
+  "mythicWeight": 2,
+  "dedicatedPool": true,
+  "notes": [],
+  "citations": [
+   "timesaver",
+   "gamedata"
+  ]
+ },
+ {
+  "id": "echo-of-mephisto",
+  "name": "Echo of Mephisto",
+  "categoryId": "pinnacle",
+  "location": "Echo of Mephisto",
+  "region": "Pinnacle",
+  "materials": [
+   {
+    "materialId": "crux",
+    "qty": 1,
+    "note": "Per player, spent when you open the hoard rather than to start the fight."
+   }
+  ],
+  "minTorment": 10,
+  "mechanics": [],
+  "mythicNote": "The key opens Mephisto's Hoard. No drop list or rate is published.",
+  "mythicWeight": 3,
+  "dedicatedPool": false,
+  "notes": [],
+  "citations": [
+   "gamedata"
+  ]
+ },
+ {
+  "id": "astaroth",
+  "name": "Astaroth",
+  "categoryId": "activity",
+  "location": "Escalating Nightmare Dungeon",
+  "region": "Any",
+  "materials": [
+   {
+    "materialId": "escalation-sigil",
+    "qty": 1,
+    "note": "One sigil per dungeon run."
+   }
+  ],
+  "minTorment": 1,
+  "mechanics": [],
+  "mythicNote": "Can drop the iconic Mythics at the standard lair rate.",
+  "mythicWeight": 1,
+  "dedicatedPool": true,
+  "notes": [
+   "Dog of Astaroth also drops Astaroth Uniques since patch 3.3.0."
+  ],
+  "citations": [
+   "icy-loot",
+   "icy-lair",
+   "gamedata"
+  ]
+ },
+ {
+  "id": "bartuc",
+  "name": "Bartuc",
+  "categoryId": "activity",
+  "location": "Infernal Hordes",
+  "region": "Any",
+  "materials": [
+   {
+    "materialId": "infernal-compass",
+    "qty": 1,
+    "note": "One compass per run."
+   },
+   {
+    "materialId": "burning-aether",
+    "qty": 666,
+    "note": "Spent on the Bartuc chest."
+   }
+  ],
+  "minTorment": 1,
+  "mechanics": [],
+  "mythicNote": "Can drop the iconic Mythics at the standard lair rate.",
+  "mythicWeight": 1,
+  "dedicatedPool": true,
+  "notes": [],
+  "citations": [
+   "icy-loot",
+   "icy-lair",
+   "gamedata"
+  ],
+  "title": "Warlord of Blood"
+ }
+]

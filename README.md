@@ -1,0 +1,116 @@
+# D4Nexus
+
+A Diablo IV companion site: pick a build, mark what you own, and get the bosses to farm, in order, with the keys to bring. It also has a boss loot table, item and boss databases, a Torment optimizer, build and class pages, official news and an admin dashboard.
+
+Next.js, TypeScript, Tailwind CSS, Postgres and Drizzle. It is an unofficial fan project and uses no Blizzard artwork.
+
+## Run it on your computer
+
+You need Node 22 and Postgres (tested on 16).
+
+```bash
+npm install
+cp .env.example .env.local      # then fill in the values
+npm run db:migrate              # creates the tables
+npm run data:publish            # loads the bundled data as version 1
+npm run dev                     # http://localhost:3000
+```
+
+Without `DATABASE_URL` the public site still works from the bundled data files. Admin, news updates and email need the database.
+
+## Hosting
+
+The site runs on Vercel (project `d4nexus`, team `d4-nexus`) at https://d4nexus.vercel.app, with a Neon Postgres database added through Vercel. Every production build runs `scripts/deploy-setup.ts`, which updates the tables and loads the bundled data only if nothing is published yet.
+
+To host your own copy:
+
+1. Import the repository in Vercel and add a Postgres database from the Storage tab. It sets `DATABASE_URL`.
+2. In Vercel, set `NEXT_PUBLIC_SITE_URL`, `ADMIN_PASSWORD`, `ADMIN_SESSION_SECRET` and `CRON_SECRET` for Production, then redeploy.
+3. In the GitHub repository settings, under Secrets and variables > Actions, add the secrets `DATABASE_URL` and `CRON_SECRET`, and the variable `SITE_URL` (your site's address, no slash at the end).
+4. Open `/admin` and sign in.
+
+## What updates by itself
+
+| What | How often | Where it runs |
+| --- | --- | --- |
+| Game data (items, stats, skills, Paragon) | Every 6 hours | `.github/workflows/sync-game-data.yml` |
+| Official news, patch-note links, due email digests | Every 30 minutes | `.github/workflows/news.yml` |
+| News fallback | Once a day | `vercel.json` |
+
+GitHub can start scheduled runs late, and pauses them after 60 days without activity in a public repository.
+
+These do **not** update by themselves, because no source allows automated import: build listings and gear, boss loot pools, boss keys, and season details. Edit them in `/admin` or in `data/curated`, then run `npm run data:publish`. When a patch changes something a build uses, the build is marked for review. Recommendations never change on their own.
+
+An update that fails validation, or that drops too many records, is rejected and the last good version stays live. You can roll back to any version in `/admin/versions`.
+
+## Where the data comes from
+
+| Source | Used for | Access |
+| --- | --- | --- |
+| [DiabloTools/d4data](https://github.com/DiabloTools/d4data) | Item stats and powers, skill trees, Paragon boards, mercenaries, War Plans | Public repository, automatic |
+| [Blizzard news](https://news.blizzard.com/en-us/diablo4) | Titles, dates, short summaries and links | Public page, automatic. Article text and images are never stored |
+| [Icy Veins](https://www.icy-veins.com/d4/) | Boss pools and build facts | Entered by hand with credit and links |
+| D4Builds | Nothing imported | No public API or import permission |
+
+Blizzard does not publish drop rates, so every farming recommendation is an estimate and labelled as one.
+
+## Import builds by hand
+
+Go to `/admin/data`, paste JSON or upload a file, and confirm that you have permission to use it. One build or a list of builds both work:
+
+```json
+{
+  "id": "my-rogue-build",
+  "name": "My Rogue Build",
+  "classId": "rogue",
+  "season": 16,
+  "phase": "endgame",
+  "tier": "A",
+  "activities": ["boss", "speed"],
+  "creator": "Creator name",
+  "sourceId": "my-source",
+  "sourceUrl": "https://example.com/the-original-guide",
+  "updatedAt": "2026-12-20",
+  "detail": "guide",
+  "variants": [
+    {
+      "id": "main",
+      "name": "Main",
+      "skills": ["rogue-flurry"],
+      "gear": [
+        {
+          "slot": "helm",
+          "itemId": "cowl-of-the-nameless",
+          "requirement": "required",
+          "affixes": [{ "text": "Maximum Life", "greater": true, "priority": "high" }]
+        }
+      ]
+    }
+  ]
+}
+```
+
+Variants can also hold `runes`, `skillAllocation`, `skillOrder`, `paragon`, `mercenaries`, `warPlans` and `notes`. The full shape is `Build` in `src/lib/types.ts`. Ids are the last part of each page's address, and unknown ids are rejected.
+
+## Add a licensed build feed later
+
+`src/lib/sources/index.ts` defines `BuildFeedAdapter`, the shape a licensed feed must provide. No feed is connected, so nothing calls it yet. To add one, implement the adapter, register the source there, and pass its rows through `ingest()` in `src/lib/pipeline/publish.ts`, which validates, compares and versions them.
+
+## Email digest
+
+Sign-up stays hidden until `RESEND_API_KEY` and `DIGEST_FROM` are set. Use a sender address on a domain you have verified with Resend. Readers must confirm by email before anything is sent.
+
+## Rename the site
+
+Change the name, tagline and logo in `src/config/site.ts`, and the icon in `src/app/icon.svg`. Colors are at the top of `src/app/globals.css`.
+
+## Checks
+
+```bash
+npm run typecheck && npm run lint && npm test
+npm run build && npm start      # then, in another terminal:
+npm run test:e2e                # needs Chrome
+npm run test:e2e:admin          # writes to the database, so use a test one
+```
+
+If your network needs a proxy, start Node with `NODE_USE_ENV_PROXY=1` so the news check can use it.

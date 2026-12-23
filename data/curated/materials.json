@@ -1,0 +1,100 @@
+[
+ {
+  "id": "lair-key",
+  "name": "Lair Key",
+  "itemId": "lair-key",
+  "tier": 1,
+  "ease": 5,
+  "sources": [
+   "War Plans: Key Spoils",
+   "Helltide: Tortured Gifts",
+   "World Bosses",
+   "Legion Events",
+   "Tree of Whispers caches",
+   "Undercity of Kurast"
+  ],
+  "convertsFrom": [
+   "Living Steel",
+   "Distilled Fear",
+   "Exquisite Blood",
+   "Judicator's Mask"
+  ]
+ },
+ {
+  "id": "greater-lair-key",
+  "name": "Greater Lair Key",
+  "itemId": "greater-lair-key",
+  "tier": 2,
+  "ease": 3,
+  "sources": [
+   "War Plans: Key Spoils",
+   "The five Initiate lairs"
+  ],
+  "convertsFrom": [
+   "Shard of Agony",
+   "Pincushioned Doll",
+   "Abhorrent Heart",
+   "Stygian Stone"
+  ]
+ },
+ {
+  "id": "superior-lair-key",
+  "name": "Superior Lair Key",
+  "itemId": "superior-lair-key",
+  "tier": 3,
+  "ease": 2,
+  "sources": [
+   "Belial ambush after opening a lair hoard"
+  ],
+  "convertsFrom": [
+   "Betrayer's Husk"
+  ]
+ },
+ {
+  "id": "wirts-coin",
+  "name": "Wirt's Lucky Coin",
+  "tier": 4,
+  "ease": 1,
+  "sources": [
+   "Prime Evils event (see in-game sources)"
+  ]
+ },
+ {
+  "id": "crux",
+  "name": "Crux of the False Prophet",
+  "itemId": "crux-of-the-false-prophet",
+  "tier": 4,
+  "ease": 1,
+  "sources": [
+   "Rare from Greater Lair Bosses at Torment X and above",
+   "Very rare from War Plans Key Spoils, Initiate bosses, World Bosses and Elites"
+  ]
+ },
+ {
+  "id": "escalation-sigil",
+  "name": "Escalation Sigil",
+  "tier": 2,
+  "ease": 3,
+  "sources": [
+   "Nightmare Dungeon progression"
+  ]
+ },
+ {
+  "id": "infernal-compass",
+  "name": "Infernal Hordes Compass",
+  "tier": 2,
+  "ease": 3,
+  "sources": [
+   "Endgame activity rewards"
+  ]
+ },
+ {
+  "id": "burning-aether",
+  "name": "Burning Aether",
+  "tier": 2,
+  "ease": 4,
+  "sources": [
+   "Earned inside Infernal Hordes"
+  ]
+ }
+]

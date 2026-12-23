@@ -1,0 +1,157 @@
+[
+ {
+  "id": "barbarian",
+  "name": "Barbarian",
+  "color": "#c2552d",
+  "resource": "Fury",
+  "blurb": "A walking arsenal who carries four weapons and fights up close.",
+  "mechanic": "Arsenal and Weapon Expertise",
+  "weaponSlots": [
+   {
+    "id": "bludgeon",
+    "label": "2H Bludgeoning"
+   },
+   {
+    "id": "slashing",
+    "label": "2H Slashing"
+   },
+   {
+    "id": "dual1",
+    "label": "Dual-wield 1"
+   },
+   {
+    "id": "dual2",
+    "label": "Dual-wield 2"
+   }
+  ]
+ },
+ {
+  "id": "druid",
+  "name": "Druid",
+  "color": "#7f9a4a",
+  "resource": "Spirit",
+  "blurb": "A shapeshifter who commands storms, earth and beasts.",
+  "mechanic": "Spirit Boons",
+  "weaponSlots": [
+   {
+    "id": "mainhand",
+    "label": "Weapon"
+   },
+   {
+    "id": "offhand",
+    "label": "Totem"
+   }
+  ]
+ },
+ {
+  "id": "necromancer",
+  "name": "Necromancer",
+  "color": "#5fa58a",
+  "resource": "Essence",
+  "blurb": "A priest of Rathma who raises minions and shatters bone.",
+  "mechanic": "Book of the Dead",
+  "weaponSlots": [
+   {
+    "id": "mainhand",
+    "label": "Main hand"
+   },
+   {
+    "id": "offhand",
+    "label": "Off-hand"
+   }
+  ]
+ },
+ {
+  "id": "paladin",
+  "name": "Paladin",
+  "color": "#d7b45a",
+  "resource": "Faith",
+  "blurb": "A shield-bearing zealot who fights with auras and holy light.",
+  "mechanic": "Oaths",
+  "weaponSlots": [
+   {
+    "id": "mainhand",
+    "label": "Weapon"
+   },
+   {
+    "id": "offhand",
+    "label": "Shield"
+   }
+  ],
+  "expansion": "Lord of Hatred"
+ },
+ {
+  "id": "rogue",
+  "name": "Rogue",
+  "color": "#9a8fb8",
+  "resource": "Energy",
+  "blurb": "A fast skirmisher with blades, bows, traps and imbuements.",
+  "mechanic": "Specializations",
+  "weaponSlots": [
+   {
+    "id": "ranged",
+    "label": "Ranged"
+   },
+   {
+    "id": "dual1",
+    "label": "Dual-wield 1"
+   },
+   {
+    "id": "dual2",
+    "label": "Dual-wield 2"
+   }
+  ]
+ },
+ {
+  "id": "sorcerer",
+  "name": "Sorcerer",
+  "color": "#5b8fd0",
+  "resource": "Mana",
+  "blurb": "A caster of fire, frost and lightning.",
+  "mechanic": "Enchantments",
+  "weaponSlots": [
+   {
+    "id": "mainhand",
+    "label": "Main hand"
+   },
+   {
+    "id": "offhand",
+    "label": "Off-hand"
+   }
+  ]
+ },
+ {
+  "id": "spiritborn",
+  "name": "Spiritborn",
+  "color": "#3fa7a0",
+  "resource": "Vigor",
+  "blurb": "A Nahantu warrior who channels guardian spirits.",
+  "mechanic": "Spirit Hall",
+  "weaponSlots": [
+   {
+    "id": "mainhand",
+    "label": "Two-handed weapon"
+   }
+  ],
+  "expansion": "Vessel of Hatred"
+ },
+ {
+  "id": "warlock",
+  "name": "Warlock",
+  "color": "#b0467a",
+  "resource": "Wrath",
+  "blurb": "A binder of demons who turns Hell on itself.",
+  "mechanic": "Soul Shards",
+  "weaponSlots": [
+   {
+    "id": "mainhand",
+    "label": "Main hand"
+   },
+   {
+    "id": "offhand",
+    "label": "Off-hand"
+   }
+  ],
+  "expansion": "Lord of Hatred"
+ }
+]

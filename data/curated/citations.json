@@ -1,0 +1,61 @@
+[
+ {
+  "id": "icy-loot",
+  "name": "Icy Veins: How to Farm Uniques from Bosses",
+  "url": "https://www.icy-veins.com/d4/guides/how-to-farm-uniques-from-bosses/",
+  "season": 16
+ },
+ {
+  "id": "icy-lair",
+  "name": "Icy Veins: Lair Boss System",
+  "url": "https://www.icy-veins.com/d4/guides/lair-boss-system-guide/",
+  "season": 16
+ },
+ {
+  "id": "aoeah",
+  "name": "AOEAH: Season 16 Boss Loot Table",
+  "url": "https://www.aoeah.com/news/4962--diablo-4-season-16-boss-loot-table-uniquemythic-drop-boss--rate",
+  "season": 16
+ },
+ {
+  "id": "pcgamer",
+  "name": "PC Gamer: Boss Loot Tables",
+  "url": "https://www.pcgamer.com/diablo-4-boss-loot-tables-uniques/",
+  "season": 14
+ },
+ {
+  "id": "fdaytalk",
+  "name": "FDayTalk: Boss Loot Table",
+  "url": "https://www.fdaytalk.com/diablo-4-boss-loot-table/",
+  "season": 13
+ },
+ {
+  "id": "nexttier",
+  "name": "NextTier: Boss Loot Table",
+  "url": "https://nexttier.pro/guide/diablo-4-boss-loot-table",
+  "season": 14
+ },
+ {
+  "id": "kami",
+  "name": "Kami Labs: Lair Boss Loot Table",
+  "url": "https://www.kami-labs.fr/en/diablo-4/table-loot-diablo-4-boss-antres-en/"
+ },
+ {
+  "id": "timesaver",
+  "name": "Timesaver: Uber Boss Loot Table (player-observed rates)",
+  "url": "https://timesaver.gg/blog/diablo-4-uber-boss-loot-table",
+  "season": 15
+ },
+ {
+  "id": "gamedata",
+  "name": "Diablo IV client text and tables, via DiabloTools/d4data",
+  "url": "https://github.com/DiabloTools/d4data",
+  "season": 16
+ },
+ {
+  "id": "patch330",
+  "name": "Blizzard: Diablo IV Patch Notes",
+  "url": "https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes",
+  "season": 16
+ }
+]

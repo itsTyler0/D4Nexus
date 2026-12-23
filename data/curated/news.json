@@ -1,0 +1,60 @@
+[
+ {
+  "id": "24322563",
+  "title": "Brave the Midwinter Blight",
+  "url": "https://news.blizzard.com/en-us/article/24322563/brave-the-midwinter-blight",
+  "category": "event",
+  "publishedAt": null,
+  "major": false,
+  "imageUrl": null,
+  "summary": "The winter event runs from December 22 to January 5, both at 10 a.m. PST. Hunt Blightfiends and the Red-Cloaked Horror in Helltides, Infernal Hordes and dungeons.",
+  "keyPoints": [
+   "Starts December 22, 10 a.m. PST",
+   "Ends January 5, 10 a.m. PST",
+   "Red-Cloaked Horror appears in Helltide, Hordes and dungeons"
+  ]
+ },
+ {
+  "id": "24316980",
+  "title": "Diablo IV Patch Notes",
+  "url": "https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes",
+  "category": "patch",
+  "publishedAt": "2026-12-15",
+  "major": true,
+  "imageUrl": null,
+  "summary": "The running patch notes page. Patch 3.3.1 went live December 15, following the Season 16 patch 3.3.0 on December 1.",
+  "keyPoints": [
+   "3.3.1 (December 15): bug fixes",
+   "3.3.0 (December 1): Season 16, class balance and Unique changes",
+   "Affected items and skills are flagged across this site"
+  ]
+ },
+ {
+  "id": "24316979",
+  "title": "Advance the War Against Death in Season of Tyrael's Gambit",
+  "url": "https://news.blizzard.com/en-us/article/24316979/advance-the-war-against-death-in-season-of-tyraels-gambit",
+  "category": "season",
+  "publishedAt": null,
+  "major": true,
+  "imageUrl": null,
+  "summary": "The Season 16 overview. The season began December 1 at 9:30 a.m. PT and adds the Reaper Council as a seasonal boss fight.",
+  "keyPoints": [
+   "Season start: December 1, 9:30 a.m. PT",
+   "New seasonal encounter: the Reaper Council",
+   "No end date announced"
+  ]
+ },
+ {
+  "id": "24315746",
+  "title": "Join our Next Developer Update Livestream",
+  "url": "https://news.blizzard.com/en-us/article/24315746/join-our-next-developer-update-livestream",
+  "category": "developer",
+  "publishedAt": null,
+  "major": false,
+  "imageUrl": null,
+  "summary": "Announcement of the developer livestream held November 24, 2026 at 11 a.m. PT ahead of Season 16.",
+  "keyPoints": [
+   "Stream date: November 24, 11 a.m. PT"
+  ]
+ }
+]

@@ -1,0 +1,16 @@
+[
+ {
+  "id": "icy-veins",
+  "name": "Icy Veins",
+  "url": "https://www.icy-veins.com/d4/",
+  "mode": "manual",
+  "note": "Facts (item, aspect and skill names) entered by hand with credit. No guide text is copied."
+ },
+ {
+  "id": "d4builds",
+  "name": "D4Builds",
+  "url": "https://d4builds.gg/",
+  "mode": "link",
+  "note": "No public API or import permission. Listings link to the original guide."
+ }
+]

@@ -1,0 +1,16 @@
+name: Check official news
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+permissions: {}
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      # Also sends any email digests that are due.
+      - run: curl --fail-with-body --silent --show-error --max-time 90 -H "Authorization: Bearer $CRON_SECRET" "$SITE_URL/api/cron/news"
+        env:
+          CRON_SECRET: ${{ secrets.CRON_SECRET }}
+          SITE_URL: ${{ vars.SITE_URL }}

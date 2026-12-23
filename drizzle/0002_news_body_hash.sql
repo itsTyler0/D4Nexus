@@ -1,0 +1,1 @@
+ALTER TABLE "news_articles" ADD COLUMN "body_hash" text;

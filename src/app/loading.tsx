@@ -1,0 +1,1 @@
+export default function Loading() { return <div className="space-y-3" role="status" aria-label="Loading"><div className="skeleton h-10 w-72" /><div className="skeleton h-24" /><div className="skeleton h-24" /><div className="skeleton h-24" /></div>; }

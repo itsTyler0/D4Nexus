@@ -1,0 +1,32 @@
+[
+ {
+  "id": "initiate",
+  "name": "Initiate Lair Bosses",
+  "order": 1,
+  "blurb": "Cheapest hoards. Each opens with a Lair Key, and killing them can drop Greater Lair Keys."
+ },
+ {
+  "id": "greater",
+  "name": "Greater Lair Bosses",
+  "order": 2,
+  "blurb": "Open with a Greater Lair Key. Larger pools, and higher reported Mythic rates on three of them."
+ },
+ {
+  "id": "superior",
+  "name": "Superior Lair Bosses",
+  "order": 3,
+  "blurb": "Open with a Superior Lair Key."
+ },
+ {
+  "id": "pinnacle",
+  "name": "Pinnacle Encounters",
+  "order": 4,
+  "blurb": "Rare keys for the hardest single fights."
+ },
+ {
+  "id": "activity",
+  "name": "Activity Bosses",
+  "order": 5,
+  "blurb": "Fought at the end of an endgame activity rather than in a lair."
+ }
+]

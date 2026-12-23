@@ -1,0 +1,2342 @@
+[
+ {
+  "itemId": "shard-of-verathiel",
+  "bossId": "varshan",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "100-000-steps",
+  "bossId": "varshan",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "overkill",
+  "bossId": "varshan",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "autumnal-crown",
+  "bossId": "varshan",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "greatstaff-of-the-crone",
+  "bossId": "varshan",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "stone-of-vehemen",
+  "bossId": "varshan",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "hangmans-hand",
+  "bossId": "varshan",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "the-hand-of-naz",
+  "bossId": "varshan",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "deaths-pavane",
+  "bossId": "varshan",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "eaglehorn",
+  "bossId": "varshan",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "pitfighters-gull",
+  "bossId": "varshan",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "levin-grasp",
+  "bossId": "varshan",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "onyx-soul",
+  "bossId": "varshan",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "balazans-maxtlatl",
+  "bossId": "varshan",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "wound-drinker",
+  "bossId": "varshan",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "seal-of-the-second-trumpet",
+  "bossId": "varshan",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "wreath-of-auric-laurel",
+  "bossId": "varshan",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "aegroms-schism",
+  "bossId": "varshan",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "seal-of-the-ophanim",
+  "bossId": "varshan",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "thrice-woven-nightmare",
+  "bossId": "varshan",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "paingorgers-gauntlets",
+  "bossId": "grigoire",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "gohrs-devastating-grips",
+  "bossId": "grigoire",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "might-of-qual-kehk",
+  "bossId": "grigoire",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "hunters-zenith",
+  "bossId": "grigoire",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "the-basilisk",
+  "bossId": "grigoire",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "will-of-stone",
+  "bossId": "grigoire",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "deathgrip",
+  "bossId": "grigoire",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "the-mortacrux",
+  "bossId": "grigoire",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "desperate-march",
+  "bossId": "grigoire",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "the-maestro",
+  "bossId": "grigoire",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "strike-of-stormhorn",
+  "bossId": "grigoire",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "the-oculus",
+  "bossId": "grigoire",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot",
+   "aoeah"
+  ]
+ },
+ {
+  "itemId": "vision-of-the-firestorm",
+  "bossId": "grigoire",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "peacemongers-signet",
+  "bossId": "grigoire",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "sunstained-war-crozier",
+  "bossId": "grigoire",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "bastion-of-sir-matthias",
+  "bossId": "grigoire",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "sunbrand",
+  "bossId": "grigoire",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "cage-of-madness",
+  "bossId": "grigoire",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "hands-of-the-worldbreaker",
+  "bossId": "grigoire",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "seed-of-horazon",
+  "bossId": "grigoire",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "sire-of-sin",
+  "bossId": "grigoire",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "signet-of-pelghain",
+  "bossId": "beast-in-the-ice",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "ring-of-the-ravenous",
+  "bossId": "beast-in-the-ice",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "the-relentless-heart",
+  "bossId": "beast-in-the-ice",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "accord-of-the-wilds",
+  "bossId": "beast-in-the-ice",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "airidahs-inexorable-will",
+  "bossId": "beast-in-the-ice",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "malefic-crescent",
+  "bossId": "beast-in-the-ice",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "deathless-visage",
+  "bossId": "beast-in-the-ice",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "howl-from-below",
+  "bossId": "beast-in-the-ice",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "orphan-maker",
+  "bossId": "beast-in-the-ice",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "saboteurs-signet",
+  "bossId": "beast-in-the-ice",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "gift-of-frost",
+  "bossId": "beast-in-the-ice",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "starfall-coronet",
+  "bossId": "beast-in-the-ice",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "vox-omnium",
+  "bossId": "beast-in-the-ice",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot",
+   "aoeah"
+  ]
+ },
+ {
+  "itemId": "protection-of-the-prime",
+  "bossId": "beast-in-the-ice",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "scorn-of-the-earth",
+  "bossId": "beast-in-the-ice",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "lights-rebuke",
+  "bossId": "beast-in-the-ice",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "sanctis-of-kethamar",
+  "bossId": "beast-in-the-ice",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "hellhounds-sabatons",
+  "bossId": "beast-in-the-ice",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "kabraxis-will",
+  "bossId": "beast-in-the-ice",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "the-eightfold-idol",
+  "bossId": "beast-in-the-ice",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "xfals-corroded-signet",
+  "bossId": "lord-zir",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "fields-of-crimson",
+  "bossId": "lord-zir",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "twin-strikes",
+  "bossId": "lord-zir",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "gathlens-birthright",
+  "bossId": "lord-zir",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "unsung-ascetics-wraps",
+  "bossId": "lord-zir",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "waxing-gibbous",
+  "bossId": "lord-zir",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "cruors-embrace",
+  "bossId": "lord-zir",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "sanguivor-blade-of-zir",
+  "bossId": "lord-zir",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "shroud-of-khanduras",
+  "bossId": "lord-zir",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "skyhunter",
+  "bossId": "lord-zir",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "the-umbracrux",
+  "bossId": "lord-zir",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "fang-of-the-vipermagi",
+  "bossId": "lord-zir",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "rimeblood",
+  "bossId": "lord-zir",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "staff-of-lam-esen",
+  "bossId": "lord-zir",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "ring-of-the-midday-hunt",
+  "bossId": "lord-zir",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "ring-of-writhing-moon",
+  "bossId": "lord-zir",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "judgment-of-auriel",
+  "bossId": "lord-zir",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "judicants-glaivehelm",
+  "bossId": "lord-zir",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "dirge-of-odium",
+  "bossId": "lord-zir",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "elegy",
+  "bossId": "lord-zir",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "fleshwrit-carapace",
+  "bossId": "lord-zir",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "yens-blessing",
+  "bossId": "urivar",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "mantle-of-mountains-fury",
+  "bossId": "urivar",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "unbroken-chain",
+  "bossId": "urivar",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "dark-howl",
+  "bossId": "urivar",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "dolmen-stone",
+  "bossId": "urivar",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "kilt-of-blackwing",
+  "bossId": "urivar",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "gospel-of-the-devotee",
+  "bossId": "urivar",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "will-of-rathma",
+  "bossId": "urivar",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "cassias-grace",
+  "bossId": "urivar",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "windforce",
+  "bossId": "urivar",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "writhing-band-of-trickery",
+  "bossId": "urivar",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "flamescar",
+  "bossId": "urivar",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "iceheart-brais",
+  "bossId": "urivar",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "molten-band",
+  "bossId": "urivar",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "band-of-first-breath",
+  "bossId": "urivar",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "sunbirds-gorget",
+  "bossId": "urivar",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "cathedrals-song",
+  "bossId": "urivar",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "heralds-morningstar",
+  "bossId": "urivar",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "infernal-homunculus",
+  "bossId": "urivar",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "cowl-of-malefic-torment",
+  "bossId": "urivar",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "the-blade-of-sight-aflame",
+  "bossId": "urivar",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "godslayer-crown",
+  "bossId": "andariel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "ancients-oath",
+  "bossId": "andariel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "emblem-of-staalbreak",
+  "bossId": "andariel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "hellhammer",
+  "bossId": "andariel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "greenwalkers-signet",
+  "bossId": "andariel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "insatiable-fury",
+  "bossId": "andariel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "storms-companion",
+  "bossId": "andariel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "ebonpiercer",
+  "bossId": "andariel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "kessimes-legacy",
+  "bossId": "andariel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "lidless-wall",
+  "bossId": "andariel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "assassins-stride",
+  "bossId": "andariel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "beastfall-boots",
+  "bossId": "andariel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "deathmask-of-nirmitruq",
+  "bossId": "andariel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "drognans-anguish",
+  "bossId": "andariel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "esadoras-overflowing-cameo",
+  "bossId": "andariel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "orsivane",
+  "bossId": "andariel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "craze-of-the-dead-god",
+  "bossId": "andariel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "jacinth-shell",
+  "bossId": "andariel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "argent-veil",
+  "bossId": "andariel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "dawnfire",
+  "bossId": "andariel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "anathema-of-the-primes",
+  "bossId": "andariel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "night-terror",
+  "bossId": "andariel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "scepter-of-the-three",
+  "bossId": "andariel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "razorplate",
+  "bossId": "duriel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "dark-stalkers-medallion",
+  "bossId": "duriel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "rage-of-harrogath",
+  "bossId": "duriel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot",
+   "aoeah"
+  ]
+ },
+ {
+  "itemId": "sabre-of-tsasgal",
+  "bossId": "duriel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "fractured-runestone",
+  "bossId": "duriel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "greenwalkers-oath",
+  "bossId": "duriel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "mark-of-the-old-wolf",
+  "bossId": "duriel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "mutilator-plate",
+  "bossId": "duriel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "path-of-tragoul",
+  "bossId": "duriel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "the-undercrown",
+  "bossId": "duriel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "bands-of-ichorous-rose",
+  "bossId": "duriel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "condemnation",
+  "bossId": "duriel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "sea-lords-fine-gloves",
+  "bossId": "duriel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "blue-rose",
+  "bossId": "duriel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "galvanic-azurite",
+  "bossId": "duriel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "staff-of-endless-rage",
+  "bossId": "duriel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "widows-web",
+  "bossId": "duriel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "wushe-nak-pa",
+  "bossId": "duriel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "gauntlets-of-sheol",
+  "bossId": "duriel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "rictus-of-terror",
+  "bossId": "duriel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "scourge-of-duriel",
+  "bossId": "duriel",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "temerity",
+  "bossId": "harbinger",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "bane-of-ahjad-den",
+  "bossId": "harbinger",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "nomads-longing-heart",
+  "bossId": "harbinger",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "ugly-bastard-helm",
+  "bossId": "harbinger",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "fleshrender",
+  "bossId": "harbinger",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "ifehs-dire-totem",
+  "bossId": "harbinger",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "might-of-the-ursine",
+  "bossId": "harbinger",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "blood-wake",
+  "bossId": "harbinger",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "pact-of-bone",
+  "bossId": "harbinger",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "the-gloom-ward",
+  "bossId": "harbinger",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "etnas-lost-dagger",
+  "bossId": "harbinger",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "scoundrels-leathers",
+  "bossId": "harbinger",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "shrouded-gift",
+  "bossId": "harbinger",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "flameweaver",
+  "bossId": "harbinger",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "sidhe-bindings",
+  "bossId": "harbinger",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "tal-rashas-iridescent-loop",
+  "bossId": "harbinger",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "protean-heart",
+  "bossId": "harbinger",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "sepazontec",
+  "bossId": "harbinger",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "gate-of-the-red-dawn",
+  "bossId": "harbinger",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "mantle-of-the-grey",
+  "bossId": "harbinger",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "bridle-of-torbaalos",
+  "bossId": "harbinger",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "spine-of-tathamet",
+  "bossId": "harbinger",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "the-fecund-seal",
+  "bossId": "harbinger",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "the-butchers-cleaver",
+  "bossId": "butcher",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "chainscourged-mail",
+  "bossId": "butcher",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "ramaladnis-magnum-opus",
+  "bossId": "butcher",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "ring-of-red-furor",
+  "bossId": "butcher",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "fury-of-the-wilds",
+  "bossId": "butcher",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "heart-of-azgar",
+  "bossId": "butcher",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "purified-lightbringer",
+  "bossId": "butcher",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "mace-of-king-leoric",
+  "bossId": "butcher",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "red-blessing",
+  "bossId": "butcher",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "vengeful-sinew",
+  "bossId": "butcher",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "cowl-of-the-nameless",
+  "bossId": "butcher",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "fist-of-the-iron-rose",
+  "bossId": "butcher",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "scoundrels-kiss",
+  "bossId": "butcher",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "emberfury",
+  "bossId": "butcher",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "shanars-resonance",
+  "bossId": "butcher",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "staff-of-zerae",
+  "bossId": "butcher",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "hesha-e-kesungi",
+  "bossId": "butcher",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "path-of-the-emissary",
+  "bossId": "butcher",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "march-of-the-stalwart-soul",
+  "bossId": "butcher",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "red-sermon",
+  "bossId": "butcher",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "hellbrand-signet",
+  "bossId": "butcher",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "lurid-pact",
+  "bossId": "butcher",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "molochs-beating-flame",
+  "bossId": "butcher",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "nails-of-the-gore-crowned",
+  "bossId": "butcher",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "crown-of-lucion",
+  "bossId": "astaroth",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "battle-trance",
+  "bossId": "astaroth",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "hooves-of-the-mountain-god",
+  "bossId": "astaroth",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "the-third-blade",
+  "bossId": "astaroth",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "dirge-of-airidah",
+  "bossId": "astaroth",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "mad-wolfs-glee",
+  "bossId": "astaroth",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "wildheart-hunger",
+  "bossId": "astaroth",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "blood-moon-breeches",
+  "bossId": "astaroth",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "bloodless-scream",
+  "bossId": "astaroth",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "ring-of-the-sacrilegious-soul",
+  "bossId": "astaroth",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "ashearas-khanjar",
+  "bossId": "astaroth",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "eyes-in-the-dark",
+  "bossId": "astaroth",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "gladiators-triumph",
+  "bossId": "astaroth",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "esus-heirloom",
+  "bossId": "astaroth",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "fractured-winterglass",
+  "bossId": "astaroth",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "hail-of-verglas",
+  "bossId": "astaroth",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "echo-of-kwatli",
+  "bossId": "astaroth",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "ring-of-the-midnight-sun",
+  "bossId": "astaroth",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "griswolds-opus",
+  "bossId": "astaroth",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "herald-of-zakarum",
+  "bossId": "astaroth",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "bindings-of-attrition",
+  "bossId": "astaroth",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "footfalls-of-the-waning-world",
+  "bossId": "astaroth",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "hecaton-chasm",
+  "bossId": "astaroth",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "litany-of-sable",
+  "bossId": "astaroth",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "azurewrath",
+  "bossId": "bartuc",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "arreats-bearing",
+  "bossId": "bartuc",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "the-open-eye-of-gorgorra",
+  "bossId": "bartuc",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "tuskhelm-of-joritz-the-mighty",
+  "bossId": "bartuc",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "earthbreaker",
+  "bossId": "bartuc",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "khamsin-steppewalkers",
+  "bossId": "bartuc",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "mjolnic-ryng",
+  "bossId": "bartuc",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "gravewalkers-hand",
+  "bossId": "bartuc",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "omen-of-pain",
+  "bossId": "bartuc",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "the-unmaker",
+  "bossId": "bartuc",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "grasp-of-shadow",
+  "bossId": "bartuc",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "misericorde",
+  "bossId": "bartuc",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "word-of-hakan",
+  "bossId": "bartuc",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "axial-conduit",
+  "bossId": "bartuc",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "ophidian-iris",
+  "bossId": "bartuc",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "raiment-of-the-infinite",
+  "bossId": "bartuc",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "harmony-of-ebewaka",
+  "bossId": "bartuc",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "loyaltys-mantle",
+  "bossId": "bartuc",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "arcadia",
+  "bossId": "bartuc",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "sundered-night",
+  "bossId": "bartuc",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "eye-of-baal",
+  "bossId": "bartuc",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "hand-of-apotheosis",
+  "bossId": "bartuc",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "sashes-of-the-wretched",
+  "bossId": "bartuc",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "the-hemat-stone",
+  "bossId": "bartuc",
+  "scope": "targeted",
+  "confidence": "confirmed",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "raiment-of-the-sea",
+  "bossId": "varshan",
+  "scope": "targeted",
+  "confidence": "reported",
+  "citations": [
+   "aoeah",
+   "pcgamer",
+   "fdaytalk",
+   "kami"
+  ]
+ },
+ {
+  "itemId": "morlu-fleshward",
+  "bossId": "duriel",
+  "scope": "targeted",
+  "confidence": "reported",
+  "citations": [
+   "icy-loot",
+   "kami"
+  ]
+ },
+ {
+  "itemId": "supplication",
+  "bossId": "duriel",
+  "scope": "targeted",
+  "confidence": "reported",
+  "citations": [
+   "aoeah",
+   "pcgamer",
+   "fdaytalk",
+   "nexttier",
+   "kami"
+  ]
+ },
+ {
+  "itemId": "ward-of-the-white-dove",
+  "bossId": "duriel",
+  "scope": "targeted",
+  "confidence": "reported",
+  "citations": [
+   "aoeah",
+   "pcgamer",
+   "fdaytalk",
+   "nexttier",
+   "kami"
+  ]
+ },
+ {
+  "itemId": "rod-of-kepeleke",
+  "bossId": "duriel",
+  "scope": "targeted",
+  "confidence": "reported",
+  "citations": [
+   "aoeah",
+   "pcgamer",
+   "fdaytalk",
+   "nexttier"
+  ]
+ },
+ {
+  "itemId": "rod-of-kepeleke",
+  "bossId": "astaroth",
+  "scope": "targeted",
+  "confidence": "reported",
+  "citations": [
+   "icy-loot"
+  ]
+ },
+ {
+  "itemId": "ariocs-needle",
+  "bossId": "prime-evils",
+  "scope": "legacy",
+  "confidence": "reported",
+  "citations": [
+   "timesaver"
+  ],
+  "observedRate": 0.15
+ },
+ {
+  "itemId": "henris-perquisition",
+  "bossId": "prime-evils",
+  "scope": "legacy",
+  "confidence": "reported",
+  "citations": [
+   "timesaver"
+  ],
+  "observedRate": 0.15
+ },
+ {
+  "itemId": "leorics-crown",
+  "bossId": "prime-evils",
+  "scope": "legacy",
+  "confidence": "reported",
+  "citations": [
+   "timesaver"
+  ],
+  "observedRate": 0.15
+ },
+ {
+  "itemId": "messerschmidts-reaver",
+  "bossId": "prime-evils",
+  "scope": "legacy",
+  "confidence": "reported",
+  "citations": [
+   "timesaver"
+  ],
+  "observedRate": 0.15
+ },
+ {
+  "itemId": "nemesis-bracers",
+  "bossId": "prime-evils",
+  "scope": "legacy",
+  "confidence": "reported",
+  "citations": [
+   "timesaver"
+  ],
+  "observedRate": 0.15
+ },
+ {
+  "itemId": "the-furnace",
+  "bossId": "prime-evils",
+  "scope": "legacy",
+  "confidence": "reported",
+  "citations": [
+   "timesaver"
+  ],
+  "observedRate": 0.15
+ },
+ {
+  "itemId": "in-geom",
+  "bossId": "prime-evils",
+  "scope": "legacy",
+  "confidence": "reported",
+  "citations": [
+   "timesaver"
+  ],
+  "observedRate": 0.1
+ },
+ {
+  "itemId": "squirts-blouse",
+  "bossId": "prime-evils",
+  "scope": "legacy",
+  "confidence": "reported",
+  "citations": [
+   "timesaver"
+  ],
+  "observedRate": 0.1
+ },
+ {
+  "itemId": "stone-of-jordan",
+  "bossId": "prime-evils",
+  "scope": "legacy",
+  "confidence": "reported",
+  "citations": [
+   "timesaver"
+  ],
+  "observedRate": 0.05
+ }
+]
